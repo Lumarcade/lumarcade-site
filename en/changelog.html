@@ -46,7 +46,7 @@
       <a class="icon-btn" href="https://github.com/YuQueMAX/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub repository">
         <svg class="ico"><use href="#i-github"/></svg>
       </a>
-      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.74/librephotos-1.7.0.74-windows-x64.zip">
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.79/librephotos-1.7.0.79-windows-x64.zip">
         <svg class="ico"><use href="#i-download"/></svg> Download
       </a>
       <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="Open menu" aria-expanded="false">
@@ -91,8 +91,15 @@
             <tr><th scope="col">Version</th><th scope="col">Completed (Beijing time)</th><th scope="col">Size</th><th scope="col">Highlights</th><th scope="col">Download</th></tr>
           </thead>
           <tbody>
-          <tr id="release-1.7.0.74" class="is-latest">
-            <td><a href="#v1-7-0-74">1.7.0.74</a> <span class="tag tag-latest">Latest</span></td>
+          <tr id="release-1.7.0.79" class="is-latest">
+            <td><a href="#v1-7-0-79">1.7.0.79</a> <span class="tag tag-latest">Latest</span></td>
+            <td><time datetime="2026-12-12T23:54:00+08:00">2026-12-12 23:54</time></td>
+            <td>271.1 MiB</td>
+            <td>The private album gets its own site</td>
+            <td><span class="rel-links"><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.79/librephotos-1.7.0.79-windows-x64.zip">ZIP</a><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.79/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.7.0.74">
+            <td><a href="#v1-7-0-74">1.7.0.74</a></td>
             <td><time datetime="2026-12-08T23:13:00+08:00">2026-12-08 23:13</time></td>
             <td>271.1 MiB</td>
             <td>Private Space roam and play-all, AI restore, folder-targeted uploads</td>
@@ -405,9 +412,21 @@
     </section>
 
     <ol class="log">
+      <!-- entry-start:1.7.0.79 -->
+      <li class="log-item" id="v1-7-0-79">
+        <div class="log-meta"><span class="ver">1.7.0.79</span><span class="tag tag-latest">Latest</span></div>
+        <h2>The private album gets its own site</h2>
+        <p class="log-lede">The private album now has its own address: a second port beside the main site (8001 by default, change it with --private-port or turn it off with 0) that opens the full interface with only private content in it.</p>
+        <ul>
+          <li>The private site has its own entry: timeline, browse by day, videos, albums, roam, search, folders, trash and statistics, unlocked with the existing private passphrase and locked again after three idle minutes.</li>
+          <li>The main site's sidebar, desktop account menu and phone drawer gain a Private Space entry, and the private site's top bar and account menu gain Back to Library; both sites share the same sign-in.</li>
+          <li>The main timeline, search, statistics and trash no longer list private items, and the private site only shows photos moved out of the library and offers no sharing or public links.</li>
+        </ul>
+      </li>
+      <!-- entry-end:1.7.0.79 -->
       <!-- entry-start:1.7.0.74 -->
       <li class="log-item" id="v1-7-0-74">
-        <div class="log-meta"><span class="ver">1.7.0.74</span><span class="tag tag-latest">Latest</span></div>
+        <div class="log-meta"><span class="ver">1.7.0.74</span></div>
         <h2>Private Space roam and play-all, AI restore, folder-targeted uploads</h2>
         <p class="log-lede">Private Space gains a random Roam and a continuous Play-all, AI clip restore lands in Settings and the viewer (bring your own ComfyUI), and uploads can target a folder inside the library.</p>
         <ul>

@@ -46,7 +46,7 @@
       <a class="icon-btn" href="https://github.com/YuQueMAX/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub 仓库">
         <svg class="ico"><use href="#i-github"/></svg>
       </a>
-      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.74/librephotos-1.7.0.74-windows-x64.zip">
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.79/librephotos-1.7.0.79-windows-x64.zip">
         <svg class="ico"><use href="#i-download"/></svg> 下载
       </a>
       <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="展开菜单" aria-expanded="false">
@@ -90,8 +90,15 @@
             <tr><th scope="col">版本</th><th scope="col">完成时间（北京时间）</th><th scope="col">大小</th><th scope="col">要点</th><th scope="col">下载</th></tr>
           </thead>
           <tbody>
-          <tr id="release-1.7.0.74" class="is-latest">
-            <td><a href="#v1-7-0-74">1.7.0.74</a> <span class="tag tag-latest">最新</span></td>
+          <tr id="release-1.7.0.79" class="is-latest">
+            <td><a href="#v1-7-0-79">1.7.0.79</a> <span class="tag tag-latest">最新</span></td>
+            <td><time datetime="2026-12-12T23:54:00+08:00">2026-12-12 23:54</time></td>
+            <td>271.1 MiB</td>
+            <td>私密相册独立成站</td>
+            <td><span class="rel-links"><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.79/librephotos-1.7.0.79-windows-x64.zip">ZIP</a><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.79/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.7.0.74">
+            <td><a href="#v1-7-0-74">1.7.0.74</a></td>
             <td><time datetime="2026-12-08T23:13:00+08:00">2026-12-08 23:13</time></td>
             <td>271.1 MiB</td>
             <td>私密空间漫游与联播，AI 修复与指定文件夹上传</td>
@@ -404,9 +411,21 @@
     </section>
 
     <ol class="log">
+      <!-- entry-start:1.7.0.79 -->
+      <li class="log-item" id="v1-7-0-79">
+        <div class="log-meta"><span class="ver">1.7.0.79</span><span class="tag tag-latest">最新</span></div>
+        <h2>私密相册独立成站</h2>
+        <p class="log-lede">私密相册现在有自己的地址：程序在主站之外再监听一个端口（默认 8001，可用 --private-port 修改或用 0 关闭），打开后是同一套完整界面，但里面只有私密内容。</p>
+        <ul>
+          <li>私密站有自己的入口：时间线、按天浏览、视频、相册、漫游、搜索、文件夹、回收站与统计都在，口令沿用原来的私密口令，三分钟无操作自动锁定，使用期间自动续期。</li>
+          <li>主站的侧栏、桌面账户菜单和手机账户抽屉新增「私密空间」入口，私密站顶栏和账户菜单新增「返回图库」，两个站点共用登录状态。</li>
+          <li>主站的时间线、搜索、统计与回收站不再列出私密内容；私密站只显示已移出图库的照片，不提供分享与公开入口。</li>
+        </ul>
+      </li>
+      <!-- entry-end:1.7.0.79 -->
       <!-- entry-start:1.7.0.74 -->
       <li class="log-item" id="v1-7-0-74">
-        <div class="log-meta"><span class="ver">1.7.0.74</span><span class="tag tag-latest">最新</span></div>
+        <div class="log-meta"><span class="ver">1.7.0.74</span></div>
         <h2>私密空间漫游与联播，AI 修复与指定文件夹上传</h2>
         <p class="log-lede">私密空间新增随机的「漫游」与连续播放的「联播」；管理设置与照片查看器加入 AI 局部时序修复（需要自备 ComfyUI）；上传时可以直接指定图库内的目标文件夹。</p>
         <ul>
