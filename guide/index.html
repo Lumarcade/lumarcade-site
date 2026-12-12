@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>使用手册 - Lumarcade</title>
+<meta name="description" content="Lumarcade 中文使用手册：安装、导入照片、iCloud、时间线、私密空间、漫游与联播、手机局域网 PWA、ComfyUI AI 修复、备份与常见问题。">
+<meta name="theme-color" content="#0d1220">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Lumarcade 使用手册">
+<meta property="og:description" content="从解压启动到私密空间、手机看图与 ComfyUI AI 修复的完整中文手册。">
+<meta property="og:image" content="https://lumarcade.asia/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="zh_CN">
+<link rel="canonical" href="https://lumarcade.asia/guide/">
+<meta property="og:url" content="https://lumarcade.asia/guide/">
+<link rel="alternate" hreflang="zh-CN" href="https://lumarcade.asia/guide/">
+<link rel="alternate" hreflang="en" href="https://lumarcade.asia/en/">
+<link rel="alternate" hreflang="x-default" href="https://lumarcade.asia/guide/">
+<link rel="icon" type="image/png" sizes="48x48" href="../favicon.png?v=2">
+<link rel="shortcut icon" href="../favicon.ico?v=2">
+<link rel="apple-touch-icon" sizes="180x180" href="../assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/style.css">
+<script src="../assets/app.js" defer></script>
+<style>
+  .guide-hero { padding: clamp(56px, 7vw, 88px) 0 8px; }
+  .guide-hero h1 { margin: 0 0 14px; font-size: clamp(32px, 4.6vw, 46px); letter-spacing: -.02em; }
+  .guide-hero p { margin: 0; max-width: 720px; color: var(--muted); font-size: 17px; line-height: 1.75; }
+  .guide-layout { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: clamp(28px, 5vw, 64px); align-items: start; padding: 36px 0 clamp(72px, 9vw, 110px); }
+  .guide-toc { position: sticky; top: 92px; display: none; }
+  .guide-toc b { display: block; font-size: 12.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted-2); margin-bottom: 12px; }
+  .guide-toc a { display: block; padding: 6px 0; color: var(--muted); font-size: 14.5px; text-decoration: none; border-left: 2px solid var(--line); padding-left: 12px; }
+  .guide-toc a:hover { color: var(--ink); border-color: var(--accent); }
+  .guide-body { max-width: 780px; }
+  .guide-body section { margin: 0 0 52px; scroll-margin-top: 90px; }
+  .guide-body h2 { margin: 0 0 6px; font-size: clamp(23px, 3vw, 29px); letter-spacing: -.015em; }
+  .guide-body h2 .num { color: var(--muted-2); font-weight: 500; margin-right: 8px; }
+  .guide-body h3 { margin: 28px 0 8px; font-size: 17.5px; }
+  .guide-body p, .guide-body li { color: var(--muted); font-size: 15.5px; line-height: 1.8; }
+  .guide-body p { margin: 0 0 14px; }
+  .guide-body ul, .guide-body ol { margin: 0 0 16px; padding-left: 22px; }
+  .guide-body li { margin: 0 0 8px; }
+  .guide-body strong { color: var(--ink); }
+  .guide-body code { background: #f1f3f9; border: 1px solid var(--line); border-radius: 6px; padding: 1px 6px; font-size: .92em; }
+  .guide-body a { color: var(--accent); }
+  .guide-shot { margin: 18px 0 26px; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; background: var(--card); }
+  .guide-shot img { display: block; width: 100%; height: auto; }
+  .guide-shot figcaption { padding: 10px 14px; color: var(--muted-2); font-size: 13px; border-top: 1px solid var(--line); }
+  .guide-callout { border: 1px solid #e8d9bd; background: #fdf7ea; border-radius: 14px; padding: 16px 18px; margin: 18px 0; }
+  .guide-callout p:last-child { margin: 0; }
+  .guide-callout b { color: var(--ink); }
+  .guide-split { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; align-items: start; }
+  @media (min-width: 960px) { .guide-toc { display: block; } }
+  @media (max-width: 720px) { .guide-split { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到正文</a>
+
+<header class="site-header" data-header>
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html" aria-label="Lumarcade 首页">
+      <img class="brand-mark" src="../assets/img/icon-128.png" alt="" width="34" height="34">
+      <span class="brand-name">Lumarcade</span>
+    </a>
+    <nav class="nav" data-nav aria-label="主导航">
+      <a href="../index.html#features">功能</a>
+      <a href="../index.html#screens">界面</a>
+      <a href="../index.html#start">上手</a>
+      <a href="../index.html#download">下载</a>
+      <a href="../guide/" aria-current="page">手册</a>
+      <a href="../changelog.html">更新日志</a>
+    </nav>
+    <div class="header-actions">
+      <a class="lang-switch" href="../en/" hreflang="en" lang="en" aria-label="Switch to English">EN</a>
+      <a class="btn btn-primary btn-sm" href="../index.html#download">
+        <svg class="ico"><use href="#i-download"/></svg> 下载
+      </a>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-label="打开菜单" aria-expanded="false">
+        <svg class="ico"><use href="#i-menu"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap guide-hero">
+    <h1>Lumarcade 使用手册</h1>
+    <p>从解压启动、导入照片，到私密空间、手机局域网看图与 ComfyUI AI 修复，这一页按使用顺序讲完。手册里的截图都用程序生成的演示图库拍摄，不包含任何人的真实照片。</p>
+  </div>
+
+  <div class="wrap guide-layout">
+    <aside class="guide-toc" aria-label="目录">
+      <b>本页内容</b>
+      <a href="#install">1. 三分钟上手</a>
+      <a href="#import">2. 导入照片与 iCloud</a>
+      <a href="#timeline">3. 时间线与查看器</a>
+      <a href="#vault">4. 私密空间、漫游、联播</a>
+      <a href="#phone">5. 手机与局域网</a>
+      <a href="#ai">6. ComfyUI AI 修复</a>
+      <a href="#backup">7. 备份与升级</a>
+      <a href="#faq">8. 常见问题</a>
+      <a href="#privacy">9. 隐私与数据位置</a>
+    </aside>
+
+    <article class="guide-body">
+      <section id="install">
+        <h2><span class="num">1</span>三分钟上手</h2>
+        <ol>
+          <li><strong>下载与解压</strong>：从 <a href="https://github.com/YuQueMAX/Lumarcade/releases" target="_blank" rel="noopener">GitHub Releases</a> 或官网下载最新 <code>librephotos-&lt;版本&gt;-windows-x64.zip</code>，解压到任意目录，例如 <code>D:\Lumarcade</code>。程序不需要安装，也不需要 Docker 或 Python。</li>
+          <li><strong>首次启动</strong>：双击解压目录里的 <code>librephotos.exe</code>，浏览器会自动打开界面。若 Windows 弹出「已保护你的电脑」，点「更多信息」→「仍要运行」——这是未购买代码签名证书的开源独立包常见提示。</li>
+          <li><strong>选择照片文件夹</strong>：进入设置里的「账户与照片文件夹」，选择你现有的照片/视频目录。Lumarcade 只读取原文件，不会移动、改名或删除它们，索引与缩略图另外存放。</li>
+          <li><strong>等待首次扫描</strong>：缩略图、人脸与语义索引都在本机完成。图库很大时第一次会慢一些，进度可在「任务」里看；扫描过程中就可以先浏览已入库的照片。</li>
+        </ol>
+        <div class="guide-callout">
+          <p><b>数据放在哪？</b> 默认在 <code>%LOCALAPPDATA%\Lumarcade</code>，里面是数据库、缩略图和私密空间的文件。启动时加 <code>--data-dir D:\某目录</code> 可以换位置；从旧版升级时程序会把原来的 <code>LibrePhotos</code> 数据目录改名为 <code>Lumarcade</code> 继续用。</p>
+        </div>
+      </section>
+
+      <section id="import">
+        <h2><span class="num">2</span>导入照片与 iCloud</h2>
+        <p>「照片文件夹」可以随时更换或追加：把新的目录设为照片文件夹后点一次「立即查找新照片」，新内容就会进入时间线。移动硬盘、NAS 挂载盘都可以，只要扫描时盘是连着的。</p>
+        <h3>接入 iCloud 照片（官方客户端方案）</h3>
+        <p>为了不碰你的 Apple ID 密码与双重验证，Lumarcade 不内置 iCloud 登录，推荐用苹果官方的 Windows 客户端把照片落到本地，再交给 Lumarcade 扫描：</p>
+        <ol>
+          <li>在 Microsoft Store 搜索并安装苹果的 <strong>iCloud</strong> 应用，登录你的 Apple ID，打开「iCloud 照片」。</li>
+          <li>在文件资源管理器里找到同步目录，通常是 <code>C:\Users\&lt;用户名&gt;\Pictures\iCloud Photos\Photos</code>。</li>
+          <li><strong>关键一步</strong>：右键这个文件夹，选择「始终保留在此设备上」。否则磁盘上可能只有云端占位符，扫描会读不到原图。</li>
+          <li>回到 Lumarcade，把该目录设为照片文件夹（或放进现有照片文件夹里），点「立即查找新照片」。之后 iPhone 拍的新照片会经官方客户端自动落盘并入库。</li>
+        </ol>
+        <p>如果你更愿意用命令行工具批量拉取，可以自行配合开源的 <code>icloudpd</code>，把照片导出到照片文件夹；它走非官方接口，每隔一段时间需要重新验证一次。</p>
+      </section>
+
+      <section id="timeline">
+        <h2><span class="num">3</span>时间线与查看器</h2>
+        <p>左侧是主要入口：<strong>图库、视频、连播、相册、漫游、分享、私密空间、回收站</strong>。图库按日期分组，右上角可以筛选、进入多选，或切换网格密度；「自定义侧边栏」能把常用入口固定到顺手的位置。</p>
+        <figure class="guide-shot">
+          <img src="../assets/img/guide/timeline.webp" alt="Lumarcade 时间线网格，左侧是图库、视频、连播、相册、漫游等入口" width="1400" height="875" loading="lazy">
+          <figcaption>时间线：缩略图网格、左侧入口与底部存储用量</figcaption>
+        </figure>
+        <p>点开任意一张进入查看器：左右切换、缩放、收藏、下载、删除都在顶部与两侧；照片支持幻灯片播放。查看器里的信息面板能看到拍摄时间、相机、地点与文件信息。</p>
+        <figure class="guide-shot">
+          <img src="../assets/img/guide/viewer.webp" alt="Lumarcade 照片查看器，顶部是操作按钮，两侧是上一张下一张" width="1400" height="875" loading="lazy">
+          <figcaption>照片查看器：2/9 表示当前在当天第 2 张，可继续左右翻</figcaption>
+        </figure>
+      </section>
+
+      <section id="vault">
+        <h2><span class="num">4</span>私密空间、漫游、联播</h2>
+        <p>「私密空间」是一个独立加锁的区域：第一次进入时设置口令，之后把照片或视频移进去，它们就不再出现在普通时间线、搜索和分享里。私密内容<strong>不能创建公开分享链接</strong>，回收站里的内容也不会被漫游或联播抽到。</p>
+        <h3>私密相册（独立门）</h3>
+        <p>除了主界面的入口，程序还会在 <code>8001</code> 端口开一个只显示私密内容的独立界面：本机访问 <code>http://127.0.0.1:8001</code>，手机用 <code>http://&lt;电脑局域网地址&gt;:8001</code>。它同样用口令解锁，三分钟没有操作会自动上锁；不想要这个入口时，启动时加 <code>--private-port 关闭</code> 或换一个端口即可。</p>
+        <figure class="guide-shot">
+          <img src="../assets/img/guide/vault.webp" alt="私密相册解锁页，输入口令后进入只显示私密内容的界面" width="390" height="844" loading="lazy" style="max-width:390px">
+          <figcaption>私密相册的独立解锁页：口令只保存在本机</figcaption>
+        </figure>
+        <h3>漫游：随机抽一批</h3>
+        <p>在已解锁的私密空间（或主图库）点「漫游」，会从当前范围随机抽一批内容，默认 10 项、最多 50 项；相邻两批自动去重，抽完点「再来一批」继续轮换。适合不想按日期翻、只想随便看看的时候。</p>
+        <h3>联播：照片与视频混着放</h3>
+        <p>「连播」把当前范围做成一条连续的播放流：照片按设定间隔自动翻页，视频播完自动切到下一项；查看器缩略图条左侧有播放/暂停按钮，打开删除确认框时会自动暂停，避免误删。手机与电脑是同一套界面和服务，两边都能用，不需要在手机上另装程序。</p>
+      </section>
+
+      <section id="phone">
+        <h2><span class="num">5</span>手机与局域网</h2>
+        <p>手机和电脑连同一个 Wi-Fi，电脑上的 Lumarcade 用 <code>--host 0.0.0.0</code> 启动（本机当前就是这样配置的），然后在手机浏览器打开 <code>http://&lt;电脑的局域网地址&gt;:8000</code> 即可。第一次连接时 Windows 防火墙可能会询问，允许「专用网络」访问。</p>
+        <ol>
+          <li>在手机浏览器里登录同一个账户，时间线、相册、私密空间都能看。</li>
+          <li><strong>添加到主屏幕</strong>：iPhone 用 Safari 打开后点分享 →「添加到主屏幕」；Android 在 Chrome 菜单里选「添加到主屏幕 / 安装应用」。之后从桌面图标进入就是全屏界面。</li>
+          <li>想保存到手机相册时，用查看器里的下载按钮即可。</li>
+        </ol>
+        <figure class="guide-shot">
+          <img src="../assets/img/guide/phone.webp" alt="手机浏览器里的 Lumarcade 时间线，底部是图库、视频、连播、相册与账户标签" width="390" height="844" loading="lazy" style="max-width:390px">
+          <figcaption>手机浏览器里的时间线；底部标签和电脑端是同一套功能</figcaption>
+        </figure>
+        <div class="guide-callout">
+          <p><b>关于 HTTPS：</b>局域网里用 <code>http://</code> 已经够日常看图；如果你要用某些依赖安全上下文的浏览器能力，可以在前面加一层反向代理并配好证书。私密相册在 8001 端口，规则相同。</p>
+        </div>
+      </section>
+
+      <section id="ai">
+        <h2><span class="num">6</span>ComfyUI AI 修复（可选）</h2>
+        <p>「AI 局部时序修复」不是内置模型，而是把你框选的画面交给本机或局域网里另一台机器上的 ComfyUI 跑。功能默认关闭，不开时界面不显示入口，也不会向任何外部地址发请求。</p>
+        <ol>
+          <li>先装好 ComfyUI 与 LTX-Video 工作流（约 11 GB 模型），步骤见仓库里的 <a href="https://github.com/YuQueMAX/Lumarcade/blob/local/windows-1.8.0.x/docs/AI%E4%BF%AE%E5%A4%8D-ComfyUI%E5%AE%89%E8%A3%85%E8%AF%B4%E6%98%8E.md" target="_blank" rel="noopener">AI 修复安装说明</a>。</li>
+          <li>在 Lumarcade 的「AI 修复」设置卡片里启用，填入 ComfyUI 地址（例如 <code>http://127.0.0.1:8188</code>），点「测试连接」，能看到版本与显卡型号就说明通了。</li>
+          <li>打开任意照片或视频，点「AI 修复」，在画面上框选要修的region（视频还能选起始时间），提交后台任务。</li>
+          <li>结果会作为<strong>新文件</strong>写回图库，原始文件不会被覆盖；进度在「任务」里看。</li>
+        </ol>
+        <p>如果点开始后报 <code>WinError 10061</code>，就是 ComfyUI 没启动或地址填错；先确认浏览器能打开那个地址。</p>
+      </section>
+
+      <section id="backup">
+        <h2><span class="num">7</span>备份与升级</h2>
+        <ul>
+          <li><strong>升级</strong>：下载新版的 zip，把解压出的程序目录覆盖到原位置即可（也可以解压到新目录，用同一个 <code>--data-dir</code> 启动）。程序第一次启动新版本时会自动升级数据库结构，旧版程序不能再读升级后的库。</li>
+          <li><strong>升级前建议</strong>：把数据目录里的 <code>db\librephotos.sqlite3</code> 复制一份留档；照片原文件不用动，它们本来就在你自己的文件夹里。</li>
+          <li><strong>备份什么</strong>：数据目录（数据库、<code>protected_media</code> 缩略图、<code>vault</code> 私密内容）加上原始照片文件夹。只想保住原图的话，照片文件夹就够了。</li>
+          <li><strong>回退</strong>：把程序目录换回旧版，并用升级前的数据库备份覆盖 <code>db\librephotos.sqlite3</code>。</li>
+        </ul>
+      </section>
+
+      <section id="faq">
+        <h2><span class="num">8</span>常见问题</h2>
+        <div class="faq">
+          <details>
+            <summary>端口 8000 被占用，启动就退出</summary>
+            <p>用 <code>librephotos.exe --data-dir D:\Lumarcade数据 run --port 8010</code> 换一个端口；私有门同理，用 <code>--private-port</code> 指定。</p>
+          </details>
+          <details>
+            <summary>手机上打不开，或者很慢</summary>
+            <p>先确认电脑与手机在同一 Wi-Fi、电脑启动时带了 <code>--host 0.0.0.0</code>，再检查 Windows 防火墙是否允许专用网络访问 8000/8001。跨网段或开了代理/加速器时，局域网直连可能被拦截。</p>
+          </details>
+          <details>
+            <summary>点了 AI 修复报 WinError 10061</summary>
+            <p>ComfyUI 没启动或地址填错。先在浏览器打开你填的地址，能进 ComfyUI 页面再回来点「测试连接」。</p>
+          </details>
+          <details>
+            <summary>缩略图一开始是糊的</summary>
+            <p>刚入库的照片会先显示 ThumbHash 模糊占位，缩略图生成完就变清晰；老版本有过网格缩略图不生成的问题，1.8.0.03 起已修复。仍然糊的话，点一次「立即查找新照片」或运行 <code>librephotos.exe manage make_grid_squares</code> 补生成。</p>
+          </details>
+          <details>
+            <summary>怎么彻底退出程序</summary>
+            <p>程序默认在后台运行、没有窗口。用任务栏托盘图标退出，或在账户菜单里选退出；命令行启动的，结束 <code>librephotos.exe</code> 进程即可。</p>
+          </details>
+          <details>
+            <summary>卸载会删我的照片吗</summary>
+            <p>不会。Lumarcade 不移动也不加密原始照片，删掉程序或数据目录，原始照片仍然完好地在你自己的文件夹里。</p>
+          </details>
+        </div>
+      </section>
+
+      <section id="privacy">
+        <h2><span class="num">9</span>隐私与数据位置</h2>
+        <p>Lumarcade 默认只监听本机回环地址 <code>127.0.0.1</code>，只有你显式加 <code>--host 0.0.0.0</code>（或开启局域网访问）时手机才能连进来。人脸、地点、语义索引都在本机离线完成，断网也能正常看图与搜索。</p>
+        <p>程序不会把照片上传到任何地方；唯一的对外连接是你自己填的 ComfyUI 地址，以及你主动开启的错误上报。原始照片始终留在你指定的文件夹里，数据目录只存数据库、缩略图和私密空间的副本。</p>
+        <p>本手册对应的版本是 1.8.0.04。项目基于 LibrePhotos（MIT，© 2017 Hooram Nam）修改，非官方发布；源码在 <a href="https://github.com/YuQueMAX/Lumarcade" target="_blank" rel="noopener">GitHub</a>，问题反馈走 <a href="https://github.com/YuQueMAX/Lumarcade/issues" target="_blank" rel="noopener">Issues</a>。</p>
+      </section>
+    </article>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <a class="brand brand-light" href="../index.html">
+        <img class="brand-mark" src="../assets/img/icon-128.png" alt="" width="34" height="34">
+        <span class="brand-name">Lumarcade</span>
+      </a>
+      <p>LibrePhotos 的 Windows 本地定制版。<br>照片是你的，程序和代码也是开源的。</p>
+    </div>
+    <nav class="footer-links" aria-label="页脚">
+      <div>
+        <b>项目</b>
+        <a href="https://github.com/YuQueMAX/Lumarcade" target="_blank" rel="noopener">GitHub 仓库</a>
+        <a href="https://github.com/YuQueMAX/Lumarcade/releases" target="_blank" rel="noopener">全部版本</a>
+        <a href="../changelog.html">更新日志</a>
+      </div>
+      <div>
+        <b>帮助</b>
+        <a href="../guide/">使用手册</a>
+        <a href="#install">快速上手</a>
+        <a href="https://github.com/YuQueMAX/Lumarcade/issues" target="_blank" rel="noopener">问题反馈</a>
+      </div>
+      <div>
+        <b>关于</b>
+        <a href="https://github.com/LibrePhotos/librephotos" target="_blank" rel="noopener">上游 LibrePhotos</a>
+        <a href="https://docs.librephotos.com/" target="_blank" rel="noopener">上游文档</a>
+        <a href="https://github.com/YuQueMAX/Lumarcade/blob/main/LICENSE" target="_blank" rel="noopener">MIT 协议</a>
+      </div>
+    </nav>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 Lumarcade · 基于 LibrePhotos（MIT）的修改版本，非官方发布</span>
+    <span><a href="https://lumarcade.asia/">lumarcade.asia</a></span>
+  </div>
+</footer>
+
+<svg class="sprite" aria-hidden="true" focusable="false" style="position:absolute;width:0;height:0;overflow:hidden">
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+</svg>
+</body>
+</html>

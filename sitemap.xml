@@ -20,6 +20,14 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lumarcade.asia/"/>
   </url>
   <url>
+    <loc>https://lumarcade.asia/guide/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lumarcade.asia/guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lumarcade.asia/guide/"/>
+  </url>
+  <url>
     <loc>https://lumarcade.asia/changelog.html</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
