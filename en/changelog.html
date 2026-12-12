@@ -46,7 +46,7 @@
       <a class="icon-btn" href="https://github.com/YuQueMAX/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub repository">
         <svg class="ico"><use href="#i-github"/></svg>
       </a>
-      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.8.0.01/librephotos-1.8.0.01-windows-x64.zip">
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.8.0.02/librephotos-1.8.0.02-windows-x64.zip">
         <svg class="ico"><use href="#i-download"/></svg> Download
       </a>
       <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="Open menu" aria-expanded="false">
@@ -91,8 +91,15 @@
             <tr><th scope="col">Version</th><th scope="col">Completed (Beijing time)</th><th scope="col">Size</th><th scope="col">Highlights</th><th scope="col">Download</th></tr>
           </thead>
           <tbody>
-          <tr id="release-1.8.0.01" class="is-latest">
-            <td><a href="#v1-8-0-01">1.8.0.01</a> <span class="tag tag-latest">Latest</span></td>
+          <tr id="release-1.8.0.02" class="is-latest">
+            <td><a href="#v1-8-0-02">1.8.0.02</a> <span class="tag tag-latest">Latest</span></td>
+            <td><time datetime="2026-12-13T03:56:00+08:00">2026-12-13 03:56</time></td>
+            <td>176.9 MiB</td>
+            <td>Settings page and window title fixed</td>
+            <td><span class="rel-links"><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.8.0.02/librephotos-1.8.0.02-windows-x64.zip">ZIP</a><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.8.0.02/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.8.0.01">
+            <td><a href="#v1-8-0-01">1.8.0.01</a></td>
             <td><time datetime="2026-12-13T01:53:00+08:00">2026-12-13 01:53</time></td>
             <td>176.9 MiB</td>
             <td>Upgraded to LibrePhotos 1.8.0</td>
@@ -419,9 +426,21 @@
     </section>
 
     <ol class="log">
+      <!-- entry-start:1.8.0.02 -->
+      <li class="log-item" id="v1-8-0-02">
+        <div class="log-meta"><span class="ver">1.8.0.02</span><span class="tag tag-latest">Latest</span></div>
+        <h2>Settings page and window title fixed</h2>
+        <p class="log-lede">Fixes the settings error of 1.8.0.01 and puts the Lumarcade name back in the page and window titles.</p>
+        <ul>
+          <li>Fixed `/api/sitesettings` returning 500 in 1.8.0.01: the local access-local-only and video transcode cache limits are back in Site Settings.</li>
+          <li>The page title and window title say Lumarcade.</li>
+          <li>Install over 1.8.0.01 directly; the database migrations do not change. Everything else is the same as 1.8.0.01.</li>
+        </ul>
+      </li>
+      <!-- entry-end:1.8.0.02 -->
       <!-- entry-start:1.8.0.01 -->
       <li class="log-item" id="v1-8-0-01">
-        <div class="log-meta"><span class="ver">1.8.0.01</span><span class="tag tag-latest">Latest</span></div>
+        <div class="log-meta"><span class="ver">1.8.0.01</span></div>
         <h2>Upgraded to LibrePhotos 1.8.0</h2>
         <p class="log-lede">The core is now upstream LibrePhotos 1.8.0, with new photos appearing by themselves and the redesigned Faces and Settings pages, while the Lumarcade name, Chinese UI and private album stay.</p>
         <ul>

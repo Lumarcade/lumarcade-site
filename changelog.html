@@ -46,7 +46,7 @@
       <a class="icon-btn" href="https://github.com/YuQueMAX/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub 仓库">
         <svg class="ico"><use href="#i-github"/></svg>
       </a>
-      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.8.0.01/librephotos-1.8.0.01-windows-x64.zip">
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.8.0.02/librephotos-1.8.0.02-windows-x64.zip">
         <svg class="ico"><use href="#i-download"/></svg> 下载
       </a>
       <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="展开菜单" aria-expanded="false">
@@ -90,8 +90,15 @@
             <tr><th scope="col">版本</th><th scope="col">完成时间（北京时间）</th><th scope="col">大小</th><th scope="col">要点</th><th scope="col">下载</th></tr>
           </thead>
           <tbody>
-          <tr id="release-1.8.0.01" class="is-latest">
-            <td><a href="#v1-8-0-01">1.8.0.01</a> <span class="tag tag-latest">最新</span></td>
+          <tr id="release-1.8.0.02" class="is-latest">
+            <td><a href="#v1-8-0-02">1.8.0.02</a> <span class="tag tag-latest">最新</span></td>
+            <td><time datetime="2026-12-13T03:56:00+08:00">2026-12-13 03:56</time></td>
+            <td>176.9 MiB</td>
+            <td>修好设置页与窗口标题</td>
+            <td><span class="rel-links"><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.8.0.02/librephotos-1.8.0.02-windows-x64.zip">ZIP</a><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.8.0.02/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.8.0.01">
+            <td><a href="#v1-8-0-01">1.8.0.01</a></td>
             <td><time datetime="2026-12-13T01:53:00+08:00">2026-12-13 01:53</time></td>
             <td>176.9 MiB</td>
             <td>升级到上游 LibrePhotos 1.8.0</td>
@@ -418,9 +425,21 @@
     </section>
 
     <ol class="log">
+      <!-- entry-start:1.8.0.02 -->
+      <li class="log-item" id="v1-8-0-02">
+        <div class="log-meta"><span class="ver">1.8.0.02</span><span class="tag tag-latest">最新</span></div>
+        <h2>修好设置页与窗口标题</h2>
+        <p class="log-lede">修复 1.8.0.01 的设置接口 500，并把网页与窗口标题改回 Lumarcade。</p>
+        <ul>
+          <li>修复 1.8.0.01 打开页面时 `/api/sitesettings` 返回 500：站点设置里缺少本地的「仅本机访问」与视频转码缓存上限、保留空间三项，现已补回，可在管理区域设置。</li>
+          <li>网页标题与窗口标题改为 Lumarcade。</li>
+          <li>已装 1.8.0.01 的直接覆盖安装即可，数据库迁移保持不变；其余内容与 1.8.0.01 相同。</li>
+        </ul>
+      </li>
+      <!-- entry-end:1.8.0.02 -->
       <!-- entry-start:1.8.0.01 -->
       <li class="log-item" id="v1-8-0-01">
-        <div class="log-meta"><span class="ver">1.8.0.01</span><span class="tag tag-latest">最新</span></div>
+        <div class="log-meta"><span class="ver">1.8.0.01</span></div>
         <h2>升级到上游 LibrePhotos 1.8.0</h2>
         <p class="log-lede">内核换成上游 LibrePhotos 1.8.0：新照片自动出现、新版人脸页与设置页，Lumarcade 的品牌、中文与私密相册都保留。</p>
         <ul>
