@@ -46,7 +46,7 @@
       <a class="icon-btn" href="https://github.com/YuQueMAX/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub repository">
         <svg class="ico"><use href="#i-github"/></svg>
       </a>
-      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.79/librephotos-1.7.0.79-windows-x64.zip">
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.8.0.01/librephotos-1.8.0.01-windows-x64.zip">
         <svg class="ico"><use href="#i-download"/></svg> Download
       </a>
       <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="Open menu" aria-expanded="false">
@@ -91,8 +91,15 @@
             <tr><th scope="col">Version</th><th scope="col">Completed (Beijing time)</th><th scope="col">Size</th><th scope="col">Highlights</th><th scope="col">Download</th></tr>
           </thead>
           <tbody>
-          <tr id="release-1.7.0.79" class="is-latest">
-            <td><a href="#v1-7-0-79">1.7.0.79</a> <span class="tag tag-latest">Latest</span></td>
+          <tr id="release-1.8.0.01" class="is-latest">
+            <td><a href="#v1-8-0-01">1.8.0.01</a> <span class="tag tag-latest">Latest</span></td>
+            <td><time datetime="2026-12-13T01:53:00+08:00">2026-12-13 01:53</time></td>
+            <td>176.9 MiB</td>
+            <td>Upgraded to LibrePhotos 1.8.0</td>
+            <td><span class="rel-links"><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.8.0.01/librephotos-1.8.0.01-windows-x64.zip">ZIP</a><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.8.0.01/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.7.0.79">
+            <td><a href="#v1-7-0-79">1.7.0.79</a></td>
             <td><time datetime="2026-12-12T23:54:00+08:00">2026-12-12 23:54</time></td>
             <td>271.1 MiB</td>
             <td>The private album gets its own site</td>
@@ -412,9 +419,21 @@
     </section>
 
     <ol class="log">
+      <!-- entry-start:1.8.0.01 -->
+      <li class="log-item" id="v1-8-0-01">
+        <div class="log-meta"><span class="ver">1.8.0.01</span><span class="tag tag-latest">Latest</span></div>
+        <h2>Upgraded to LibrePhotos 1.8.0</h2>
+        <p class="log-lede">The core is now upstream LibrePhotos 1.8.0, with new photos appearing by themselves and the redesigned Faces and Settings pages, while the Lumarcade name, Chinese UI and private album stay.</p>
+        <ul>
+          <li>The core is upstream 1.8.0 (Django 6.1.4, Python 3.14, Nuitka 4.4.1), with new photos appearing by themselves, the redesigned Faces page, the five-part Settings page, and fixes for duplicate cleanup and rescans overwriting edits.</li>
+          <li>The Lumarcade name and Chinese UI stay; the data folder is still `%LOCALAPPDATA%\Lumarcade`, and an old LibrePhotos folder is adopted once.</li>
+          <li>The private album site, moving photos out of the library, folder-targeted uploads, video play-all and roam, and AI clip restore (bring your own ComfyUI) all stay.</li>
+        </ul>
+      </li>
+      <!-- entry-end:1.8.0.01 -->
       <!-- entry-start:1.7.0.79 -->
       <li class="log-item" id="v1-7-0-79">
-        <div class="log-meta"><span class="ver">1.7.0.79</span><span class="tag tag-latest">Latest</span></div>
+        <div class="log-meta"><span class="ver">1.7.0.79</span></div>
         <h2>The private album gets its own site</h2>
         <p class="log-lede">The private album now has its own address: a second port beside the main site (8001 by default, change it with --private-port or turn it off with 0) that opens the full interface with only private content in it.</p>
         <ul>

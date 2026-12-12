@@ -46,7 +46,7 @@
       <a class="icon-btn" href="https://github.com/YuQueMAX/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub 仓库">
         <svg class="ico"><use href="#i-github"/></svg>
       </a>
-      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.7.0.79/librephotos-1.7.0.79-windows-x64.zip">
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.8.0.01/librephotos-1.8.0.01-windows-x64.zip">
         <svg class="ico"><use href="#i-download"/></svg> 下载
       </a>
       <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="展开菜单" aria-expanded="false">
@@ -90,8 +90,15 @@
             <tr><th scope="col">版本</th><th scope="col">完成时间（北京时间）</th><th scope="col">大小</th><th scope="col">要点</th><th scope="col">下载</th></tr>
           </thead>
           <tbody>
-          <tr id="release-1.7.0.79" class="is-latest">
-            <td><a href="#v1-7-0-79">1.7.0.79</a> <span class="tag tag-latest">最新</span></td>
+          <tr id="release-1.8.0.01" class="is-latest">
+            <td><a href="#v1-8-0-01">1.8.0.01</a> <span class="tag tag-latest">最新</span></td>
+            <td><time datetime="2026-12-13T01:53:00+08:00">2026-12-13 01:53</time></td>
+            <td>176.9 MiB</td>
+            <td>升级到上游 LibrePhotos 1.8.0</td>
+            <td><span class="rel-links"><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.8.0.01/librephotos-1.8.0.01-windows-x64.zip">ZIP</a><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.8.0.01/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.7.0.79">
+            <td><a href="#v1-7-0-79">1.7.0.79</a></td>
             <td><time datetime="2026-12-12T23:54:00+08:00">2026-12-12 23:54</time></td>
             <td>271.1 MiB</td>
             <td>私密相册独立成站</td>
@@ -411,9 +418,21 @@
     </section>
 
     <ol class="log">
+      <!-- entry-start:1.8.0.01 -->
+      <li class="log-item" id="v1-8-0-01">
+        <div class="log-meta"><span class="ver">1.8.0.01</span><span class="tag tag-latest">最新</span></div>
+        <h2>升级到上游 LibrePhotos 1.8.0</h2>
+        <p class="log-lede">内核换成上游 LibrePhotos 1.8.0：新照片自动出现、新版人脸页与设置页，Lumarcade 的品牌、中文与私密相册都保留。</p>
+        <ul>
+          <li>内核升级到上游 1.8.0（Django 6.1.4、Python 3.14、Nuitka 4.4.1 打包），包含自动发现新照片、人脸页改版、设置页五分区，以及重复整理与重扫覆盖设置的修复。</li>
+          <li>品牌与中文保持 Lumarcade；数据目录仍是 `%LOCALAPPDATA%\Lumarcade`，旧目录自动迁移。</li>
+          <li>私密相册独立成站、移出图库不进主站、上传指定文件夹、视频连播与漫游、AI 局部时序修复（需自备 ComfyUI）都保留。</li>
+        </ul>
+      </li>
+      <!-- entry-end:1.8.0.01 -->
       <!-- entry-start:1.7.0.79 -->
       <li class="log-item" id="v1-7-0-79">
-        <div class="log-meta"><span class="ver">1.7.0.79</span><span class="tag tag-latest">最新</span></div>
+        <div class="log-meta"><span class="ver">1.7.0.79</span></div>
         <h2>私密相册独立成站</h2>
         <p class="log-lede">私密相册现在有自己的地址：程序在主站之外再监听一个端口（默认 8001，可用 --private-port 修改或用 0 关闭），打开后是同一套完整界面，但里面只有私密内容。</p>
         <ul>
