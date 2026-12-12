@@ -70,7 +70,7 @@
       <a class="icon-btn" href="https://github.com/YuQueMAX/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub 仓库">
         <svg class="ico"><use href="#i-github"/></svg>
       </a>
-      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.8.0.02/librephotos-1.8.0.02-windows-x64.zip">
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.8.0.03/librephotos-1.8.0.03-windows-x64.zip">
         <svg class="ico"><use href="#i-download"/></svg> 下载
       </a>
       <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="展开菜单" aria-expanded="false">
@@ -87,11 +87,11 @@
   <div class="hero-grain" aria-hidden="true"></div>
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <p class="eyebrow"><span class="dot"></span> Windows 本地版 · <span data-release="version">1.8.0.02</span></p>
+      <p class="eyebrow"><span class="dot"></span> Windows 本地版 · <span data-release="version">1.8.0.03</span></p>
       <h1>照片和视频，<br>留在你自己的电脑里。</h1>
       <p class="lede">Lumarcade 是 LibrePhotos 的 Windows 本地定制版。主要界面已汉化，解压即用，不需要 Docker；人脸识别、语义搜索、缩略图，全部在你自己的机器上跑完。</p>
       <div class="hero-actions">
-        <a class="btn btn-primary btn-lg" data-release="zip" href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.8.0.02/librephotos-1.8.0.02-windows-x64.zip">
+        <a class="btn btn-primary btn-lg" data-release="zip" href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.8.0.03/librephotos-1.8.0.03-windows-x64.zip">
           <svg class="ico"><use href="#i-windows"/></svg> 下载 Windows 版
         </a>
         <a class="btn btn-ghost btn-lg" href="#screens">先看看界面</a>
@@ -271,15 +271,15 @@
   <div class="wrap download-grid">
     <div class="dl-copy">
       <p class="kicker">下载</p>
-      <h2>最新版 <span data-release="version">1.8.0.02</span></h2>
-      <p class="section-lede" data-release="lede">修复 1.8.0.01 的设置接口 500，并把网页与窗口标题改回 Lumarcade。</p>
+      <h2>最新版 <span data-release="version">1.8.0.03</span></h2>
+      <p class="section-lede" data-release="lede">修复新扫描照片不生成 250px 网格缩略图的问题，网格不再只显示模糊占位。</p>
       <ul class="dl-notes" data-release="highlights">
-        <li>修复 1.8.0.01 打开页面时 `/api/sitesettings` 返回 500：站点设置里缺少本地的「仅本机访问」与视频转码缓存上限、保留空间三项，现已补回，可在管理区域设置。</li>
-        <li>网页标题与窗口标题改为 Lumarcade。</li>
-        <li>已装 1.8.0.01 的直接覆盖安装即可，数据库迁移保持不变；其余内容与 1.8.0.01 相同。</li>
+        <li>扫描会为每张照片写入 `square_thumbnails_250`，手机与桌面的网格显示清晰缩略图；视频的 250px 缩略图也从封面大图补回。</li>
+        <li>修复 `librephotos.exe manage make_grid_squares` 报 `api.thumbnails.render has no attribute create_static_thumbnails`；命令重新可用，并会自动创建缺失目录。</li>
+        <li>已升级到 1.8.0.02 的，覆盖安装后点一次「立即查找新照片」或运行 `make_grid_squares` 即可补齐旧照片。</li>
       </ul>
       <div class="dl-actions">
-        <a class="btn btn-primary btn-lg" data-release="zip" href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.8.0.02/librephotos-1.8.0.02-windows-x64.zip">
+        <a class="btn btn-primary btn-lg" data-release="zip" href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.8.0.03/librephotos-1.8.0.03-windows-x64.zip">
           <svg class="ico"><use href="#i-download"/></svg> 下载 ZIP（<span data-release="size-human">176.9 MiB</span>）
         </a>
         <a class="btn btn-ghost" href="changelog.html#releases">更新一览 <svg class="ico"><use href="#i-arrow"/></svg></a>
@@ -287,14 +287,14 @@
       </div>
     </div>
     <div class="dl-card">
-      <div class="dl-row"><span>版本</span><b data-release="version">1.8.0.02</b></div>
-      <div class="dl-row"><span>完成时间（北京时间）</span><b data-release="completed-at">2026-12-13 03:56</b></div>
-      <div class="dl-row"><span>文件大小</span><b><span data-release="bytes">185,471,083</span> 字节</b></div>
+      <div class="dl-row"><span>版本</span><b data-release="version">1.8.0.03</b></div>
+      <div class="dl-row"><span>完成时间（北京时间）</span><b data-release="completed-at">2026-12-13 04:58</b></div>
+      <div class="dl-row"><span>文件大小</span><b><span data-release="bytes">185,472,661</span> 字节</b></div>
       <div class="dl-row"><span>适用平台</span><b>Windows x64</b></div>
       <div class="dl-sha">
         <span>SHA256</span>
-        <code data-sha data-release="sha256">0f374e524d17a60f5f82bcd9ffe045868b76c709b383160946b4c47c29fa59ff</code>
-        <button class="copy-btn" type="button" data-release-copy="sha256" data-copy="0f374e524d17a60f5f82bcd9ffe045868b76c709b383160946b4c47c29fa59ff" aria-label="复制 SHA256"><svg class="ico"><use href="#i-copy"/></svg></button>
+        <code data-sha data-release="sha256">a70763cbcad96bc12275642fa1f171094ea43c8bad9e2b88fbbde59f2b09ec85</code>
+        <button class="copy-btn" type="button" data-release-copy="sha256" data-copy="a70763cbcad96bc12275642fa1f171094ea43c8bad9e2b88fbbde59f2b09ec85" aria-label="复制 SHA256"><svg class="ico"><use href="#i-copy"/></svg></button>
       </div>
       <p class="dl-hint">下载后可以先核对 SHA256，确认文件完整再解压。</p>
     </div>

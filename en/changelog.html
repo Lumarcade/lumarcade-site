@@ -46,7 +46,7 @@
       <a class="icon-btn" href="https://github.com/YuQueMAX/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub repository">
         <svg class="ico"><use href="#i-github"/></svg>
       </a>
-      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.8.0.02/librephotos-1.8.0.02-windows-x64.zip">
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.8.0.03/librephotos-1.8.0.03-windows-x64.zip">
         <svg class="ico"><use href="#i-download"/></svg> Download
       </a>
       <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="Open menu" aria-expanded="false">
@@ -91,8 +91,15 @@
             <tr><th scope="col">Version</th><th scope="col">Completed (Beijing time)</th><th scope="col">Size</th><th scope="col">Highlights</th><th scope="col">Download</th></tr>
           </thead>
           <tbody>
-          <tr id="release-1.8.0.02" class="is-latest">
-            <td><a href="#v1-8-0-02">1.8.0.02</a> <span class="tag tag-latest">Latest</span></td>
+          <tr id="release-1.8.0.03" class="is-latest">
+            <td><a href="#v1-8-0-03">1.8.0.03</a> <span class="tag tag-latest">Latest</span></td>
+            <td><time datetime="2026-12-13T04:58:00+08:00">2026-12-13 04:58</time></td>
+            <td>176.9 MiB</td>
+            <td>Fresh grids show sharp thumbnails again</td>
+            <td><span class="rel-links"><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.8.0.03/librephotos-1.8.0.03-windows-x64.zip">ZIP</a><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.8.0.03/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.8.0.02">
+            <td><a href="#v1-8-0-02">1.8.0.02</a></td>
             <td><time datetime="2026-12-13T03:56:00+08:00">2026-12-13 03:56</time></td>
             <td>176.9 MiB</td>
             <td>Settings page and window title fixed</td>
@@ -426,9 +433,21 @@
     </section>
 
     <ol class="log">
+      <!-- entry-start:1.8.0.03 -->
+      <li class="log-item" id="v1-8-0-03">
+        <div class="log-meta"><span class="ver">1.8.0.03</span><span class="tag tag-latest">Latest</span></div>
+        <h2>Fresh grids show sharp thumbnails again</h2>
+        <p class="log-lede">A new scan writes the 250px grid thumbnails again, so the grid no longer shows only the blurred placeholder.</p>
+        <ul>
+          <li>A scan writes `square_thumbnails_250` for every photo; the phone and desktop grids get sharp tiles again, and videos get theirs from the poster.</li>
+          <li>`librephotos.exe manage make_grid_squares` works again (it used to fail with `api.thumbnails.render has no attribute create_static_thumbnails`) and creates the missing folders.</li>
+          <li>On 1.8.0.02: install over it, then run Look for new photos once or `make_grid_squares` to fill the photos already in the library.</li>
+        </ul>
+      </li>
+      <!-- entry-end:1.8.0.03 -->
       <!-- entry-start:1.8.0.02 -->
       <li class="log-item" id="v1-8-0-02">
-        <div class="log-meta"><span class="ver">1.8.0.02</span><span class="tag tag-latest">Latest</span></div>
+        <div class="log-meta"><span class="ver">1.8.0.02</span></div>
         <h2>Settings page and window title fixed</h2>
         <p class="log-lede">Fixes the settings error of 1.8.0.01 and puts the Lumarcade name back in the page and window titles.</p>
         <ul>
