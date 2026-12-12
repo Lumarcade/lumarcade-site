@@ -46,7 +46,7 @@
       <a class="icon-btn" href="https://github.com/YuQueMAX/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub 仓库">
         <svg class="ico"><use href="#i-github"/></svg>
       </a>
-      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.8.0.03/librephotos-1.8.0.03-windows-x64.zip">
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.8.0.04/librephotos-1.8.0.04-windows-x64.zip">
         <svg class="ico"><use href="#i-download"/></svg> 下载
       </a>
       <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="展开菜单" aria-expanded="false">
@@ -90,8 +90,15 @@
             <tr><th scope="col">版本</th><th scope="col">完成时间（北京时间）</th><th scope="col">大小</th><th scope="col">要点</th><th scope="col">下载</th></tr>
           </thead>
           <tbody>
-          <tr id="release-1.8.0.03" class="is-latest">
-            <td><a href="#v1-8-0-03">1.8.0.03</a> <span class="tag tag-latest">最新</span></td>
+          <tr id="release-1.8.0.04" class="is-latest">
+            <td><a href="#v1-8-0-04">1.8.0.04</a> <span class="tag tag-latest">最新</span></td>
+            <td><time datetime="2026-12-13T06:42:00+08:00">2026-12-13 06:42</time></td>
+            <td>176.9 MiB</td>
+            <td>修好连播与漫游</td>
+            <td><span class="rel-links"><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.8.0.04/librephotos-1.8.0.04-windows-x64.zip">ZIP</a><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.8.0.04/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.8.0.03">
+            <td><a href="#v1-8-0-03">1.8.0.03</a></td>
             <td><time datetime="2026-12-13T04:58:00+08:00">2026-12-13 04:58</time></td>
             <td>176.9 MiB</td>
             <td>修好新装时间线的模糊网格</td>
@@ -432,9 +439,21 @@
     </section>
 
     <ol class="log">
+      <!-- entry-start:1.8.0.04 -->
+      <li class="log-item" id="v1-8-0-04">
+        <div class="log-meta"><span class="ver">1.8.0.04</span><span class="tag tag-latest">最新</span></div>
+        <h2>修好连播与漫游</h2>
+        <p class="log-lede">修复连播和漫游打不开、只显示无法播放或空白的问题。</p>
+        <ul>
+          <li>照片随机接口被同前缀的照片详情路由抢先匹配，返回 404；现在连播、漫游、私密漫游和移出图库等本地接口都能正常返回。</li>
+          <li>手机与电脑用同一套界面和服务，修复对两边同时生效，手机上不需要另装任何东西，刷新一次页面即可。</li>
+          <li>250px 网格缩略图的修复保持不变（1.8.0.03 已包含）。</li>
+        </ul>
+      </li>
+      <!-- entry-end:1.8.0.04 -->
       <!-- entry-start:1.8.0.03 -->
       <li class="log-item" id="v1-8-0-03">
-        <div class="log-meta"><span class="ver">1.8.0.03</span><span class="tag tag-latest">最新</span></div>
+        <div class="log-meta"><span class="ver">1.8.0.03</span></div>
         <h2>修好新装时间线的模糊网格</h2>
         <p class="log-lede">修复新扫描照片不生成 250px 网格缩略图的问题，网格不再只显示模糊占位。</p>
         <ul>

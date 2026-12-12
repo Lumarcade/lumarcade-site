@@ -46,7 +46,7 @@
       <a class="icon-btn" href="https://github.com/YuQueMAX/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub repository">
         <svg class="ico"><use href="#i-github"/></svg>
       </a>
-      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.8.0.03/librephotos-1.8.0.03-windows-x64.zip">
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.8.0.04/librephotos-1.8.0.04-windows-x64.zip">
         <svg class="ico"><use href="#i-download"/></svg> Download
       </a>
       <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="Open menu" aria-expanded="false">
@@ -91,8 +91,15 @@
             <tr><th scope="col">Version</th><th scope="col">Completed (Beijing time)</th><th scope="col">Size</th><th scope="col">Highlights</th><th scope="col">Download</th></tr>
           </thead>
           <tbody>
-          <tr id="release-1.8.0.03" class="is-latest">
-            <td><a href="#v1-8-0-03">1.8.0.03</a> <span class="tag tag-latest">Latest</span></td>
+          <tr id="release-1.8.0.04" class="is-latest">
+            <td><a href="#v1-8-0-04">1.8.0.04</a> <span class="tag tag-latest">Latest</span></td>
+            <td><time datetime="2026-12-13T06:42:00+08:00">2026-12-13 06:42</time></td>
+            <td>176.9 MiB</td>
+            <td>Reels and roam work again</td>
+            <td><span class="rel-links"><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.8.0.04/librephotos-1.8.0.04-windows-x64.zip">ZIP</a><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.8.0.04/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.8.0.03">
+            <td><a href="#v1-8-0-03">1.8.0.03</a></td>
             <td><time datetime="2026-12-13T04:58:00+08:00">2026-12-13 04:58</time></td>
             <td>176.9 MiB</td>
             <td>Fresh grids show sharp thumbnails again</td>
@@ -433,9 +440,21 @@
     </section>
 
     <ol class="log">
+      <!-- entry-start:1.8.0.04 -->
+      <li class="log-item" id="v1-8-0-04">
+        <div class="log-meta"><span class="ver">1.8.0.04</span><span class="tag tag-latest">Latest</span></div>
+        <h2>Reels and roam work again</h2>
+        <p class="log-lede">Reels and roam load their photos again, on the phone and on the desktop.</p>
+        <ul>
+          <li>The random-photos endpoint was taken by the photos detail route (same prefix) and answered 404; reels, roam, the private roam and the out-of-library endpoints now answer again.</li>
+          <li>The phone and the desktop run the same UI and server: one fix covers both, with nothing extra to install on the phone; a page refresh is enough.</li>
+          <li>The 250px grid thumbnails stay fixed (from 1.8.0.03).</li>
+        </ul>
+      </li>
+      <!-- entry-end:1.8.0.04 -->
       <!-- entry-start:1.8.0.03 -->
       <li class="log-item" id="v1-8-0-03">
-        <div class="log-meta"><span class="ver">1.8.0.03</span><span class="tag tag-latest">Latest</span></div>
+        <div class="log-meta"><span class="ver">1.8.0.03</span></div>
         <h2>Fresh grids show sharp thumbnails again</h2>
         <p class="log-lede">A new scan writes the 250px grid thumbnails again, so the grid no longer shows only the blurred placeholder.</p>
         <ul>
