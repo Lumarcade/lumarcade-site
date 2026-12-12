@@ -47,7 +47,7 @@
       <a class="icon-btn" href="https://github.com/YuQueMAX/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub 仓库">
         <svg class="ico"><use href="#i-github"/></svg>
       </a>
-      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.8.0.04/librephotos-1.8.0.04-windows-x64.zip">
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.8.0.05/librephotos-1.8.0.05-windows-x64.zip">
         <svg class="ico"><use href="#i-download"/></svg> 下载
       </a>
       <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="展开菜单" aria-expanded="false">
@@ -91,8 +91,15 @@
             <tr><th scope="col">版本</th><th scope="col">完成时间（北京时间）</th><th scope="col">大小</th><th scope="col">要点</th><th scope="col">下载</th></tr>
           </thead>
           <tbody>
-          <tr id="release-1.8.0.04" class="is-latest">
-            <td><a href="#v1-8-0-04">1.8.0.04</a> <span class="tag tag-latest">最新</span></td>
+          <tr id="release-1.8.0.05" class="is-latest">
+            <td><a href="#v1-8-0-05">1.8.0.05</a> <span class="tag tag-latest">最新</span></td>
+            <td><time datetime="2026-12-13T07:25:00+08:00">2026-12-13 07:25</time></td>
+            <td>176.9 MiB</td>
+            <td>设置里的 AI 修复与访问方式回来了</td>
+            <td><span class="rel-links"><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.8.0.05/librephotos-1.8.0.05-windows-x64.zip">ZIP</a><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.8.0.05/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.8.0.04">
+            <td><a href="#v1-8-0-04">1.8.0.04</a></td>
             <td><time datetime="2026-12-13T06:42:00+08:00">2026-12-13 06:42</time></td>
             <td>176.9 MiB</td>
             <td>修好连播与漫游</td>
@@ -440,9 +447,21 @@
     </section>
 
     <ol class="log">
+      <!-- entry-start:1.8.0.05 -->
+      <li class="log-item" id="v1-8-0-05">
+        <div class="log-meta"><span class="ver">1.8.0.05</span><span class="tag tag-latest">最新</span></div>
+        <h2>设置里的 AI 修复与访问方式回来了</h2>
+        <p class="log-lede">恢复丢失的 AI 修复与访问方式卡片，并加上直达使用手册的入口。</p>
+        <ul>
+          <li>「AI 修复」卡片回到管理区域，可以重新在界面里配置 ComfyUI 地址、分辨率、帧数与提示词。</li>
+          <li>「访问方式」卡片回到图库设置，显示局域网和隧道地址、当前访问是 HTTP 还是 HTTPS。</li>
+          <li>两张卡片右上角加了「使用指南 →」，点开直达官网手册的对应章节。</li>
+        </ul>
+      </li>
+      <!-- entry-end:1.8.0.05 -->
       <!-- entry-start:1.8.0.04 -->
       <li class="log-item" id="v1-8-0-04">
-        <div class="log-meta"><span class="ver">1.8.0.04</span><span class="tag tag-latest">最新</span></div>
+        <div class="log-meta"><span class="ver">1.8.0.04</span></div>
         <h2>修好连播与漫游</h2>
         <p class="log-lede">修复连播和漫游打不开、只显示无法播放或空白的问题。</p>
         <ul>
