@@ -47,7 +47,7 @@
       <a class="icon-btn" href="https://github.com/YuQueMAX/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub 仓库">
         <svg class="ico"><use href="#i-github"/></svg>
       </a>
-      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.8.0.05/librephotos-1.8.0.05-windows-x64.zip">
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.8.0.06/librephotos-1.8.0.06-windows-x64.zip">
         <svg class="ico"><use href="#i-download"/></svg> 下载
       </a>
       <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="展开菜单" aria-expanded="false">
@@ -91,8 +91,15 @@
             <tr><th scope="col">版本</th><th scope="col">完成时间（北京时间）</th><th scope="col">大小</th><th scope="col">要点</th><th scope="col">下载</th></tr>
           </thead>
           <tbody>
-          <tr id="release-1.8.0.05" class="is-latest">
-            <td><a href="#v1-8-0-05">1.8.0.05</a> <span class="tag tag-latest">最新</span></td>
+          <tr id="release-1.8.0.06" class="is-latest">
+            <td><a href="#v1-8-0-06">1.8.0.06</a> <span class="tag tag-latest">最新</span></td>
+            <td><time datetime="2026-12-16T15:55:00+08:00">2026-12-16 15:55</time></td>
+            <td>177.0 MiB</td>
+            <td>私密手势解锁、文件名搜索与连播体验升级</td>
+            <td><span class="rel-links"><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.8.0.06/librephotos-1.8.0.06-windows-x64.zip">ZIP</a><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.8.0.06/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.8.0.05">
+            <td><a href="#v1-8-0-05">1.8.0.05</a></td>
             <td><time datetime="2026-12-13T07:25:00+08:00">2026-12-13 07:25</time></td>
             <td>176.9 MiB</td>
             <td>设置里的 AI 修复与访问方式回来了</td>
@@ -447,9 +454,21 @@
     </section>
 
     <ol class="log">
+      <!-- entry-start:1.8.0.06 -->
+      <li class="log-item" id="v1-8-0-06">
+        <div class="log-meta"><span class="ver">1.8.0.06</span><span class="tag tag-latest">最新</span></div>
+        <h2>私密手势解锁、文件名搜索与连播体验升级</h2>
+        <p class="log-lede">新增私密空间九宫格手势解锁、按主文件名搜索与视频连播多项交互优化，并在管理设置中加入运行诊断卡片。</p>
+        <ul>
+          <li>私密空间九宫格手势解锁：支持启用手势解锁（至少连接 4 个点，二次绘制确认、修改与清除），可切换默认解锁方式（手势解锁或口令解锁），独立私密门页面同样支持手势与口令切换。</li>
+          <li>视频连播与播放体验：连播页新增收藏/取消收藏快捷按钮，支持记忆倍速与播放进度并在切换视频时保持；双击底部「视频」标签可直接进入连播页；优化视频播放错误提示。</li>
+          <li>按文件名搜索：关键词搜索新增按主文件名检索（忽略大小写，不匹配父目录名），搜索提示同步说明支持的检索范围（文件名、人物、地点、标签/事物、描述、图中文字与拍摄日期）。</li>
+        </ul>
+      </li>
+      <!-- entry-end:1.8.0.06 -->
       <!-- entry-start:1.8.0.05 -->
       <li class="log-item" id="v1-8-0-05">
-        <div class="log-meta"><span class="ver">1.8.0.05</span><span class="tag tag-latest">最新</span></div>
+        <div class="log-meta"><span class="ver">1.8.0.05</span></div>
         <h2>设置里的 AI 修复与访问方式回来了</h2>
         <p class="log-lede">恢复丢失的 AI 修复与访问方式卡片，并加上直达使用手册的入口。</p>
         <ul>
