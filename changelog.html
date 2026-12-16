@@ -47,7 +47,7 @@
       <a class="icon-btn" href="https://github.com/YuQueMAX/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub 仓库">
         <svg class="ico"><use href="#i-github"/></svg>
       </a>
-      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.8.0.08/librephotos-1.8.0.08-windows-x64.zip">
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.8.0.09/librephotos-1.8.0.09-windows-x64.zip">
         <svg class="ico"><use href="#i-download"/></svg> 下载
       </a>
       <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="展开菜单" aria-expanded="false">
@@ -91,8 +91,15 @@
             <tr><th scope="col">版本</th><th scope="col">完成时间（北京时间）</th><th scope="col">大小</th><th scope="col">要点</th><th scope="col">下载</th></tr>
           </thead>
           <tbody>
-          <tr id="release-1.8.0.08" class="is-latest">
-            <td><a href="#v1-8-0-08">1.8.0.08</a> <span class="tag tag-latest">最新</span></td>
+          <tr id="release-1.8.0.09" class="is-latest">
+            <td><a href="#v1-8-0-09">1.8.0.09</a> <span class="tag tag-latest">最新</span></td>
+            <td><time datetime="2026-12-17T02:58:00+08:00">2026-12-17 02:58</time></td>
+            <td>177.0 MiB</td>
+            <td>重点更新</td>
+            <td><span class="rel-links"><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.8.0.09/librephotos-1.8.0.09-windows-x64.zip">ZIP</a><a href="https://github.com/YuQueMAX/Lumarcade/releases/download/1.8.0.09/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.8.0.08">
+            <td><a href="#v1-8-0-08">1.8.0.08</a></td>
             <td><time datetime="2026-12-17T01:05:00+08:00">2026-12-17 01:05</time></td>
             <td>176.9 MiB</td>
             <td>运行诊断分级、检索性能优化与 Windows 隔离维护</td>
@@ -468,9 +475,21 @@
     </section>
 
     <ol class="log">
+      <!-- entry-start:1.8.0.09 -->
+      <li class="log-item" id="v1-8-0-09">
+        <div class="log-meta"><span class="ver">1.8.0.09</span><span class="tag tag-latest">最新</span></div>
+        <h2>重点更新</h2>
+        <p class="log-lede">主图库与私密空间严格隔离：清空主图库回收站、重复项检测与统计、完整性报告均排除私密空间条目；移入/移出私密空间后立即刷新主图库与月份计数；</p>
+        <ul>
+          <li>主图库与私密空间严格隔离：清空主图库回收站、重复项检测与统计、完整性报告均排除私密空间条目；移入/移出私密空间后立即刷新主图库与月份计数；</li>
+          <li>私密空间入口与设置收口：解锁与进入拆分为两步按钮，私密空间侧边栏新增「退出私密空间」，口令与手势设置统一迁入「设置 -&gt; 私密空间」；</li>
+          <li>重复项与完整性体验升级：重复项审核弹窗支持分批加载与流畅纵滑，卡片新增视频时长、目录与文件名展示；完整性页新增文件名展示与「重新扫描并修复」操作；</li>
+        </ul>
+      </li>
+      <!-- entry-end:1.8.0.09 -->
       <!-- entry-start:1.8.0.08 -->
       <li class="log-item" id="v1-8-0-08">
-        <div class="log-meta"><span class="ver">1.8.0.08</span><span class="tag tag-latest">最新</span></div>
+        <div class="log-meta"><span class="ver">1.8.0.08</span></div>
         <h2>运行诊断分级、检索性能优化与 Windows 隔离维护</h2>
         <p class="log-lede">本版本为运行诊断引入快速与完整检查分级、优化文件名检索与连播内存驻留，并完善 Windows 路由隔离、媒体兼容与任务轮询机制。</p>
         <ul>
