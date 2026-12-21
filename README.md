@@ -1,5 +1,7 @@
 # Lumarcade
 
+[![MITNC Pulse](https://mitncpulse.dev/badges/1483140646.svg)](https://mitncpulse.dev/#repo/Lumarcade/lumarcade-site)
+
 Lumarcade 的官方网站：https://lumarcade.asia/
 
 - 中文首页：https://lumarcade.asia/
