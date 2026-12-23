@@ -47,7 +47,7 @@
       <a class="icon-btn" href="https://github.com/Lumarcade/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub repository">
         <svg class="ico"><use href="#i-github"/></svg>
       </a>
-      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.03/librephotos-1.9.0.03-windows-x64.zip">
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.04/librephotos-1.9.0.04-windows-x64.zip">
         <svg class="ico"><use href="#i-download"/></svg> Download
       </a>
       <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="Open menu" aria-expanded="false">
@@ -92,8 +92,15 @@
             <tr><th scope="col">Version</th><th scope="col">Completed (Beijing time)</th><th scope="col">Size</th><th scope="col">Highlights</th><th scope="col">Download</th></tr>
           </thead>
           <tbody>
-          <tr id="release-1.9.0.03" class="is-latest">
-            <td><a href="../changelog.html#v1-9-0-03">1.9.0.03</a> <span class="tag tag-latest">Latest</span></td>
+          <tr id="release-1.9.0.04" class="is-latest">
+            <td><a href="#v1-9-0-04">1.9.0.04</a> <span class="tag tag-latest">Latest</span></td>
+            <td><time datetime="2026-12-24T06:40:00+08:00">2026-12-24 06:40</time></td>
+            <td>233.3 MiB</td>
+            <td>Mobile Reels, PWA Icons &amp; API Refinements</td>
+            <td><span class="rel-links"><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.04/librephotos-1.9.0.04-windows-x64.zip">ZIP</a><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.04/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.9.0.03">
+            <td><a href="../changelog.html#v1-9-0-03">1.9.0.03</a></td>
             <td><time datetime="2026-12-24T01:31:00+08:00">2026-12-24 01:31</time></td>
             <td>250.9 MiB</td>
             <td>Chinese release notes</td>
@@ -497,9 +504,21 @@
     </section>
 
     <ol class="log">
+      <!-- entry-start:1.9.0.04 -->
+      <li class="log-item" id="v1-9-0-04">
+        <div class="log-meta"><span class="ver">1.9.0.04</span><span class="tag tag-latest">Latest</span></div>
+        <h2>Mobile Reels, PWA Icons &amp; API Refinements</h2>
+        <p class="log-lede">This release improves mobile reels playback stability and home-screen app icons, adds story API serializers, and clarifies ComfyUI status messages. No database schema changes are required for upgrading.</p>
+        <ul>
+          <li>Fixed reels seek bar snap-back during scrubbing and added touch swipe navigation while in fullscreen mode.</li>
+          <li>Improved mobile (including iOS Safari) video decoder cleanup in reels to reduce crashes and refined top and bottom control spacing to prevent overlap.</li>
+          <li>Added iOS `apple-touch-icon` and Android maskable home-screen icons alongside dark launch splash and Web App Manifest updates.</li>
+        </ul>
+      </li>
+      <!-- entry-end:1.9.0.04 -->
       <!-- entry-start:1.9.0.01 -->
       <li class="log-item" id="v1-9-0-01">
-        <div class="log-meta"><span class="ver">1.9.0.01</span><span class="tag tag-latest">Latest</span></div>
+        <div class="log-meta"><span class="ver">1.9.0.01</span></div>
         <h2>Highlights</h2>
         <p class="log-lede">The update integrates upstream improvements and refines the library experience.</p>
         <ul>

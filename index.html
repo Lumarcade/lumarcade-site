@@ -71,7 +71,7 @@
       <a class="icon-btn" href="https://github.com/Lumarcade/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub 仓库">
         <svg class="ico"><use href="#i-github"/></svg>
       </a>
-      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.03/librephotos-1.9.0.03-windows-x64.zip">
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.04/librephotos-1.9.0.04-windows-x64.zip">
         <svg class="ico"><use href="#i-download"/></svg> 下载
       </a>
       <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="展开菜单" aria-expanded="false">
@@ -88,18 +88,18 @@
   <div class="hero-grain" aria-hidden="true"></div>
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <p class="eyebrow" style="font-size:15px;font-weight:600;letter-spacing:.06em"><span class="dot"></span> Windows 定制版 · <span data-release="version">1.9.0.03</span> <span style="margin-left:10px;padding:3px 10px;border-radius:999px;background:rgba(99,102,241,.22);border:1px solid rgba(129,140,248,.55);color:#e0e7ff;font-size:14px;font-weight:700;letter-spacing:.04em">MITNC-1.0 协议</span></p>
+      <p class="eyebrow" style="font-size:15px;font-weight:600;letter-spacing:.06em"><span class="dot"></span> Windows 定制版 · <span data-release="version">1.9.0.04</span> <span style="margin-left:10px;padding:3px 10px;border-radius:999px;background:rgba(99,102,241,.22);border:1px solid rgba(129,140,248,.55);color:#e0e7ff;font-size:14px;font-weight:700;letter-spacing:.04em">MITNC-1.0 协议</span></p>
       <h1>照片和视频，<br>留在你自己的电脑里。</h1>
       <p class="lede">Lumarcade 是 LibrePhotos 的 Windows 本地定制版。主要界面已汉化，解压即用，不需要 Docker；人脸识别、语义搜索、缩略图，全部在你自己的机器上跑完。</p>
       <div class="hero-actions">
-        <a class="btn btn-primary btn-lg" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.03/librephotos-1.9.0.03-windows-x64.zip">
+        <a class="btn btn-primary btn-lg" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.04/librephotos-1.9.0.04-windows-x64.zip">
           <svg class="ico"><use href="#i-windows"/></svg> 下载 Windows 版
         </a>
         <a class="btn btn-ghost btn-lg" href="#screens">先看看界面</a>
         <a class="btn btn-ghost btn-lg" href="https://github.com/Lumarcade/Lumarcade" target="_blank" rel="noopener"><span aria-hidden="true">★</span> 在 GitHub 上 Star</a>
       </div>
       <p class="hero-meta">
-        <span data-release="size-human">250.9 MiB</span><span class="sep">·</span><span>Windows 10 / 11 x64</span><span class="sep">·</span><span>MITNC-1.0 源码可用</span><span class="sep">·</span><span>不需要管理员权限</span>
+        <span data-release="size-human">233.3 MiB</span><span class="sep">·</span><span>Windows 10 / 11 x64</span><span class="sep">·</span><span>MITNC-1.0 源码可用</span><span class="sep">·</span><span>不需要管理员权限</span>
       </p>
     </div>
     <div class="hero-visual">
@@ -273,30 +273,30 @@
   <div class="wrap download-grid">
     <div class="dl-copy">
       <p class="kicker">下载</p>
-      <h2>最新版 <span data-release="version">1.9.0.03</span></h2>
-      <p class="section-lede" data-release="lede">本版本针对图库健康统计、漫游抽样、私密空间列表与磁盘扫描以及前端大列表交互做了多项底层优化，提升日常浏览与管理响应速度，无数据库结构变更，可直接覆盖升级。</p>
+      <h2>最新版 <span data-release="version">1.9.0.04</span></h2>
+      <p class="section-lede" data-release="lede">本版本重点改善移动端连播视频浏览与主屏幕安装体验，补全故事线接口序列化器并明确 ComfyUI 检测提示文案，无数据库结构变更，可直接覆盖升级。</p>
       <ul class="dl-notes" data-release="highlights">
-        <li>优化图库健康检查接口，预加载重复组关联主文件并合并回收站统计查询，消除按重复组递增的 N+1 数据库查询。</li>
-        <li>优化照片漫游与私密空间漫游接口，改为先取主键列表再随机抽样回表，避免全表随机排序开销。</li>
-        <li>优化私密空间列表与全量诊断扫描，改为单次目录扫描批量判断缩略图存在性，并对纯文本名称列表改用字段投影查询减少内存占用。</li>
+        <li>优化连播拖动进度条体验，避免松手后出现进度回跳，并补充全屏状态下的上下触控滑动切换支持。</li>
+        <li>改进移动端（含 iOS Safari）连播视频解码器及时清理策略以降低崩溃风险，并优化顶部与底部操作控件的避让排布。</li>
+        <li>新增 iOS `apple-touch-icon` 与 Android 自适应无边框桌面图标（maskable icons），完善深色启动闪屏与 Web App Manifest 配置。</li>
       </ul>
       <div class="dl-actions">
-        <a class="btn btn-primary btn-lg" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.03/librephotos-1.9.0.03-windows-x64.zip">
-          <svg class="ico"><use href="#i-download"/></svg> 下载 ZIP（<span data-release="size-human">250.9 MiB</span>）
+        <a class="btn btn-primary btn-lg" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.04/librephotos-1.9.0.04-windows-x64.zip">
+          <svg class="ico"><use href="#i-download"/></svg> 下载 ZIP（<span data-release="size-human">233.3 MiB</span>）
         </a>
         <a class="btn btn-ghost" href="changelog.html#releases">更新一览 <svg class="ico"><use href="#i-arrow"/></svg></a>
         <a class="btn btn-ghost" href="https://github.com/Lumarcade/Lumarcade/releases" target="_blank" rel="noopener">全部版本 <svg class="ico"><use href="#i-arrow"/></svg></a>
       </div>
     </div>
     <div class="dl-card">
-      <div class="dl-row"><span>版本</span><b data-release="version">1.9.0.03</b></div>
-      <div class="dl-row"><span>完成时间（北京时间）</span><b data-release="completed-at">2026-12-24 01:31</b></div>
-      <div class="dl-row"><span>文件大小</span><b><span data-release="bytes">263,114,774</span> 字节</b></div>
+      <div class="dl-row"><span>版本</span><b data-release="version">1.9.0.04</b></div>
+      <div class="dl-row"><span>完成时间（北京时间）</span><b data-release="completed-at">2026-12-24 06:40</b></div>
+      <div class="dl-row"><span>文件大小</span><b><span data-release="bytes">244,681,763</span> 字节</b></div>
       <div class="dl-row"><span>适用平台</span><b>Windows x64</b></div>
       <div class="dl-sha">
         <span>SHA256</span>
-        <code data-sha data-release="sha256">b122d20d6275131bee9ef5ea714815bd91fa4962a6b818237cab23ef86ba485b</code>
-        <button class="copy-btn" type="button" data-release-copy="sha256" data-copy="b122d20d6275131bee9ef5ea714815bd91fa4962a6b818237cab23ef86ba485b" aria-label="复制 SHA256"><svg class="ico"><use href="#i-copy"/></svg></button>
+        <code data-sha data-release="sha256">eb9acd65e48acfef040bc8a76144fe5ce9c2fde4679caeff11a5b99e4b38e29e</code>
+        <button class="copy-btn" type="button" data-release-copy="sha256" data-copy="eb9acd65e48acfef040bc8a76144fe5ce9c2fde4679caeff11a5b99e4b38e29e" aria-label="复制 SHA256"><svg class="ico"><use href="#i-copy"/></svg></button>
       </div>
       <p class="dl-hint">下载后可以先核对 SHA256，确认文件完整再解压。</p>
     </div>

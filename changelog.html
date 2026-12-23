@@ -47,7 +47,7 @@
       <a class="icon-btn" href="https://github.com/Lumarcade/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub 仓库">
         <svg class="ico"><use href="#i-github"/></svg>
       </a>
-      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.03/librephotos-1.9.0.03-windows-x64.zip">
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.04/librephotos-1.9.0.04-windows-x64.zip">
         <svg class="ico"><use href="#i-download"/></svg> 下载
       </a>
       <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="展开菜单" aria-expanded="false">
@@ -91,8 +91,15 @@
             <tr><th scope="col">版本</th><th scope="col">完成时间（北京时间）</th><th scope="col">大小</th><th scope="col">要点</th><th scope="col">下载</th></tr>
           </thead>
           <tbody>
-          <tr id="release-1.9.0.03" class="is-latest">
-            <td><a href="#v1-9-0-03">1.9.0.03</a> <span class="tag tag-latest">最新</span></td>
+          <tr id="release-1.9.0.04" class="is-latest">
+            <td><a href="#v1-9-0-04">1.9.0.04</a> <span class="tag tag-latest">最新</span></td>
+            <td><time datetime="2026-12-24T06:40:00+08:00">2026-12-24 06:40</time></td>
+            <td>233.3 MiB</td>
+            <td>移动端连播、桌面图标与交互体验优化</td>
+            <td><span class="rel-links"><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.04/librephotos-1.9.0.04-windows-x64.zip">ZIP</a><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.04/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.9.0.03">
+            <td><a href="#v1-9-0-03">1.9.0.03</a></td>
             <td><time datetime="2026-12-24T01:31:00+08:00">2026-12-24 01:31</time></td>
             <td>250.9 MiB</td>
             <td>性能与交互优化</td>
@@ -496,9 +503,21 @@
     </section>
 
     <ol class="log">
+      <!-- entry-start:1.9.0.04 -->
+      <li class="log-item" id="v1-9-0-04">
+        <div class="log-meta"><span class="ver">1.9.0.04</span><span class="tag tag-latest">最新</span></div>
+        <h2>移动端连播、桌面图标与交互体验优化</h2>
+        <p class="log-lede">本版本重点改善移动端连播视频浏览与主屏幕安装体验，补全故事线接口序列化器并明确 ComfyUI 检测提示文案，无数据库结构变更，可直接覆盖升级。</p>
+        <ul>
+          <li>优化连播拖动进度条体验，避免松手后出现进度回跳，并补充全屏状态下的上下触控滑动切换支持。</li>
+          <li>改进移动端（含 iOS Safari）连播视频解码器及时清理策略以降低崩溃风险，并优化顶部与底部操作控件的避让排布。</li>
+          <li>新增 iOS `apple-touch-icon` 与 Android 自适应无边框桌面图标（maskable icons），完善深色启动闪屏与 Web App Manifest 配置。</li>
+        </ul>
+      </li>
+      <!-- entry-end:1.9.0.04 -->
       <!-- entry-start:1.9.0.03 -->
       <li class="log-item" id="v1-9-0-03">
-        <div class="log-meta"><span class="ver">1.9.0.03</span><span class="tag tag-latest">最新</span></div>
+        <div class="log-meta"><span class="ver">1.9.0.03</span></div>
         <h2>性能与交互优化</h2>
         <p class="log-lede">本版本针对图库健康统计、漫游抽样、私密空间列表与磁盘扫描以及前端大列表交互做了多项底层优化，提升日常浏览与管理响应速度，无数据库结构变更，可直接覆盖升级。</p>
         <ul>
