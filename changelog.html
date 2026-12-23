@@ -47,7 +47,7 @@
       <a class="icon-btn" href="https://github.com/Lumarcade/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub 仓库">
         <svg class="ico"><use href="#i-github"/></svg>
       </a>
-      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.01/librephotos-1.9.0.01-windows-x64.zip">
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.03/librephotos-1.9.0.03-windows-x64.zip">
         <svg class="ico"><use href="#i-download"/></svg> 下载
       </a>
       <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="展开菜单" aria-expanded="false">
@@ -91,8 +91,15 @@
             <tr><th scope="col">版本</th><th scope="col">完成时间（北京时间）</th><th scope="col">大小</th><th scope="col">要点</th><th scope="col">下载</th></tr>
           </thead>
           <tbody>
-          <tr id="release-1.9.0.01" class="is-latest">
-            <td><a href="#v1-9-0-01">1.9.0.01</a> <span class="tag tag-latest">最新</span></td>
+          <tr id="release-1.9.0.03" class="is-latest">
+            <td><a href="#v1-9-0-03">1.9.0.03</a> <span class="tag tag-latest">最新</span></td>
+            <td><time datetime="2026-12-24T01:31:00+08:00">2026-12-24 01:31</time></td>
+            <td>250.9 MiB</td>
+            <td>性能与交互优化</td>
+            <td><span class="rel-links"><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.03/librephotos-1.9.0.03-windows-x64.zip">ZIP</a><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.03/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.9.0.01">
+            <td><a href="#v1-9-0-01">1.9.0.01</a></td>
             <td><time datetime="2026-12-19T15:39:00+08:00">2026-12-19 15:39</time></td>
             <td>164.6 MiB</td>
             <td>重点更新</td>
@@ -489,9 +496,21 @@
     </section>
 
     <ol class="log">
+      <!-- entry-start:1.9.0.03 -->
+      <li class="log-item" id="v1-9-0-03">
+        <div class="log-meta"><span class="ver">1.9.0.03</span><span class="tag tag-latest">最新</span></div>
+        <h2>性能与交互优化</h2>
+        <p class="log-lede">本版本针对图库健康统计、漫游抽样、私密空间列表与磁盘扫描以及前端大列表交互做了多项底层优化，提升日常浏览与管理响应速度，无数据库结构变更，可直接覆盖升级。</p>
+        <ul>
+          <li>优化图库健康检查接口，预加载重复组关联主文件并合并回收站统计查询，消除按重复组递增的 N+1 数据库查询。</li>
+          <li>优化照片漫游与私密空间漫游接口，改为先取主键列表再随机抽样回表，避免全表随机排序开销。</li>
+          <li>优化私密空间列表与全量诊断扫描，改为单次目录扫描批量判断缩略图存在性，并对纯文本名称列表改用字段投影查询减少内存占用。</li>
+        </ul>
+      </li>
+      <!-- entry-end:1.9.0.03 -->
       <!-- entry-start:1.9.0.01 -->
       <li class="log-item" id="v1-9-0-01">
-        <div class="log-meta"><span class="ver">1.9.0.01</span><span class="tag tag-latest">最新</span></div>
+        <div class="log-meta"><span class="ver">1.9.0.01</span></div>
         <h2>重点更新</h2>
         <p class="log-lede">整合上游更新，完善图库浏览、搜索和设置体验。</p>
         <ul>
