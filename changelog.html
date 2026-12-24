@@ -47,7 +47,7 @@
       <a class="icon-btn" href="https://github.com/Lumarcade/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub 仓库">
         <svg class="ico"><use href="#i-github"/></svg>
       </a>
-      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.05/librephotos-1.9.0.05-windows-x64.zip">
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.06/librephotos-1.9.0.06-windows-x64.zip">
         <svg class="ico"><use href="#i-download"/></svg> 下载
       </a>
       <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="展开菜单" aria-expanded="false">
@@ -91,8 +91,15 @@
             <tr><th scope="col">版本</th><th scope="col">完成时间（北京时间）</th><th scope="col">大小</th><th scope="col">要点</th><th scope="col">下载</th></tr>
           </thead>
           <tbody>
-          <tr id="release-1.9.0.05" class="is-latest">
-            <td><a href="#v1-9-0-05">1.9.0.05</a> <span class="tag tag-latest">最新</span></td>
+          <tr id="release-1.9.0.06" class="is-latest">
+            <td><a href="#v1-9-0-06">1.9.0.06</a> <span class="tag tag-latest">最新</span></td>
+            <td><time datetime="2026-12-25T02:28:00+08:00">2026-12-25 02:28</time></td>
+            <td>233.4 MiB</td>
+            <td>独立版更名、往日盲盒与局域网端口提示优化</td>
+            <td><span class="rel-links"><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.06/librephotos-1.9.0.06-windows-x64.zip">ZIP</a><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.06/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.9.0.05">
+            <td><a href="#v1-9-0-05">1.9.0.05</a></td>
             <td><time datetime="2026-12-24T17:24:00+08:00">2026-12-24 17:24</time></td>
             <td>142.6 MiB</td>
             <td>搜索命中依据徽章与 Windows 稳定性采样工具</td>
@@ -510,9 +517,21 @@
     </section>
 
     <ol class="log">
+      <!-- entry-start:1.9.0.06 -->
+      <li class="log-item" id="v1-9-0-06">
+        <div class="log-meta"><span class="ver">1.9.0.06</span><span class="tag tag-latest">最新</span></div>
+        <h2>独立版更名、往日盲盒与局域网端口提示优化</h2>
+        <p class="log-lede">本版本将 Windows 独立版主程序正式更名为 `lumarcade.exe`，新增「往日盲盒」随机回忆功能，并优化局域网访问弹窗中的端口提示，无破坏性数据库变更。</p>
+        <ul>
+          <li>将 Windows 独立版构建产物与运行时主程序可执行文件正式更名为 `lumarcade.exe`，并同步更新独立启动、托盘控制与冒烟脚本入口。</li>
+          <li>新增「往日盲盒」（#26）随机回忆功能：新增 `/api/windows/blind-box/` 接口与前端盲盒入口，按账号隔离范围随机抽取历史回忆内容。</li>
+          <li>优化局域网二维码访问弹窗中的端口说明提示，帮助在多端口或局域网环境下更快确认访问地址。</li>
+        </ul>
+      </li>
+      <!-- entry-end:1.9.0.06 -->
       <!-- entry-start:1.9.0.05 -->
       <li class="log-item" id="v1-9-0-05">
-        <div class="log-meta"><span class="ver">1.9.0.05</span><span class="tag tag-latest">最新</span></div>
+        <div class="log-meta"><span class="ver">1.9.0.05</span></div>
         <h2>搜索命中依据徽章与 Windows 稳定性采样工具</h2>
         <p class="log-lede">本版本在搜索结果页新增单条「命中依据徽章」展示，并内置 Windows 独立包只读性能基线与 24 小时稳定性采样脚本，无数据库结构变更，可直接覆盖升级。</p>
         <ul>
