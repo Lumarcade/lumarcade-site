@@ -47,7 +47,7 @@
       <a class="icon-btn" href="https://github.com/Lumarcade/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub repository">
         <svg class="ico"><use href="#i-github"/></svg>
       </a>
-      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.04/librephotos-1.9.0.04-windows-x64.zip">
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.05/librephotos-1.9.0.05-windows-x64.zip">
         <svg class="ico"><use href="#i-download"/></svg> Download
       </a>
       <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="Open menu" aria-expanded="false">
@@ -92,8 +92,15 @@
             <tr><th scope="col">Version</th><th scope="col">Completed (Beijing time)</th><th scope="col">Size</th><th scope="col">Highlights</th><th scope="col">Download</th></tr>
           </thead>
           <tbody>
-          <tr id="release-1.9.0.04" class="is-latest">
-            <td><a href="#v1-9-0-04">1.9.0.04</a> <span class="tag tag-latest">Latest</span></td>
+          <tr id="release-1.9.0.05" class="is-latest">
+            <td><a href="#v1-9-0-05">1.9.0.05</a> <span class="tag tag-latest">Latest</span></td>
+            <td><time datetime="2026-12-24T17:24:00+08:00">2026-12-24 17:24</time></td>
+            <td>142.6 MiB</td>
+            <td>Search Match Reason Badges &amp; Windows Stability Sampler</td>
+            <td><span class="rel-links"><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.05/librephotos-1.9.0.05-windows-x64.zip">ZIP</a><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.05/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.9.0.04">
+            <td><a href="#v1-9-0-04">1.9.0.04</a></td>
             <td><time datetime="2026-12-24T06:40:00+08:00">2026-12-24 06:40</time></td>
             <td>233.3 MiB</td>
             <td>Mobile Reels, PWA Icons &amp; API Refinements</td>
@@ -504,9 +511,21 @@
     </section>
 
     <ol class="log">
+      <!-- entry-start:1.9.0.05 -->
+      <li class="log-item" id="v1-9-0-05">
+        <div class="log-meta"><span class="ver">1.9.0.05</span><span class="tag tag-latest">Latest</span></div>
+        <h2>Search Match Reason Badges &amp; Windows Stability Sampler</h2>
+        <p class="log-lede">This release adds per-item search match reason badges in search results and introduces a read-only performance baseline and 24-hour stability sampling script for Windows standalone builds. No database schema changes are required for upgrading.</p>
+        <ul>
+          <li>Added lightweight `match_reasons` annotations to search result items across six dimensions (`filename`, `ocr`, `person`, `location`, `caption`, and `tag`) using constant-count bulk queries, while strictly excluding trashed, removed, or cross-door private items and respecting library sharing grants.</li>
+          <li>Rendered compact semi-transparent match reason pills in the bottom-right corner of search result tiles (capped at 2 visible badges with a `+N` overflow indicator) for both desktop and mobile viewports without obstructing the subject, complete with English and Simplified Chinese translations.</li>
+          <li>Added a read-only performance and soak sampling CLI script (`apps/backend/scripts/windows_perf_soak.py`) supporting `smoke` and `soak-24h` modes to collect process-tree RSS memory, handle counts, and read-only `GET` endpoint latency percentiles, exporting JSON and Markdown reports.</li>
+        </ul>
+      </li>
+      <!-- entry-end:1.9.0.05 -->
       <!-- entry-start:1.9.0.04 -->
       <li class="log-item" id="v1-9-0-04">
-        <div class="log-meta"><span class="ver">1.9.0.04</span><span class="tag tag-latest">Latest</span></div>
+        <div class="log-meta"><span class="ver">1.9.0.04</span></div>
         <h2>Mobile Reels, PWA Icons &amp; API Refinements</h2>
         <p class="log-lede">This release improves mobile reels playback stability and home-screen app icons, adds story API serializers, and clarifies ComfyUI status messages. No database schema changes are required for upgrading.</p>
         <ul>

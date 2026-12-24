@@ -47,7 +47,7 @@
       <a class="icon-btn" href="https://github.com/Lumarcade/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub 仓库">
         <svg class="ico"><use href="#i-github"/></svg>
       </a>
-      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.04/librephotos-1.9.0.04-windows-x64.zip">
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.05/librephotos-1.9.0.05-windows-x64.zip">
         <svg class="ico"><use href="#i-download"/></svg> 下载
       </a>
       <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="展开菜单" aria-expanded="false">
@@ -91,8 +91,15 @@
             <tr><th scope="col">版本</th><th scope="col">完成时间（北京时间）</th><th scope="col">大小</th><th scope="col">要点</th><th scope="col">下载</th></tr>
           </thead>
           <tbody>
-          <tr id="release-1.9.0.04" class="is-latest">
-            <td><a href="#v1-9-0-04">1.9.0.04</a> <span class="tag tag-latest">最新</span></td>
+          <tr id="release-1.9.0.05" class="is-latest">
+            <td><a href="#v1-9-0-05">1.9.0.05</a> <span class="tag tag-latest">最新</span></td>
+            <td><time datetime="2026-12-24T17:24:00+08:00">2026-12-24 17:24</time></td>
+            <td>142.6 MiB</td>
+            <td>搜索命中依据徽章与 Windows 稳定性采样工具</td>
+            <td><span class="rel-links"><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.05/librephotos-1.9.0.05-windows-x64.zip">ZIP</a><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.05/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.9.0.04">
+            <td><a href="#v1-9-0-04">1.9.0.04</a></td>
             <td><time datetime="2026-12-24T06:40:00+08:00">2026-12-24 06:40</time></td>
             <td>233.3 MiB</td>
             <td>移动端连播、桌面图标与交互体验优化</td>
@@ -503,9 +510,21 @@
     </section>
 
     <ol class="log">
+      <!-- entry-start:1.9.0.05 -->
+      <li class="log-item" id="v1-9-0-05">
+        <div class="log-meta"><span class="ver">1.9.0.05</span><span class="tag tag-latest">最新</span></div>
+        <h2>搜索命中依据徽章与 Windows 稳定性采样工具</h2>
+        <p class="log-lede">本版本在搜索结果页新增单条「命中依据徽章」展示，并内置 Windows 独立包只读性能基线与 24 小时稳定性采样脚本，无数据库结构变更，可直接覆盖升级。</p>
+        <ul>
+          <li>在搜索结果返回链路中为每条命中项目附带轻量 `match_reasons` 字段，按文件名（`filename`）、图中文字（`ocr`）、人物（`person`）、地点（`location`）、画面描述（`caption`）与标签（`tag`）六个维度进行常量次批量标注，严格过滤回收站、已移除及跨门私密项，并遵守共享图库授权边界。</li>
+          <li>在前端搜索结果网格卡片右下角以紧凑半透明徽章展示命中原因（桌面端与移动端均最多展示 2 枚并附带 `+N` 溢出提示），避免遮挡画面主体，并补齐中英文翻译与国际化（i18n）门禁校验。</li>
+          <li>新增 Windows 独立包只读性能基线与长稳采样脚本（`apps/backend/scripts/windows_perf_soak.py`），支持短时冒烟（`smoke`）与 24 小时采样（`soak-24h`）模式，周期性采集进程树 RSS 内存、句柄数及核心只读 `GET` 接口延迟（Min/Avg/P50/P95/Max 与 Delta），并输出可留档的 JSON 与 Markdown 报告。</li>
+        </ul>
+      </li>
+      <!-- entry-end:1.9.0.05 -->
       <!-- entry-start:1.9.0.04 -->
       <li class="log-item" id="v1-9-0-04">
-        <div class="log-meta"><span class="ver">1.9.0.04</span><span class="tag tag-latest">最新</span></div>
+        <div class="log-meta"><span class="ver">1.9.0.04</span></div>
         <h2>移动端连播、桌面图标与交互体验优化</h2>
         <p class="log-lede">本版本重点改善移动端连播视频浏览与主屏幕安装体验，补全故事线接口序列化器并明确 ComfyUI 检测提示文案，无数据库结构变更，可直接覆盖升级。</p>
         <ul>
