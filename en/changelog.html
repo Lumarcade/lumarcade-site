@@ -47,7 +47,7 @@
       <a class="icon-btn" href="https://github.com/Lumarcade/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub repository">
         <svg class="ico"><use href="#i-github"/></svg>
       </a>
-      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.06/librephotos-1.9.0.06-windows-x64.zip">
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.07/librephotos-1.9.0.07-windows-x64.zip">
         <svg class="ico"><use href="#i-download"/></svg> Download
       </a>
       <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="Open menu" aria-expanded="false">
@@ -92,8 +92,15 @@
             <tr><th scope="col">Version</th><th scope="col">Completed (Beijing time)</th><th scope="col">Size</th><th scope="col">Highlights</th><th scope="col">Download</th></tr>
           </thead>
           <tbody>
-          <tr id="release-1.9.0.06" class="is-latest">
-            <td><a href="../changelog.html#v1-9-0-06">1.9.0.06</a> <span class="tag tag-latest">Latest</span></td>
+          <tr id="release-1.9.0.07" class="is-latest">
+            <td><a href="#v1-9-0-07">1.9.0.07</a> <span class="tag tag-latest">Latest</span></td>
+            <td><time datetime="2026-12-26T03:06:00+08:00">2026-12-26 03:06</time></td>
+            <td>233.4 MiB</td>
+            <td>Aligned Main Navigation, Recommendations Page, Blind Box &amp; Year-over-Year Comparison</td>
+            <td><span class="rel-links"><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.07/librephotos-1.9.0.07-windows-x64.zip">ZIP</a><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.07/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.9.0.06">
+            <td><a href="../changelog.html#v1-9-0-06">1.9.0.06</a></td>
             <td><time datetime="2026-12-25T02:28:00+08:00">2026-12-25 02:28</time></td>
             <td>233.4 MiB</td>
             <td>Chinese release notes</td>
@@ -518,9 +525,21 @@
     </section>
 
     <ol class="log">
+      <!-- entry-start:1.9.0.07 -->
+      <li class="log-item" id="v1-9-0-07">
+        <div class="log-meta"><span class="ver">1.9.0.07</span><span class="tag tag-latest">Latest</span></div>
+        <h2>Aligned Main Navigation, Recommendations Page, Blind Box &amp; Year-over-Year Comparison</h2>
+        <p class="log-lede">This release aligns the four main navigation destinations, adds a dedicated Recommendations page, unifies gallery display and sorting controls, and refines diverse blind-box rounds, cross-year comparison cards, diagnostics, and backup checks.</p>
+        <ul>
+          <li>Aligned the four main navigation destinations with a dedicated Recommendations page (`/recommend`), updated sidebar and header navigation, and unified gallery display and sort controls.</li>
+          <li>Refined the Year-over-Year Comparison card (#27) with cross-year candidate selection, grouped counts, and clearer empty-state layout.</li>
+          <li>Persisted diverse blind-box rounds (`0291_blind_box_visit`) so consecutive draws avoid recently visited items while keeping variety.</li>
+        </ul>
+      </li>
+      <!-- entry-end:1.9.0.07 -->
       <!-- entry-start:1.9.0.05 -->
       <li class="log-item" id="v1-9-0-05">
-        <div class="log-meta"><span class="ver">1.9.0.05</span><span class="tag tag-latest">Latest</span></div>
+        <div class="log-meta"><span class="ver">1.9.0.05</span></div>
         <h2>Search Match Reason Badges &amp; Windows Stability Sampler</h2>
         <p class="log-lede">This release adds per-item search match reason badges in search results and introduces a read-only performance baseline and 24-hour stability sampling script for Windows standalone builds. No database schema changes are required for upgrading.</p>
         <ul>

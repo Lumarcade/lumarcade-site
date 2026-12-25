@@ -47,7 +47,7 @@
       <a class="icon-btn" href="https://github.com/Lumarcade/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub 仓库">
         <svg class="ico"><use href="#i-github"/></svg>
       </a>
-      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.06/librephotos-1.9.0.06-windows-x64.zip">
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.07/librephotos-1.9.0.07-windows-x64.zip">
         <svg class="ico"><use href="#i-download"/></svg> 下载
       </a>
       <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="展开菜单" aria-expanded="false">
@@ -91,8 +91,15 @@
             <tr><th scope="col">版本</th><th scope="col">完成时间（北京时间）</th><th scope="col">大小</th><th scope="col">要点</th><th scope="col">下载</th></tr>
           </thead>
           <tbody>
-          <tr id="release-1.9.0.06" class="is-latest">
-            <td><a href="#v1-9-0-06">1.9.0.06</a> <span class="tag tag-latest">最新</span></td>
+          <tr id="release-1.9.0.07" class="is-latest">
+            <td><a href="#v1-9-0-07">1.9.0.07</a> <span class="tag tag-latest">最新</span></td>
+            <td><time datetime="2026-12-26T03:06:00+08:00">2026-12-26 03:06</time></td>
+            <td>233.4 MiB</td>
+            <td>主导航对齐、推荐页、往日盲盒与同期对比优化</td>
+            <td><span class="rel-links"><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.07/librephotos-1.9.0.07-windows-x64.zip">ZIP</a><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.07/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.9.0.06">
+            <td><a href="#v1-9-0-06">1.9.0.06</a></td>
             <td><time datetime="2026-12-25T02:28:00+08:00">2026-12-25 02:28</time></td>
             <td>233.4 MiB</td>
             <td>独立版更名、往日盲盒与局域网端口提示优化</td>
@@ -517,9 +524,21 @@
     </section>
 
     <ol class="log">
+      <!-- entry-start:1.9.0.07 -->
+      <li class="log-item" id="v1-9-0-07">
+        <div class="log-meta"><span class="ver">1.9.0.07</span><span class="tag tag-latest">最新</span></div>
+        <h2>主导航对齐、推荐页、往日盲盒与同期对比优化</h2>
+        <p class="log-lede">本版本对齐应用四大主导航入口并新增独立「推荐」页，统一图库展示与排序控制，同时完善往日盲盒多轮去重、跨年同期对比卡片及诊断与备份检查能力。</p>
+        <ul>
+          <li>对齐四大主导航入口与结构，新增独立「推荐」页（`/recommend`）及侧边栏、页头导航适配，并统一图库视图显示选项与排序控制交互。</li>
+          <li>完善「同期对比」卡片（#27）：支持跨年候选筛选与分组计数展示，优化卡片布局与无数据时的引导呈现。</li>
+          <li>优化「往日盲盒」随机回忆体验：新增多轮抽取记录模型与迁移（`0291_blind_box_visit`），连续多次抽取优先避开近期已浏览内容并保持题材多样性。</li>
+        </ul>
+      </li>
+      <!-- entry-end:1.9.0.07 -->
       <!-- entry-start:1.9.0.06 -->
       <li class="log-item" id="v1-9-0-06">
-        <div class="log-meta"><span class="ver">1.9.0.06</span><span class="tag tag-latest">最新</span></div>
+        <div class="log-meta"><span class="ver">1.9.0.06</span></div>
         <h2>独立版更名、往日盲盒与局域网端口提示优化</h2>
         <p class="log-lede">本版本将 Windows 独立版主程序正式更名为 `lumarcade.exe`，新增「往日盲盒」随机回忆功能，并优化局域网访问弹窗中的端口提示，无破坏性数据库变更。</p>
         <ul>
