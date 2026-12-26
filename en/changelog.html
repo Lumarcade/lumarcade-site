@@ -47,7 +47,7 @@
       <a class="icon-btn" href="https://github.com/Lumarcade/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub repository">
         <svg class="ico"><use href="#i-github"/></svg>
       </a>
-      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.07/librephotos-1.9.0.07-windows-x64.zip">
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.08/librephotos-1.9.0.08-windows-x64.zip">
         <svg class="ico"><use href="#i-download"/></svg> Download
       </a>
       <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="Open menu" aria-expanded="false">
@@ -92,8 +92,15 @@
             <tr><th scope="col">Version</th><th scope="col">Completed (Beijing time)</th><th scope="col">Size</th><th scope="col">Highlights</th><th scope="col">Download</th></tr>
           </thead>
           <tbody>
-          <tr id="release-1.9.0.07" class="is-latest">
-            <td><a href="#v1-9-0-07">1.9.0.07</a> <span class="tag tag-latest">Latest</span></td>
+          <tr id="release-1.9.0.08" class="is-latest">
+            <td><a href="#v1-9-0-08">1.9.0.08</a> <span class="tag tag-latest">Latest</span></td>
+            <td><time datetime="2026-12-27T02:39:00+08:00">2026-12-27 02:39</time></td>
+            <td>233.4 MiB</td>
+            <td>Private Space protection, video playback recovery and mobile controls</td>
+            <td><span class="rel-links"><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.08/librephotos-1.9.0.08-windows-x64.zip">ZIP</a><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.08/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.9.0.07">
+            <td><a href="#v1-9-0-07">1.9.0.07</a></td>
             <td><time datetime="2026-12-26T03:06:00+08:00">2026-12-26 03:06</time></td>
             <td>233.4 MiB</td>
             <td>Aligned Main Navigation, Recommendations Page, Blind Box &amp; Year-over-Year Comparison</td>
@@ -525,9 +532,21 @@
     </section>
 
     <ol class="log">
+      <!-- entry-start:1.9.0.08 -->
+      <li class="log-item" id="v1-9-0-08">
+        <div class="log-meta"><span class="ver">1.9.0.08</span><span class="tag tag-latest">Latest</span></div>
+        <h2>Private Space protection, video playback recovery and mobile controls</h2>
+        <p class="log-lede">Private Space now hides content when you switch apps. Videos can resume after interruptions, and mobile search and filters are easier to use.</p>
+        <ul>
+          <li>Private Space (port 8001) immediately covers content when you switch apps or lock the screen. It checks the unlock status again when you return and no longer saves private search history.</li>
+          <li>Continuous video playback retries automatically on weak connections. If playback stalls, tap “Tap to continue” to resume. Playback pauses in the background and can resume where you left off. The mobile queue now uses less memory.</li>
+          <li>Mobile filters now show a clear message and a one-tap reset when nothing matches. Tapping the magnifying glass focuses the search field. Timeline and albums now share the same ⋮ menu and bottom safe-area spacing.</li>
+        </ul>
+      </li>
+      <!-- entry-end:1.9.0.08 -->
       <!-- entry-start:1.9.0.07 -->
       <li class="log-item" id="v1-9-0-07">
-        <div class="log-meta"><span class="ver">1.9.0.07</span><span class="tag tag-latest">Latest</span></div>
+        <div class="log-meta"><span class="ver">1.9.0.07</span></div>
         <h2>Aligned Main Navigation, Recommendations Page, Blind Box &amp; Year-over-Year Comparison</h2>
         <p class="log-lede">This release aligns the four main navigation destinations, adds a dedicated Recommendations page, unifies gallery display and sorting controls, and refines diverse blind-box rounds, cross-year comparison cards, diagnostics, and backup checks.</p>
         <ul>

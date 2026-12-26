@@ -47,7 +47,7 @@
       <a class="icon-btn" href="https://github.com/Lumarcade/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub 仓库">
         <svg class="ico"><use href="#i-github"/></svg>
       </a>
-      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.07/librephotos-1.9.0.07-windows-x64.zip">
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.08/librephotos-1.9.0.08-windows-x64.zip">
         <svg class="ico"><use href="#i-download"/></svg> 下载
       </a>
       <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="展开菜单" aria-expanded="false">
@@ -91,8 +91,15 @@
             <tr><th scope="col">版本</th><th scope="col">完成时间（北京时间）</th><th scope="col">大小</th><th scope="col">要点</th><th scope="col">下载</th></tr>
           </thead>
           <tbody>
-          <tr id="release-1.9.0.07" class="is-latest">
-            <td><a href="#v1-9-0-07">1.9.0.07</a> <span class="tag tag-latest">最新</span></td>
+          <tr id="release-1.9.0.08" class="is-latest">
+            <td><a href="#v1-9-0-08">1.9.0.08</a> <span class="tag tag-latest">最新</span></td>
+            <td><time datetime="2026-12-27T02:39:00+08:00">2026-12-27 02:39</time></td>
+            <td>233.4 MiB</td>
+            <td>私密空间保护、视频连播恢复与手机界面优化</td>
+            <td><span class="rel-links"><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.08/librephotos-1.9.0.08-windows-x64.zip">ZIP</a><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.08/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.9.0.07">
+            <td><a href="#v1-9-0-07">1.9.0.07</a></td>
             <td><time datetime="2026-12-26T03:06:00+08:00">2026-12-26 03:06</time></td>
             <td>233.4 MiB</td>
             <td>主导航对齐、推荐页、往日盲盒与同期对比优化</td>
@@ -524,9 +531,21 @@
     </section>
 
     <ol class="log">
+      <!-- entry-start:1.9.0.08 -->
+      <li class="log-item" id="v1-9-0-08">
+        <div class="log-meta"><span class="ver">1.9.0.08</span><span class="tag tag-latest">最新</span></div>
+        <h2>私密空间保护、视频连播恢复与手机界面优化</h2>
+        <p class="log-lede">私密空间切到后台时会立即遮挡内容，视频连播支持中断后继续播放，手机端也简化了筛选和搜索操作。</p>
+        <ul>
+          <li>私密空间（8001）在切到后台或锁屏时立即遮挡内容，回到前台后重新检查解锁状态。私密搜索不再保存历史记录。</li>
+          <li>视频连播在弱网下会自动重试，仍未恢复时可选「点一下继续」。切到后台会自动暂停，返回后可从上次进度续播。移动端调整了播放队列，减少内存占用。</li>
+          <li>修复手机端筛选无结果时的空白页面，可一键重置筛选条件。轻点放大镜即可聚焦搜索框，时间线与相册统一了「⋮」菜单和底部安全区间距。</li>
+        </ul>
+      </li>
+      <!-- entry-end:1.9.0.08 -->
       <!-- entry-start:1.9.0.07 -->
       <li class="log-item" id="v1-9-0-07">
-        <div class="log-meta"><span class="ver">1.9.0.07</span><span class="tag tag-latest">最新</span></div>
+        <div class="log-meta"><span class="ver">1.9.0.07</span></div>
         <h2>主导航对齐、推荐页、往日盲盒与同期对比优化</h2>
         <p class="log-lede">本版本对齐应用四大主导航入口并新增独立「推荐」页，统一图库展示与排序控制，同时完善往日盲盒多轮去重、跨年同期对比卡片及诊断与备份检查能力。</p>
         <ul>
