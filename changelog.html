@@ -47,7 +47,7 @@
       <a class="icon-btn" href="https://github.com/Lumarcade/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub 仓库">
         <svg class="ico"><use href="#i-github"/></svg>
       </a>
-      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.08/librephotos-1.9.0.08-windows-x64.zip">
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.09/librephotos-1.9.0.09-windows-x64.zip">
         <svg class="ico"><use href="#i-download"/></svg> 下载
       </a>
       <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="展开菜单" aria-expanded="false">
@@ -91,8 +91,15 @@
             <tr><th scope="col">版本</th><th scope="col">完成时间（北京时间）</th><th scope="col">大小</th><th scope="col">要点</th><th scope="col">下载</th></tr>
           </thead>
           <tbody>
-          <tr id="release-1.9.0.08" class="is-latest">
-            <td><a href="#v1-9-0-08">1.9.0.08</a> <span class="tag tag-latest">最新</span></td>
+          <tr id="release-1.9.0.09" class="is-latest">
+            <td><a href="#v1-9-0-09">1.9.0.09</a> <span class="tag tag-latest">最新</span></td>
+            <td><time datetime="2026-12-27T04:27:00+08:00">2026-12-27 04:27</time></td>
+            <td>233.5 MiB</td>
+            <td>大图库与启动提速、事件回顾与自然语言搜索、后台任务安全暂停</td>
+            <td><span class="rel-links"><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.09/librephotos-1.9.0.09-windows-x64.zip">ZIP</a><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.09/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.9.0.08">
+            <td><a href="#v1-9-0-08">1.9.0.08</a></td>
             <td><time datetime="2026-12-27T02:39:00+08:00">2026-12-27 02:39</time></td>
             <td>233.4 MiB</td>
             <td>私密空间保护、视频连播恢复与手机界面优化</td>
@@ -531,9 +538,21 @@
     </section>
 
     <ol class="log">
+      <!-- entry-start:1.9.0.09 -->
+      <li class="log-item" id="v1-9-0-09">
+        <div class="log-meta"><span class="ver">1.9.0.09</span><span class="tag tag-latest">最新</span></div>
+        <h2>大图库与启动提速、事件回顾与自然语言搜索、后台任务安全暂停</h2>
+        <p class="log-lede">本版优化了大图库加载与启动速度并支持诊断结果复用，「推荐」页新增真实旅行/事件回顾与中英文自然语言组合搜索，后台耗时任务支持一键安全暂停与断点恢复。</p>
+        <ul>
+          <li>大图库与启动提速、诊断免重复等待：相册首页改为按需加载，漫游与连播改为数据库侧随机抽样，新增启动分阶段耗时记录与非关键任务延后执行；系统诊断导出直接复用最近一次完整检查结果并标注检查时间，离开页面再返回也可继续查看进行中的深检进度。</li>
+          <li>「推荐」页真实旅行/事件回顾与放大镜自然语言组合搜索：自动聚合真实事件与旅行大卡并匹配对应照片封面，支持一键浏览事件或生成游记草稿；放大镜搜索支持中文与英文自然语言组合解析（时间/季节、地点、人物、媒体类型、OCR 文字），并以可随时移除的条件标签直观呈现。</li>
+          <li>后台耗时任务批次级安全暂停与断点恢复：照片扫描、OCR 文字识别以及人脸检测/特征/聚类/训练等耗时任务，均支持在顶栏任务胶囊与设置页一键安全暂停与继续，暂停后释放系统资源并保留进度，恢复后从断点接着处理。</li>
+        </ul>
+      </li>
+      <!-- entry-end:1.9.0.09 -->
       <!-- entry-start:1.9.0.08 -->
       <li class="log-item" id="v1-9-0-08">
-        <div class="log-meta"><span class="ver">1.9.0.08</span><span class="tag tag-latest">最新</span></div>
+        <div class="log-meta"><span class="ver">1.9.0.08</span></div>
         <h2>私密空间保护、视频连播恢复与手机界面优化</h2>
         <p class="log-lede">私密空间切到后台时会立即遮挡内容，视频连播支持中断后继续播放，手机端也简化了筛选和搜索操作。</p>
         <ul>

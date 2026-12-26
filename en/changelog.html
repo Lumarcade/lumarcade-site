@@ -47,7 +47,7 @@
       <a class="icon-btn" href="https://github.com/Lumarcade/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub repository">
         <svg class="ico"><use href="#i-github"/></svg>
       </a>
-      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.08/librephotos-1.9.0.08-windows-x64.zip">
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.09/librephotos-1.9.0.09-windows-x64.zip">
         <svg class="ico"><use href="#i-download"/></svg> Download
       </a>
       <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="Open menu" aria-expanded="false">
@@ -92,8 +92,15 @@
             <tr><th scope="col">Version</th><th scope="col">Completed (Beijing time)</th><th scope="col">Size</th><th scope="col">Highlights</th><th scope="col">Download</th></tr>
           </thead>
           <tbody>
-          <tr id="release-1.9.0.08" class="is-latest">
-            <td><a href="#v1-9-0-08">1.9.0.08</a> <span class="tag tag-latest">Latest</span></td>
+          <tr id="release-1.9.0.09" class="is-latest">
+            <td><a href="#v1-9-0-09">1.9.0.09</a> <span class="tag tag-latest">Latest</span></td>
+            <td><time datetime="2026-12-27T04:27:00+08:00">2026-12-27 04:27</time></td>
+            <td>233.5 MiB</td>
+            <td>Faster large libraries and startup, event recaps with natural-language search, and safe job pause/resume</td>
+            <td><span class="rel-links"><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.09/librephotos-1.9.0.09-windows-x64.zip">ZIP</a><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.09/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.9.0.08">
+            <td><a href="#v1-9-0-08">1.9.0.08</a></td>
             <td><time datetime="2026-12-27T02:39:00+08:00">2026-12-27 02:39</time></td>
             <td>233.4 MiB</td>
             <td>Private Space protection, video playback recovery and mobile controls</td>
@@ -532,9 +539,21 @@
     </section>
 
     <ol class="log">
+      <!-- entry-start:1.9.0.09 -->
+      <li class="log-item" id="v1-9-0-09">
+        <div class="log-meta"><span class="ver">1.9.0.09</span><span class="tag tag-latest">Latest</span></div>
+        <h2>Faster large libraries and startup, event recaps with natural-language search, and safe job pause/resume</h2>
+        <p class="log-lede">This release speeds up large libraries and startup while reusing diagnostics, adds real trip/event recaps with bilingual natural-language search, and brings batch-level safe pause and checkpoint resume for background jobs.</p>
+        <ul>
+          <li>Faster large libraries, quicker startup, and reusable diagnostics: Album home loads previews on demand, roam and continuous playback sample directly in the database, startup records per-stage timings and defers non-critical work; diagnostics export reuses the latest full check with its timestamp, and returning to the page resumes tracking any running deep check.</li>
+          <li>Real trip/event recaps in Explore and combined natural-language search: Automatically groups real events and trips into recap cards with matched cover photos, one-click event browsing, or travelogue draft generation; the magnifying-glass search parses combined Chinese and English natural-language queries (time/season, place, people, media type, OCR text) into removable filter chips.</li>
+          <li>Batch-level safe pause and checkpoint resume for background jobs: Photo scanning, OCR, and face detection/encoding/clustering/training jobs can be safely paused and resumed from the top-bar job pill or Settings, freeing resources while preserving progress and continuing from the checkpoint on resume.</li>
+        </ul>
+      </li>
+      <!-- entry-end:1.9.0.09 -->
       <!-- entry-start:1.9.0.08 -->
       <li class="log-item" id="v1-9-0-08">
-        <div class="log-meta"><span class="ver">1.9.0.08</span><span class="tag tag-latest">Latest</span></div>
+        <div class="log-meta"><span class="ver">1.9.0.08</span></div>
         <h2>Private Space protection, video playback recovery and mobile controls</h2>
         <p class="log-lede">Private Space now hides content when you switch apps. Videos can resume after interruptions, and mobile search and filters are easier to use.</p>
         <ul>
