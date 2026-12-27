@@ -47,7 +47,7 @@
       <a class="icon-btn" href="https://github.com/Lumarcade/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub repository">
         <svg class="ico"><use href="#i-github"/></svg>
       </a>
-      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.09/librephotos-1.9.0.09-windows-x64.zip">
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.10/librephotos-1.9.0.10-windows-x64.zip">
         <svg class="ico"><use href="#i-download"/></svg> Download
       </a>
       <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="Open menu" aria-expanded="false">
@@ -92,8 +92,15 @@
             <tr><th scope="col">Version</th><th scope="col">Completed (Beijing time)</th><th scope="col">Size</th><th scope="col">Highlights</th><th scope="col">Download</th></tr>
           </thead>
           <tbody>
-          <tr id="release-1.9.0.09" class="is-latest">
-            <td><a href="#v1-9-0-09">1.9.0.09</a> <span class="tag tag-latest">Latest</span></td>
+          <tr id="release-1.9.0.10" class="is-latest">
+            <td><a href="#v1-9-0-10">1.9.0.10</a> <span class="tag tag-latest">Latest</span></td>
+            <td><time datetime="2026-12-27T20:51:00+08:00">2026-12-27 20:51</time></td>
+            <td>233.5 MiB</td>
+            <td>Mobile bottom sheets, QR uploads and smarter photo picks</td>
+            <td><span class="rel-links"><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.10/librephotos-1.9.0.10-windows-x64.zip">ZIP</a><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.10/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.9.0.09">
+            <td><a href="#v1-9-0-09">1.9.0.09</a></td>
             <td><time datetime="2026-12-27T04:27:00+08:00">2026-12-27 04:27</time></td>
             <td>233.5 MiB</td>
             <td>Faster large libraries and startup, event recaps with natural-language search, and safe job pause/resume</td>
@@ -539,9 +546,21 @@
     </section>
 
     <ol class="log">
+      <!-- entry-start:1.9.0.10 -->
+      <li class="log-item" id="v1-9-0-10">
+        <div class="log-meta"><span class="ver">1.9.0.10</span><span class="tag tag-latest">Latest</span></div>
+        <h2>Mobile bottom sheets, QR uploads and smarter photo picks</h2>
+        <p class="log-lede">Adjust the view from the bottom of your phone screen, scan a QR code to open the upload page, and review possible blur before deciding what to keep.</p>
+        <ul>
+          <li>On phones, timeline and album sorting, filters and view options, people and face filters, and private space toolbar actions now open in bottom sheets. Swipe down on the handle to dismiss a sheet. The layout respects the bottom safe area. Desktop controls and private port 8001 isolation are unchanged.</li>
+          <li>Scan the QR code under Access in Settings to open the upload page on your phone. Batch uploads use file hashes to skip duplicates, show live progress and skipped counts, and let you retry individual failures.</li>
+          <li>Review potentially blurry photos in album cleanup or swipe cleanup. Duplicate groups and burst stacks now suggest the best shot. Keep the pick and move the rest to the trash in one step, with undo. Download the optional closed-eye and head-tilt model in Settings for portrait scoring. The model is separate from the main package, and basic ranking works without it.</li>
+        </ul>
+      </li>
+      <!-- entry-end:1.9.0.10 -->
       <!-- entry-start:1.9.0.09 -->
       <li class="log-item" id="v1-9-0-09">
-        <div class="log-meta"><span class="ver">1.9.0.09</span><span class="tag tag-latest">Latest</span></div>
+        <div class="log-meta"><span class="ver">1.9.0.09</span></div>
         <h2>Faster large libraries and startup, event recaps with natural-language search, and safe job pause/resume</h2>
         <p class="log-lede">This release speeds up large libraries and startup while reusing diagnostics, adds real trip/event recaps with bilingual natural-language search, and brings batch-level safe pause and checkpoint resume for background jobs.</p>
         <ul>

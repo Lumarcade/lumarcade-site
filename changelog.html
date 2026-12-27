@@ -47,7 +47,7 @@
       <a class="icon-btn" href="https://github.com/Lumarcade/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub 仓库">
         <svg class="ico"><use href="#i-github"/></svg>
       </a>
-      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.09/librephotos-1.9.0.09-windows-x64.zip">
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.10/librephotos-1.9.0.10-windows-x64.zip">
         <svg class="ico"><use href="#i-download"/></svg> 下载
       </a>
       <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="展开菜单" aria-expanded="false">
@@ -91,8 +91,15 @@
             <tr><th scope="col">版本</th><th scope="col">完成时间（北京时间）</th><th scope="col">大小</th><th scope="col">要点</th><th scope="col">下载</th></tr>
           </thead>
           <tbody>
-          <tr id="release-1.9.0.09" class="is-latest">
-            <td><a href="#v1-9-0-09">1.9.0.09</a> <span class="tag tag-latest">最新</span></td>
+          <tr id="release-1.9.0.10" class="is-latest">
+            <td><a href="#v1-9-0-10">1.9.0.10</a> <span class="tag tag-latest">最新</span></td>
+            <td><time datetime="2026-12-27T20:51:00+08:00">2026-12-27 20:51</time></td>
+            <td>233.5 MiB</td>
+            <td>手机底部面板、扫码上传与照片优选</td>
+            <td><span class="rel-links"><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.10/librephotos-1.9.0.10-windows-x64.zip">ZIP</a><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.10/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.9.0.09">
+            <td><a href="#v1-9-0-09">1.9.0.09</a></td>
             <td><time datetime="2026-12-27T04:27:00+08:00">2026-12-27 04:27</time></td>
             <td>233.5 MiB</td>
             <td>大图库与启动提速、事件回顾与自然语言搜索、后台任务安全暂停</td>
@@ -538,9 +545,21 @@
     </section>
 
     <ol class="log">
+      <!-- entry-start:1.9.0.10 -->
+      <li class="log-item" id="v1-9-0-10">
+        <div class="log-meta"><span class="ver">1.9.0.10</span><span class="tag tag-latest">最新</span></div>
+        <h2>手机底部面板、扫码上传与照片优选</h2>
+        <p class="log-lede">在手机上可以从屏幕底部调整视图，扫码直达上传页。整理照片时，可以先审阅疑似模糊的照片，再从连拍或相似照片中挑出满意的一张。</p>
+        <ul>
+          <li>手机端的时间线和相册排序、筛选与视图选项，人物与人脸筛选，以及私密空间顶部按钮的操作统一在底部面板展开。面板带有把手，可向下滑动关闭，并为屏幕底部安全区留出空间。桌面操作和 8001 私密门隔离保持不变。</li>
+          <li>在设置的「访问方式」中用手机扫描二维码，即可直达网页上传页。批量上传按文件哈希跳过重复内容，实时显示上传进度和跳过数量，失败的项目可以单独重试。</li>
+          <li>相册整理和「划一划快速清理」支持逐张审阅疑似模糊的照片。重复项和连拍堆叠会推荐最佳照片，可一键保留优选项，将其余照片移入回收站，操作可撤销。可在设置的可选组件中下载「人像闭眼与歪脸检测」模型。模型不随主程序打包，未下载时仍可使用基础优选。</li>
+        </ul>
+      </li>
+      <!-- entry-end:1.9.0.10 -->
       <!-- entry-start:1.9.0.09 -->
       <li class="log-item" id="v1-9-0-09">
-        <div class="log-meta"><span class="ver">1.9.0.09</span><span class="tag tag-latest">最新</span></div>
+        <div class="log-meta"><span class="ver">1.9.0.09</span></div>
         <h2>大图库与启动提速、事件回顾与自然语言搜索、后台任务安全暂停</h2>
         <p class="log-lede">本版优化了大图库加载与启动速度并支持诊断结果复用，「推荐」页新增真实旅行/事件回顾与中英文自然语言组合搜索，后台耗时任务支持一键安全暂停与断点恢复。</p>
         <ul>
