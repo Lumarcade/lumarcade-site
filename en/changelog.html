@@ -47,7 +47,7 @@
       <a class="icon-btn" href="https://github.com/Lumarcade/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub repository">
         <svg class="ico"><use href="#i-github"/></svg>
       </a>
-      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.10/librephotos-1.9.0.10-windows-x64.zip">
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.11/librephotos-1.9.0.11-windows-x64.zip">
         <svg class="ico"><use href="#i-download"/></svg> Download
       </a>
       <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="Open menu" aria-expanded="false">
@@ -92,8 +92,15 @@
             <tr><th scope="col">Version</th><th scope="col">Completed (Beijing time)</th><th scope="col">Size</th><th scope="col">Highlights</th><th scope="col">Download</th></tr>
           </thead>
           <tbody>
-          <tr id="release-1.9.0.10" class="is-latest">
-            <td><a href="#v1-9-0-10">1.9.0.10</a> <span class="tag tag-latest">Latest</span></td>
+          <tr id="release-1.9.0.11" class="is-latest">
+            <td><a href="#v1-9-0-11">1.9.0.11</a> <span class="tag tag-latest">Latest</span></td>
+            <td><time datetime="2026-12-28T01:09:00+08:00">2026-12-28 01:09</time></td>
+            <td>233.8 MiB</td>
+            <td>Daily offsite backups and safe recovery</td>
+            <td><span class="rel-links"><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.11/librephotos-1.9.0.11-windows-x64.zip">ZIP</a><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.11/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.9.0.10">
+            <td><a href="#v1-9-0-10">1.9.0.10</a></td>
             <td><time datetime="2026-12-27T20:51:00+08:00">2026-12-27 20:51</time></td>
             <td>233.5 MiB</td>
             <td>Mobile bottom sheets, QR uploads and smarter photo picks</td>
@@ -546,9 +553,21 @@
     </section>
 
     <ol class="log">
+      <!-- entry-start:1.9.0.11 -->
+      <li class="log-item" id="v1-9-0-11">
+        <div class="log-meta"><span class="ver">1.9.0.11</span><span class="tag tag-latest">Latest</span></div>
+        <h2>Daily offsite backups and safe recovery</h2>
+        <p class="log-lede">Schedule daily backups, sync recovery points to an external drive or network share, and check the contents of each destination copy.</p>
+        <ul>
+          <li>Full recovery points encrypt the database, keys, protected private files and local settings. Keep recovery.key separately offline.</li>
+          <li>The recovery wizard in Settings checks the recovery point and requires an emergency snapshot of the current database before switching databases and restarting.</li>
+          <li>Windows service: Use lumarcade.exe windows-service to install, uninstall, start, stop or check the service. It runs silently around the clock with optional sleep prevention and graceful shutdown.</li>
+        </ul>
+      </li>
+      <!-- entry-end:1.9.0.11 -->
       <!-- entry-start:1.9.0.10 -->
       <li class="log-item" id="v1-9-0-10">
-        <div class="log-meta"><span class="ver">1.9.0.10</span><span class="tag tag-latest">Latest</span></div>
+        <div class="log-meta"><span class="ver">1.9.0.10</span></div>
         <h2>Mobile bottom sheets, QR uploads and smarter photo picks</h2>
         <p class="log-lede">Adjust the view from the bottom of your phone screen, scan a QR code to open the upload page, and review possible blur before deciding what to keep.</p>
         <ul>

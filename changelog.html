@@ -47,7 +47,7 @@
       <a class="icon-btn" href="https://github.com/Lumarcade/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub 仓库">
         <svg class="ico"><use href="#i-github"/></svg>
       </a>
-      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.10/librephotos-1.9.0.10-windows-x64.zip">
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.11/librephotos-1.9.0.11-windows-x64.zip">
         <svg class="ico"><use href="#i-download"/></svg> 下载
       </a>
       <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="展开菜单" aria-expanded="false">
@@ -91,8 +91,15 @@
             <tr><th scope="col">版本</th><th scope="col">完成时间（北京时间）</th><th scope="col">大小</th><th scope="col">要点</th><th scope="col">下载</th></tr>
           </thead>
           <tbody>
-          <tr id="release-1.9.0.10" class="is-latest">
-            <td><a href="#v1-9-0-10">1.9.0.10</a> <span class="tag tag-latest">最新</span></td>
+          <tr id="release-1.9.0.11" class="is-latest">
+            <td><a href="#v1-9-0-11">1.9.0.11</a> <span class="tag tag-latest">最新</span></td>
+            <td><time datetime="2026-12-28T01:09:00+08:00">2026-12-28 01:09</time></td>
+            <td>233.8 MiB</td>
+            <td>每日异地备份与安全恢复</td>
+            <td><span class="rel-links"><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.11/librephotos-1.9.0.11-windows-x64.zip">ZIP</a><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.11/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.9.0.10">
+            <td><a href="#v1-9-0-10">1.9.0.10</a></td>
             <td><time datetime="2026-12-27T20:51:00+08:00">2026-12-27 20:51</time></td>
             <td>233.5 MiB</td>
             <td>手机底部面板、扫码上传与照片优选</td>
@@ -545,9 +552,21 @@
     </section>
 
     <ol class="log">
+      <!-- entry-start:1.9.0.11 -->
+      <li class="log-item" id="v1-9-0-11">
+        <div class="log-meta"><span class="ver">1.9.0.11</span><span class="tag tag-latest">最新</span></div>
+        <h2>每日异地备份与安全恢复</h2>
+        <p class="log-lede">可设定每日备份时间，将恢复点自动同步到外接盘或共享目录，并校验目标副本的实际内容。</p>
+        <ul>
+          <li>完整恢复点加密保存数据库、密钥、私密受保护文件和本地配置。请将 recovery.key 单独离线保管。</li>
+          <li>设置页的「安全恢复向导」先校验恢复点，再强制保存恢复前的应急快照。两步均成功后才会切换数据库并重启。</li>
+          <li>Windows 常驻服务：使用 lumarcade.exe windows-service 安装、卸载、启动、停止服务或查询状态。服务支持全天候静默运行、防休眠开关和优雅停机。</li>
+        </ul>
+      </li>
+      <!-- entry-end:1.9.0.11 -->
       <!-- entry-start:1.9.0.10 -->
       <li class="log-item" id="v1-9-0-10">
-        <div class="log-meta"><span class="ver">1.9.0.10</span><span class="tag tag-latest">最新</span></div>
+        <div class="log-meta"><span class="ver">1.9.0.10</span></div>
         <h2>手机底部面板、扫码上传与照片优选</h2>
         <p class="log-lede">在手机上可以从屏幕底部调整视图，扫码直达上传页。整理照片时，可以先审阅疑似模糊的照片，再从连拍或相似照片中挑出满意的一张。</p>
         <ul>
