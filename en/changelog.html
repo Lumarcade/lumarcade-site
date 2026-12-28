@@ -47,7 +47,7 @@
       <a class="icon-btn" href="https://github.com/Lumarcade/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub repository">
         <svg class="ico"><use href="#i-github"/></svg>
       </a>
-      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.11/librephotos-1.9.0.11-windows-x64.zip">
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.12/lumarcade-1.9.0.12-windows-x64.zip">
         <svg class="ico"><use href="#i-download"/></svg> Download
       </a>
       <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="Open menu" aria-expanded="false">
@@ -92,8 +92,15 @@
             <tr><th scope="col">Version</th><th scope="col">Completed (Beijing time)</th><th scope="col">Size</th><th scope="col">Highlights</th><th scope="col">Download</th></tr>
           </thead>
           <tbody>
-          <tr id="release-1.9.0.11" class="is-latest">
-            <td><a href="#v1-9-0-11">1.9.0.11</a> <span class="tag tag-latest">Latest</span></td>
+          <tr id="release-1.9.0.12" class="is-latest">
+            <td><a href="#v1-9-0-12">1.9.0.12</a> <span class="tag tag-latest">Latest</span></td>
+            <td><time datetime="2026-12-28T15:03:00+08:00">2026-12-28 15:03</time></td>
+            <td>233.8 MiB</td>
+            <td>First Lumarcade Android APK client</td>
+            <td><span class="rel-links"><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.12/lumarcade-1.9.0.12-windows-x64.zip">ZIP</a><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.12/SHA256SUMS">SHA256</a><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.12/lumarcade-1.9.0.12-android-arm64.apk">APK</a></span></td>
+          </tr>
+          <tr id="release-1.9.0.11">
+            <td><a href="#v1-9-0-11">1.9.0.11</a></td>
             <td><time datetime="2026-12-28T01:09:00+08:00">2026-12-28 01:09</time></td>
             <td>233.8 MiB</td>
             <td>Daily offsite backups and safe recovery</td>
@@ -553,9 +560,21 @@
     </section>
 
     <ol class="log">
+      <!-- entry-start:1.9.0.12 -->
+      <li class="log-item" id="v1-9-0-12">
+        <div class="log-meta"><span class="ver">1.9.0.12</span><span class="tag tag-latest">Latest</span></div>
+        <h2>First Lumarcade Android APK client</h2>
+        <p class="log-lede">Native mobile client branded for Lumarcade with full Simplified Chinese support, LAN HTTP access, QR pairing, and incremental backup.</p>
+        <ul>
+          <li>Completed Lumarcade branding and Simplified Chinese localization on Android, with cleartext LAN HTTP enabled for direct home-network connections.</li>
+          <li>Added QR code computer pairing that never exposes credentials, tokens, or the private album port (8001), alongside incremental chunked backup and vivo/Android background permission keep-alive guidance.</li>
+          <li>This initial Android release uses temporary debug signing; when a future release switches to a fixed release signing key, you will need to uninstall and reinstall once.</li>
+        </ul>
+      </li>
+      <!-- entry-end:1.9.0.12 -->
       <!-- entry-start:1.9.0.11 -->
       <li class="log-item" id="v1-9-0-11">
-        <div class="log-meta"><span class="ver">1.9.0.11</span><span class="tag tag-latest">Latest</span></div>
+        <div class="log-meta"><span class="ver">1.9.0.11</span></div>
         <h2>Daily offsite backups and safe recovery</h2>
         <p class="log-lede">Schedule daily backups, sync recovery points to an external drive or network share, and check the contents of each destination copy.</p>
         <ul>

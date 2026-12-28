@@ -47,7 +47,7 @@
       <a class="icon-btn" href="https://github.com/Lumarcade/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub 仓库">
         <svg class="ico"><use href="#i-github"/></svg>
       </a>
-      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.11/librephotos-1.9.0.11-windows-x64.zip">
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.12/lumarcade-1.9.0.12-windows-x64.zip">
         <svg class="ico"><use href="#i-download"/></svg> 下载
       </a>
       <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="展开菜单" aria-expanded="false">
@@ -91,8 +91,15 @@
             <tr><th scope="col">版本</th><th scope="col">完成时间（北京时间）</th><th scope="col">大小</th><th scope="col">要点</th><th scope="col">下载</th></tr>
           </thead>
           <tbody>
-          <tr id="release-1.9.0.11" class="is-latest">
-            <td><a href="#v1-9-0-11">1.9.0.11</a> <span class="tag tag-latest">最新</span></td>
+          <tr id="release-1.9.0.12" class="is-latest">
+            <td><a href="#v1-9-0-12">1.9.0.12</a> <span class="tag tag-latest">最新</span></td>
+            <td><time datetime="2026-12-28T15:03:00+08:00">2026-12-28 15:03</time></td>
+            <td>233.8 MiB</td>
+            <td>首个 Lumarcade 安卓直装客户端</td>
+            <td><span class="rel-links"><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.12/lumarcade-1.9.0.12-windows-x64.zip">ZIP</a><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.12/SHA256SUMS">SHA256</a><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.12/lumarcade-1.9.0.12-android-arm64.apk">APK</a></span></td>
+          </tr>
+          <tr id="release-1.9.0.11">
+            <td><a href="#v1-9-0-11">1.9.0.11</a></td>
             <td><time datetime="2026-12-28T01:09:00+08:00">2026-12-28 01:09</time></td>
             <td>233.8 MiB</td>
             <td>每日异地备份与安全恢复</td>
@@ -552,9 +559,21 @@
     </section>
 
     <ol class="log">
+      <!-- entry-start:1.9.0.12 -->
+      <li class="log-item" id="v1-9-0-12">
+        <div class="log-meta"><span class="ver">1.9.0.12</span><span class="tag tag-latest">最新</span></div>
+        <h2>首个 Lumarcade 安卓直装客户端</h2>
+        <p class="log-lede">基于原生移动端完成 Lumarcade 品牌化与全套简体中文适配，并内置扫码连接电脑与后台自动备份指引。</p>
+        <ul>
+          <li>完成 Lumarcade 安卓端品牌化与全套简体中文界面，放行家庭局域网 HTTP 明文访问，方便局域网直连。</li>
+          <li>支持「扫码连接电脑」与防私密门泄露保护（仅包含主站 8000 端口地址，不含账号密码、Token 或私密空间 8001 端口），支持增量分片备份及 vivo/安卓后台权限保活指引。</li>
+          <li>本次安卓首版采用临时/调试签名产出直装 APK；后续版本若切换为正式固定签名，届时需卸载旧版并重新安装一次。</li>
+        </ul>
+      </li>
+      <!-- entry-end:1.9.0.12 -->
       <!-- entry-start:1.9.0.11 -->
       <li class="log-item" id="v1-9-0-11">
-        <div class="log-meta"><span class="ver">1.9.0.11</span><span class="tag tag-latest">最新</span></div>
+        <div class="log-meta"><span class="ver">1.9.0.11</span></div>
         <h2>每日异地备份与安全恢复</h2>
         <p class="log-lede">可设定每日备份时间，将恢复点自动同步到外接盘或共享目录，并校验目标副本的实际内容。</p>
         <ul>
