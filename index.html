@@ -71,7 +71,7 @@
       <a class="icon-btn" href="https://github.com/Lumarcade/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub 仓库">
         <svg class="ico"><use href="#i-github"/></svg>
       </a>
-      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.12/lumarcade-1.9.0.12-windows-x64.zip">
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.13/lumarcade-1.9.0.13-windows-x64.zip">
         <svg class="ico"><use href="#i-download"/></svg> 下载
       </a>
       <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="展开菜单" aria-expanded="false">
@@ -88,18 +88,18 @@
   <div class="hero-grain" aria-hidden="true"></div>
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <p class="eyebrow" style="font-size:15px;font-weight:600;letter-spacing:.06em"><span class="dot"></span> Windows 定制版 · <span data-release="version">1.9.0.12</span> <span style="margin-left:10px;padding:3px 10px;border-radius:999px;background:rgba(99,102,241,.22);border:1px solid rgba(129,140,248,.55);color:#e0e7ff;font-size:14px;font-weight:700;letter-spacing:.04em">MITNC-1.0 协议</span></p>
+      <p class="eyebrow" style="font-size:15px;font-weight:600;letter-spacing:.06em"><span class="dot"></span> Windows 定制版 · <span data-release="version">1.9.0.13</span> <span style="margin-left:10px;padding:3px 10px;border-radius:999px;background:rgba(99,102,241,.22);border:1px solid rgba(129,140,248,.55);color:#e0e7ff;font-size:14px;font-weight:700;letter-spacing:.04em">MITNC-1.0 协议</span></p>
       <h1>照片和视频，<br>留在你自己的电脑里。</h1>
       <p class="lede">Lumarcade 是 LibrePhotos 的 Windows 本地定制版。主要界面已汉化，解压即用，不需要 Docker；人脸识别、语义搜索、缩略图，全部在你自己的机器上跑完。</p>
       <div class="hero-actions">
-        <a class="btn btn-primary btn-lg" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.12/lumarcade-1.9.0.12-windows-x64.zip">
+        <a class="btn btn-primary btn-lg" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.13/lumarcade-1.9.0.13-windows-x64.zip">
           <svg class="ico"><use href="#i-windows"/></svg> 下载 Windows 版
         </a>
         <a class="btn btn-ghost btn-lg" href="#screens">先看看界面</a>
         <a class="btn btn-ghost btn-lg" href="https://github.com/Lumarcade/Lumarcade" target="_blank" rel="noopener"><span aria-hidden="true">★</span> 在 GitHub 上 Star</a>
       </div>
       <p class="hero-meta">
-        <span data-release="size-human">233.8 MiB</span><span class="sep">·</span><span>Windows 10 / 11 x64</span><span class="sep">·</span><span>MITNC-1.0 源码可用</span><span class="sep">·</span><span>不需要管理员权限</span>
+        <span data-release="size-human">234.0 MiB</span><span class="sep">·</span><span>Windows 10 / 11 x64</span><span class="sep">·</span><span>MITNC-1.0 源码可用</span><span class="sep">·</span><span>不需要管理员权限</span>
       </p>
     </div>
     <div class="hero-visual">
@@ -273,30 +273,30 @@
   <div class="wrap download-grid">
     <div class="dl-copy">
       <p class="kicker">下载</p>
-      <h2>最新版 <span data-release="version">1.9.0.12</span></h2>
-      <p class="section-lede" data-release="lede">基于原生移动端完成 Lumarcade 品牌化与全套简体中文适配，并内置扫码连接电脑与后台自动备份指引。</p>
+      <h2>最新版 <span data-release="version">1.9.0.13</span></h2>
+      <p class="section-lede" data-release="lede">围绕首页时间线渲染、私密空间移入与上传链路、双层查重及文件夹新增内容直看做了系统性提速与稳定性优化。</p>
       <ul class="dl-notes" data-release="highlights">
-        <li>完成 Lumarcade 安卓端品牌化与全套简体中文界面，放行家庭局域网 HTTP 明文访问，方便局域网直连。</li>
-        <li>支持「扫码连接电脑」与防私密门泄露保护（仅包含主站 8000 端口地址，不含账号密码、Token 或私密空间 8001 端口），支持增量分片备份及 vivo/安卓后台权限保活指引。</li>
-        <li>本次安卓首版采用临时/调试签名产出直装 APK；后续版本若切换为正式固定签名，届时需卸载旧版并重新安装一次。</li>
+        <li>首页网格稳定性与渲染优化：固定时间线滚动条占位、消除临界尺寸下的布局抖动，并减轻大量缩略图同时渲染时的合成层压力。</li>
+        <li>私密空间移入与上传提速：消除私密移入时的重复全盘校验，登记后即刻隐藏并快速返回；缩略图改由后台异步队列生成并优先复用大图缩略图，同时补齐分片上传的私密门保护。</li>
+        <li>双层查重与文件夹新内容体验升级：新增极速粗查（「同大小 + 同时长/分辨率」及宽松视频模式）、查重依据徽章与手动标签备注，并修正重复统计与自动留优顺序；文件夹新增内容支持 0 秒差集占位直看/直播，提供「极速仅入库」手动与定时补齐开关。</li>
       </ul>
       <div class="dl-actions">
-        <a class="btn btn-primary btn-lg" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.12/lumarcade-1.9.0.12-windows-x64.zip">
-          <svg class="ico"><use href="#i-download"/></svg> 下载 ZIP（<span data-release="size-human">233.8 MiB</span>）
+        <a class="btn btn-primary btn-lg" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.13/lumarcade-1.9.0.13-windows-x64.zip">
+          <svg class="ico"><use href="#i-download"/></svg> 下载 ZIP（<span data-release="size-human">234.0 MiB</span>）
         </a>
         <a class="btn btn-ghost" href="changelog.html#releases">更新一览 <svg class="ico"><use href="#i-arrow"/></svg></a>
         <a class="btn btn-ghost" href="https://github.com/Lumarcade/Lumarcade/releases" target="_blank" rel="noopener">全部版本 <svg class="ico"><use href="#i-arrow"/></svg></a>
       </div>
     </div>
     <div class="dl-card">
-      <div class="dl-row"><span>版本</span><b data-release="version">1.9.0.12</b></div>
-      <div class="dl-row"><span>完成时间（北京时间）</span><b data-release="completed-at">2026-12-28 15:03</b></div>
-      <div class="dl-row"><span>文件大小</span><b><span data-release="bytes">245,143,901</span> 字节</b></div>
+      <div class="dl-row"><span>版本</span><b data-release="version">1.9.0.13</b></div>
+      <div class="dl-row"><span>完成时间（北京时间）</span><b data-release="completed-at">2026-12-29 10:14</b></div>
+      <div class="dl-row"><span>文件大小</span><b><span data-release="bytes">245,412,154</span> 字节</b></div>
       <div class="dl-row"><span>适用平台</span><b>Windows x64</b></div>
       <div class="dl-sha">
         <span>SHA256</span>
-        <code data-sha data-release="sha256">1900bea9c8958beeb654334ee4da614fff9ee5f1cb204a715cf0cb430c8e2542</code>
-        <button class="copy-btn" type="button" data-release-copy="sha256" data-copy="1900bea9c8958beeb654334ee4da614fff9ee5f1cb204a715cf0cb430c8e2542" aria-label="复制 SHA256"><svg class="ico"><use href="#i-copy"/></svg></button>
+        <code data-sha data-release="sha256">2d605fb50dfac146c9fdc3bbc1296a410a3edc4adbe182d76d10d0402af71868</code>
+        <button class="copy-btn" type="button" data-release-copy="sha256" data-copy="2d605fb50dfac146c9fdc3bbc1296a410a3edc4adbe182d76d10d0402af71868" aria-label="复制 SHA256"><svg class="ico"><use href="#i-copy"/></svg></button>
       </div>
       <p class="dl-hint">下载后可以先核对 SHA256，确认文件完整再解压。</p>
     </div>

@@ -47,7 +47,7 @@
       <a class="icon-btn" href="https://github.com/Lumarcade/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub repository">
         <svg class="ico"><use href="#i-github"/></svg>
       </a>
-      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.12/lumarcade-1.9.0.12-windows-x64.zip">
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.13/lumarcade-1.9.0.13-windows-x64.zip">
         <svg class="ico"><use href="#i-download"/></svg> Download
       </a>
       <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="Open menu" aria-expanded="false">
@@ -92,8 +92,15 @@
             <tr><th scope="col">Version</th><th scope="col">Completed (Beijing time)</th><th scope="col">Size</th><th scope="col">Highlights</th><th scope="col">Download</th></tr>
           </thead>
           <tbody>
-          <tr id="release-1.9.0.12" class="is-latest">
-            <td><a href="#v1-9-0-12">1.9.0.12</a> <span class="tag tag-latest">Latest</span></td>
+          <tr id="release-1.9.0.13" class="is-latest">
+            <td><a href="#v1-9-0-13">1.9.0.13</a> <span class="tag tag-latest">Latest</span></td>
+            <td><time datetime="2026-12-29T10:14:00+08:00">2026-12-29 10:14</time></td>
+            <td>234.0 MiB</td>
+            <td>Timeline Grid Stability, Faster Vault Moves &amp; Two-Tier Deduplication</td>
+            <td><span class="rel-links"><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.13/lumarcade-1.9.0.13-windows-x64.zip">ZIP</a><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.13/SHA256SUMS">SHA256</a><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.13/lumarcade-1.9.0.13-android-arm64.apk">APK</a></span></td>
+          </tr>
+          <tr id="release-1.9.0.12">
+            <td><a href="#v1-9-0-12">1.9.0.12</a></td>
             <td><time datetime="2026-12-28T15:03:00+08:00">2026-12-28 15:03</time></td>
             <td>233.8 MiB</td>
             <td>First Lumarcade Android APK client</td>
@@ -560,9 +567,21 @@
     </section>
 
     <ol class="log">
+      <!-- entry-start:1.9.0.13 -->
+      <li class="log-item" id="v1-9-0-13">
+        <div class="log-meta"><span class="ver">1.9.0.13</span><span class="tag tag-latest">Latest</span></div>
+        <h2>Timeline Grid Stability, Faster Vault Moves &amp; Two-Tier Deduplication</h2>
+        <p class="log-lede">Comprehensive performance and stability upgrades across timeline grid rendering, private vault ingestion, duplicate detection, and instant pending-folder browsing.</p>
+        <ul>
+          <li>Homepage grid stability and rendering: reserved a fixed scrollbar gutter, prevented threshold-width layout jitter, and reduced compositor layer pressure across dense thumbnail grids.</li>
+          <li>Faster Private Vault Moves &amp; Chunked Upload Protection: Eliminated redundant full-disk checks when moving items to the private vault, returning immediately after registration while generating thumbnails via a background queue that reuses large thumbnails first, and added private-door protection to chunked uploads.</li>
+          <li>Two-Tier Deduplication &amp; Instant Pending Folder Visibility: Added quick-match duplicate scanning (matching size + duration/resolution with a relaxed video mode), match-reason badges, manual tags/notes, and corrected duplicate counts and auto-pick ordering; added 0-second pending folder placeholders for instant viewing/streaming plus a fast-ingest toggle with manual and scheduled backfill.</li>
+        </ul>
+      </li>
+      <!-- entry-end:1.9.0.13 -->
       <!-- entry-start:1.9.0.12 -->
       <li class="log-item" id="v1-9-0-12">
-        <div class="log-meta"><span class="ver">1.9.0.12</span><span class="tag tag-latest">Latest</span></div>
+        <div class="log-meta"><span class="ver">1.9.0.12</span></div>
         <h2>First Lumarcade Android APK client</h2>
         <p class="log-lede">Native mobile client branded for Lumarcade with full Simplified Chinese support, LAN HTTP access, QR pairing, and incremental backup.</p>
         <ul>

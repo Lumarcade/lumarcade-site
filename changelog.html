@@ -47,7 +47,7 @@
       <a class="icon-btn" href="https://github.com/Lumarcade/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub 仓库">
         <svg class="ico"><use href="#i-github"/></svg>
       </a>
-      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.12/lumarcade-1.9.0.12-windows-x64.zip">
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.13/lumarcade-1.9.0.13-windows-x64.zip">
         <svg class="ico"><use href="#i-download"/></svg> 下载
       </a>
       <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="展开菜单" aria-expanded="false">
@@ -91,8 +91,15 @@
             <tr><th scope="col">版本</th><th scope="col">完成时间（北京时间）</th><th scope="col">大小</th><th scope="col">要点</th><th scope="col">下载</th></tr>
           </thead>
           <tbody>
-          <tr id="release-1.9.0.12" class="is-latest">
-            <td><a href="#v1-9-0-12">1.9.0.12</a> <span class="tag tag-latest">最新</span></td>
+          <tr id="release-1.9.0.13" class="is-latest">
+            <td><a href="#v1-9-0-13">1.9.0.13</a> <span class="tag tag-latest">最新</span></td>
+            <td><time datetime="2026-12-29T10:14:00+08:00">2026-12-29 10:14</time></td>
+            <td>234.0 MiB</td>
+            <td>首页网格稳定、私密移入提速与双层查重升级</td>
+            <td><span class="rel-links"><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.13/lumarcade-1.9.0.13-windows-x64.zip">ZIP</a><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.13/SHA256SUMS">SHA256</a><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.13/lumarcade-1.9.0.13-android-arm64.apk">APK</a></span></td>
+          </tr>
+          <tr id="release-1.9.0.12">
+            <td><a href="#v1-9-0-12">1.9.0.12</a></td>
             <td><time datetime="2026-12-28T15:03:00+08:00">2026-12-28 15:03</time></td>
             <td>233.8 MiB</td>
             <td>首个 Lumarcade 安卓直装客户端</td>
@@ -559,9 +566,21 @@
     </section>
 
     <ol class="log">
+      <!-- entry-start:1.9.0.13 -->
+      <li class="log-item" id="v1-9-0-13">
+        <div class="log-meta"><span class="ver">1.9.0.13</span><span class="tag tag-latest">最新</span></div>
+        <h2>首页网格稳定、私密移入提速与双层查重升级</h2>
+        <p class="log-lede">围绕首页时间线渲染、私密空间移入与上传链路、双层查重及文件夹新增内容直看做了系统性提速与稳定性优化。</p>
+        <ul>
+          <li>首页网格稳定性与渲染优化：固定时间线滚动条占位、消除临界尺寸下的布局抖动，并减轻大量缩略图同时渲染时的合成层压力。</li>
+          <li>私密空间移入与上传提速：消除私密移入时的重复全盘校验，登记后即刻隐藏并快速返回；缩略图改由后台异步队列生成并优先复用大图缩略图，同时补齐分片上传的私密门保护。</li>
+          <li>双层查重与文件夹新内容体验升级：新增极速粗查（「同大小 + 同时长/分辨率」及宽松视频模式）、查重依据徽章与手动标签备注，并修正重复统计与自动留优顺序；文件夹新增内容支持 0 秒差集占位直看/直播，提供「极速仅入库」手动与定时补齐开关。</li>
+        </ul>
+      </li>
+      <!-- entry-end:1.9.0.13 -->
       <!-- entry-start:1.9.0.12 -->
       <li class="log-item" id="v1-9-0-12">
-        <div class="log-meta"><span class="ver">1.9.0.12</span><span class="tag tag-latest">最新</span></div>
+        <div class="log-meta"><span class="ver">1.9.0.12</span></div>
         <h2>首个 Lumarcade 安卓直装客户端</h2>
         <p class="log-lede">基于原生移动端完成 Lumarcade 品牌化与全套简体中文适配，并内置扫码连接电脑与后台自动备份指引。</p>
         <ul>
