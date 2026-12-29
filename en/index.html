@@ -71,7 +71,7 @@
       <a class="icon-btn" href="https://github.com/Lumarcade/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub repository">
         <svg class="ico"><use href="#i-github"/></svg>
       </a>
-      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.18/lumarcade-1.9.0.18-windows-x64.zip">
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.19/lumarcade-1.9.0.19-windows-x64.zip">
         <svg class="ico"><use href="#i-download"/></svg> Download
       </a>
       <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="Open menu" aria-expanded="false">
@@ -88,20 +88,20 @@
   <div class="hero-grain" aria-hidden="true"></div>
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <p class="eyebrow" style="font-size:15px;font-weight:600;letter-spacing:.06em"><span class="dot"></span> Windows Custom edition · <span data-release="version">1.9.0.18</span> <span style="margin-left:10px;padding:3px 10px;border-radius:999px;background:rgba(99,102,241,.22);border:1px solid rgba(129,140,248,.55);color:#e0e7ff;font-size:14px;font-weight:700;letter-spacing:.04em">MITNC-1.0 License</span></p>
+      <p class="eyebrow" style="font-size:15px;font-weight:600;letter-spacing:.06em"><span class="dot"></span> Windows Custom edition · <span data-release="version">1.9.0.19</span> <span style="margin-left:10px;padding:3px 10px;border-radius:999px;background:rgba(99,102,241,.22);border:1px solid rgba(129,140,248,.55);color:#e0e7ff;font-size:14px;font-weight:700;letter-spacing:.04em">MITNC-1.0 License</span></p>
       <h1>Your photos and videos,<br>on your own computer.</h1>
       <p class="lede">Lumarcade is a local Windows adaptation of LibrePhotos with a primarily Chinese interface. Extract it and start using it—no Docker. Face recognition, semantic search, and thumbnails all run on your own machine.</p>
       <div class="hero-actions">
-        <a class="btn btn-primary btn-lg" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.18/lumarcade-1.9.0.18-windows-x64.zip">
+        <a class="btn btn-primary btn-lg" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.19/lumarcade-1.9.0.19-windows-x64.zip">
           <svg class="ico"><use href="#i-windows"/></svg> Download for Windows
         </a>
-        <a class="btn btn-android btn-lg" data-release="apk" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.18/lumarcade-1.9.0.18-android-arm64.apk">
+        <a class="btn btn-android btn-lg" data-release="apk" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.19/lumarcade-1.9.0.19-android-arm64.apk">
           <svg class="ico"><use href="#i-phone"/></svg> Download Android (APK)
         </a>
         <a class="btn btn-ghost btn-lg" href="index.html#screens">See the interface</a>
       </div>
       <p class="hero-meta">
-        <span data-release="size-human">251.4 MiB</span><span class="sep">·</span><span>Windows 10 / 11 x64</span><span class="sep">·</span><span>MITNC-1.0 source-available</span><span class="sep">·</span><span>No administrator rights required</span>
+        <span data-release="size-human">234.2 MiB</span><span class="sep">·</span><span>Windows 10 / 11 x64</span><span class="sep">·</span><span>MITNC-1.0 source-available</span><span class="sep">·</span><span>No administrator rights required</span>
       </p>
     </div>
     <div class="hero-visual">
@@ -275,18 +275,18 @@
   <div class="wrap download-grid">
     <div class="dl-copy">
       <p class="kicker">Download</p>
-      <h2>Latest version <span data-release="version">1.9.0.18</span></h2>
-      <p class="section-lede" data-release="lede">Isolated Private Space (`out_of_library=True`) items, covers, and counts from all mobile sync endpoints, fixed Android Reels multi-swipe and playback stutter, restored the Private Space entry, packed narrow phone timelines into 3 columns, streamlined the bottom tab bar to 4 items, and added an iOS Safari/Edge build target and boot diagnostics on the web client.</p>
+      <h2>Latest version <span data-release="version">1.9.0.19</span></h2>
+      <p class="section-lede" data-release="lede">Added a native Private Space screen to the Android client with password and pattern-grid unlock over the isolated `8001` private-door channel, enabling on-demand search and pull by name without syncing private thumbnails into the main gallery.</p>
       <ul class="dl-notes" data-release="highlights">
-        <li>**Isolated Private Space from mobile sync feeds**: Excluded `out_of_library=True` items across `/api/sync/photos/`, `/api/sync/albums/{thing,place,auto,user}/`, and `/api/sync/counts/`, emitted tombstones when items move into the vault, and filtered out vault-only albums, vault covers, and vaulted item counts.</li>
-        <li>**iOS Safari / Edge compatibility &amp; boot diagnostics**: Set the frontend Vite build target to `["es2020", "safari15"]` and added a lightweight startup error/timeout diagnostic fallback in `index.html` if React fails to mount.</li>
-        <li>**Fixed Android Reels multi-swipe &amp; playback stutter**: Enabled `disableIntervalMomentum` and `snapToAlignment="start"`, memoized video items and player sources, enabled `surfaceType="textureView"`, and layered cached poster images behind active playback.</li>
+        <li>**Native Android Private Space &amp; dual unlock**: Open Private Space directly from Albums and unlock the isolated `8001` private-door session using either a dedicated password or a 3x3 gesture pattern pad.</li>
+        <li>**On-demand pull by name &amp; isolated viewer**: Main gallery sync feeds remain strictly isolated from Private Space; once unlocked, search by filename, tag, or album name to pull items on demand and inspect them in a dedicated viewer.</li>
+        <li>**Multilingual UI &amp; lock controls**: Added Simplified Chinese, English, German, and French translations along with gesture feedback, error states, and quick re-lock controls.</li>
       </ul>
       <div class="dl-actions">
-        <a class="btn btn-primary btn-lg" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.18/lumarcade-1.9.0.18-windows-x64.zip">
-          <svg class="ico"><use href="#i-download"/></svg> Download ZIP (<span data-release="size-human">251.4 MiB</span>)
+        <a class="btn btn-primary btn-lg" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.19/lumarcade-1.9.0.19-windows-x64.zip">
+          <svg class="ico"><use href="#i-download"/></svg> Download ZIP (<span data-release="size-human">234.2 MiB</span>)
         </a>
-        <a class="btn btn-android btn-lg" data-release="apk" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.18/lumarcade-1.9.0.18-android-arm64.apk">
+        <a class="btn btn-android btn-lg" data-release="apk" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.19/lumarcade-1.9.0.19-android-arm64.apk">
           <svg class="ico"><use href="#i-phone"/></svg> Download Android APK (<span data-release="apk-size-human">63.4 MiB</span>)
         </a>
         <a class="btn btn-ghost" href="changelog.html#releases">Release overview <svg class="ico"><use href="#i-arrow"/></svg></a>
@@ -295,25 +295,25 @@
     </div>
     <div class="dl-cards">
       <div class="dl-card">
-        <div class="dl-row"><span>Version</span><b data-release="version">1.9.0.18</b></div>
-        <div class="dl-row"><span>Completed (Beijing time)</span><b data-release="completed-at">2026-12-30 01:29</b></div>
-        <div class="dl-row"><span>File size</span><b><span data-release="bytes">263,627,168</span> bytes</b></div>
+        <div class="dl-row"><span>Version</span><b data-release="version">1.9.0.19</b></div>
+        <div class="dl-row"><span>Completed (Beijing time)</span><b data-release="completed-at">2026-12-30 03:13</b></div>
+        <div class="dl-row"><span>File size</span><b><span data-release="bytes">245,529,492</span> bytes</b></div>
         <div class="dl-row"><span>Platform</span><b>Windows x64</b></div>
         <div class="dl-sha">
           <span>SHA256</span>
-          <code data-sha data-release="sha256">f4bd026724fb59d3bfac43f71acde9c0cef396cedcad8273b1b647b022da1c3b</code>
-          <button class="copy-btn" type="button" data-release-copy="sha256" data-copy="f4bd026724fb59d3bfac43f71acde9c0cef396cedcad8273b1b647b022da1c3b" data-copy-label="SHA256 copied" aria-label="Copy SHA256"><svg class="ico"><use href="#i-copy"/></svg></button>
+          <code data-sha data-release="sha256">e04caf38e101e227ae080825826881fccfc40ec39be4a4472f9c175e1437916d</code>
+          <button class="copy-btn" type="button" data-release-copy="sha256" data-copy="e04caf38e101e227ae080825826881fccfc40ec39be4a4472f9c175e1437916d" data-copy-label="SHA256 copied" aria-label="Copy SHA256"><svg class="ico"><use href="#i-copy"/></svg></button>
         </div>
         <p class="dl-hint">After downloading, verify the SHA256 checksum to confirm that the file is complete before extracting it.</p>
       </div>
       <div class="dl-card">
-        <div class="dl-row"><span>Android client</span><b data-release="apk-version">1.9.0.18</b></div>
-        <div class="dl-row"><span>File size</span><b><span data-release="apk-bytes">66,470,146</span> bytes</b></div>
+        <div class="dl-row"><span>Android client</span><b data-release="apk-version">1.9.0.19</b></div>
+        <div class="dl-row"><span>File size</span><b><span data-release="apk-bytes">66,501,962</span> bytes</b></div>
         <div class="dl-row"><span>Platform</span><b>Android arm64 (APK)</b></div>
         <div class="dl-sha">
           <span>SHA256</span>
-          <code data-sha data-release="apk-sha256">65ed3bba796cc6215e7195a1a56e83f72888ce5752d4d82fd1d0a31434e02e1c</code>
-          <button class="copy-btn" type="button" data-release-copy="apk-sha256" data-copy="65ed3bba796cc6215e7195a1a56e83f72888ce5752d4d82fd1d0a31434e02e1c" data-copy-label="Android APK SHA256 copied" aria-label="Copy Android APK SHA256"><svg class="ico"><use href="#i-copy"/></svg></button>
+          <code data-sha data-release="apk-sha256">a5b63ae2e18bde5e76cafce28eaf3fa7117871020b537461bf3599e6fe6fd71e</code>
+          <button class="copy-btn" type="button" data-release-copy="apk-sha256" data-copy="a5b63ae2e18bde5e76cafce28eaf3fa7117871020b537461bf3599e6fe6fd71e" data-copy-label="Android APK SHA256 copied" aria-label="Copy Android APK SHA256"><svg class="ico"><use href="#i-copy"/></svg></button>
         </div>
         <p class="dl-hint">Production-signed APK supporting in-place upgrades; uninstall once if upgrading for the first time from 1.9.0.13 or earlier debug builds.</p>
       </div>

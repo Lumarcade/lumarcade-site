@@ -47,7 +47,7 @@
       <a class="icon-btn" href="https://github.com/Lumarcade/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub 仓库">
         <svg class="ico"><use href="#i-github"/></svg>
       </a>
-      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.18/lumarcade-1.9.0.18-windows-x64.zip">
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.19/lumarcade-1.9.0.19-windows-x64.zip">
         <svg class="ico"><use href="#i-download"/></svg> 下载
       </a>
       <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="展开菜单" aria-expanded="false">
@@ -91,8 +91,15 @@
             <tr><th scope="col">版本</th><th scope="col">完成时间（北京时间）</th><th scope="col">大小</th><th scope="col">要点</th><th scope="col">下载</th></tr>
           </thead>
           <tbody>
-          <tr id="release-1.9.0.18" class="is-latest">
-            <td><a href="#v1-9-0-18">1.9.0.18</a> <span class="tag tag-latest">最新</span></td>
+          <tr id="release-1.9.0.19" class="is-latest">
+            <td><a href="#v1-9-0-19">1.9.0.19</a> <span class="tag tag-latest">最新</span></td>
+            <td><time datetime="2026-12-30T03:13:00+08:00">2026-12-30 03:13</time></td>
+            <td>234.2 MiB</td>
+            <td>Android 原生私密空间解锁与按名按需拽出</td>
+            <td><span class="rel-links"><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.19/lumarcade-1.9.0.19-windows-x64.zip">ZIP</a><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.19/SHA256SUMS">SHA256</a><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.19/lumarcade-1.9.0.19-android-arm64.apk">APK</a></span></td>
+          </tr>
+          <tr id="release-1.9.0.18">
+            <td><a href="#v1-9-0-18">1.9.0.18</a></td>
             <td><time datetime="2026-12-30T01:29:00+08:00">2026-12-30 01:29</time></td>
             <td>251.4 MiB</td>
             <td>私密空间同步隔离、移动端体验优化与 iOS 网页兼容诊断</td>
@@ -601,9 +608,21 @@
     </section>
 
     <ol class="log">
+      <!-- entry-start:1.9.0.19 -->
+      <li class="log-item" id="v1-9-0-19">
+        <div class="log-meta"><span class="ver">1.9.0.19</span><span class="tag tag-latest">最新</span></div>
+        <h2>Android 原生私密空间解锁与按名按需拽出</h2>
+        <p class="log-lede">为 Android 客户端新增原生「私密空间」页面，支持口令与九宫格手势解锁独立 `8001` 防窥隔离通道，并可在未同步私密缩略图的前提下按关键词或相册名按需拽出与预览。</p>
+        <ul>
+          <li>**Android 原生私密空间与双模式解锁**：从「相册 → 私密空间」直接进入原生私密空间页面，支持输入独立口令、手势密码或九宫格图案解锁服务端 `8001` 隔离通道，状态自动保持在隔离会话内。</li>
+          <li>**按名按需拽出与独立预览**：未解锁及常规同步流继续保持 `8001` 防窥隔离，不向主图库同步私密缩略图；解锁后可按文件名、标签或相册名检索并按需拽出目标条目，在独立预览器中查看与浏览。</li>
+          <li>**多语言文案与交互适配**：补齐简体中文、English、Deutsch、Français 四语私密空间界面文案，以及九宫格绘制、错误提示与锁定控制。</li>
+        </ul>
+      </li>
+      <!-- entry-end:1.9.0.19 -->
       <!-- entry-start:1.9.0.18 -->
       <li class="log-item" id="v1-9-0-18">
-        <div class="log-meta"><span class="ver">1.9.0.18</span><span class="tag tag-latest">最新</span></div>
+        <div class="log-meta"><span class="ver">1.9.0.18</span></div>
         <h2>私密空间同步隔离、移动端体验优化与 iOS 网页兼容诊断</h2>
         <p class="log-lede">彻底隔离移动端同步流中的私密空间内容（照片、相册、封面与计数），修复 Android 连播多页连划与播放卡顿、恢复「私密空间」入口、优化窄屏 3 列时间线排版并精简 4 项底栏，同时为 Web 端补齐 iOS Safari / Edge 兼容构建目标与首屏启动诊断。</p>
         <ul>

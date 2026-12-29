@@ -47,7 +47,7 @@
       <a class="icon-btn" href="https://github.com/Lumarcade/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub repository">
         <svg class="ico"><use href="#i-github"/></svg>
       </a>
-      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.18/lumarcade-1.9.0.18-windows-x64.zip">
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.19/lumarcade-1.9.0.19-windows-x64.zip">
         <svg class="ico"><use href="#i-download"/></svg> Download
       </a>
       <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="Open menu" aria-expanded="false">
@@ -92,8 +92,15 @@
             <tr><th scope="col">Version</th><th scope="col">Completed (Beijing time)</th><th scope="col">Size</th><th scope="col">Highlights</th><th scope="col">Download</th></tr>
           </thead>
           <tbody>
-          <tr id="release-1.9.0.18" class="is-latest">
-            <td><a href="#v1-9-0-18">1.9.0.18</a> <span class="tag tag-latest">Latest</span></td>
+          <tr id="release-1.9.0.19" class="is-latest">
+            <td><a href="#v1-9-0-19">1.9.0.19</a> <span class="tag tag-latest">Latest</span></td>
+            <td><time datetime="2026-12-30T03:13:00+08:00">2026-12-30 03:13</time></td>
+            <td>234.2 MiB</td>
+            <td>Native Android Private Space Unlock &amp; On-Demand Pull by Name</td>
+            <td><span class="rel-links"><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.19/lumarcade-1.9.0.19-windows-x64.zip">ZIP</a><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.19/SHA256SUMS">SHA256</a><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.19/lumarcade-1.9.0.19-android-arm64.apk">APK</a></span></td>
+          </tr>
+          <tr id="release-1.9.0.18">
+            <td><a href="#v1-9-0-18">1.9.0.18</a></td>
             <td><time datetime="2026-12-30T01:29:00+08:00">2026-12-30 01:29</time></td>
             <td>251.4 MiB</td>
             <td>Private Space Sync Isolation, Mobile Reels/Timeline Polish &amp; iOS WebKit Compatibility</td>
@@ -602,9 +609,21 @@
     </section>
 
     <ol class="log">
+      <!-- entry-start:1.9.0.19 -->
+      <li class="log-item" id="v1-9-0-19">
+        <div class="log-meta"><span class="ver">1.9.0.19</span><span class="tag tag-latest">Latest</span></div>
+        <h2>Native Android Private Space Unlock &amp; On-Demand Pull by Name</h2>
+        <p class="log-lede">Added a native Private Space screen to the Android client with password and pattern-grid unlock over the isolated `8001` private-door channel, enabling on-demand search and pull by name without syncing private thumbnails into the main gallery.</p>
+        <ul>
+          <li>**Native Android Private Space &amp; dual unlock**: Open Private Space directly from Albums and unlock the isolated `8001` private-door session using either a dedicated password or a 3x3 gesture pattern pad.</li>
+          <li>**On-demand pull by name &amp; isolated viewer**: Main gallery sync feeds remain strictly isolated from Private Space; once unlocked, search by filename, tag, or album name to pull items on demand and inspect them in a dedicated viewer.</li>
+          <li>**Multilingual UI &amp; lock controls**: Added Simplified Chinese, English, German, and French translations along with gesture feedback, error states, and quick re-lock controls.</li>
+        </ul>
+      </li>
+      <!-- entry-end:1.9.0.19 -->
       <!-- entry-start:1.9.0.18 -->
       <li class="log-item" id="v1-9-0-18">
-        <div class="log-meta"><span class="ver">1.9.0.18</span><span class="tag tag-latest">Latest</span></div>
+        <div class="log-meta"><span class="ver">1.9.0.18</span></div>
         <h2>Private Space Sync Isolation, Mobile Reels/Timeline Polish &amp; iOS WebKit Compatibility</h2>
         <p class="log-lede">Isolated Private Space (`out_of_library=True`) items, covers, and counts from all mobile sync endpoints, fixed Android Reels multi-swipe and playback stutter, restored the Private Space entry, packed narrow phone timelines into 3 columns, streamlined the bottom tab bar to 4 items, and added an iOS Safari/Edge build target and boot diagnostics on the web client.</p>
         <ul>
