@@ -47,7 +47,7 @@
       <a class="icon-btn" href="https://github.com/Lumarcade/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub repository">
         <svg class="ico"><use href="#i-github"/></svg>
       </a>
-      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.14/lumarcade-1.9.0.14-windows-x64.zip">
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.15/lumarcade-1.9.0.15-windows-x64.zip">
         <svg class="ico"><use href="#i-download"/></svg> Download
       </a>
       <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="Open menu" aria-expanded="false">
@@ -92,8 +92,15 @@
             <tr><th scope="col">Version</th><th scope="col">Completed (Beijing time)</th><th scope="col">Size</th><th scope="col">Highlights</th><th scope="col">Download</th></tr>
           </thead>
           <tbody>
-          <tr id="release-1.9.0.14" class="is-latest">
-            <td><a href="#v1-9-0-14">1.9.0.14</a> <span class="tag tag-latest">Latest</span></td>
+          <tr id="release-1.9.0.15" class="is-latest">
+            <td><a href="#v1-9-0-15">1.9.0.15</a> <span class="tag tag-latest">Latest</span></td>
+            <td><time datetime="2026-12-29T22:11:00+08:00">2026-12-29 22:11</time></td>
+            <td>234.1 MiB</td>
+            <td>Face Recognition Accuracy Refactor, Folder Explorer &amp; Optional Components Polish</td>
+            <td><span class="rel-links"><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.15/lumarcade-1.9.0.15-windows-x64.zip">ZIP</a><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.15/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.9.0.14">
+            <td><a href="#v1-9-0-14">1.9.0.14</a></td>
             <td><time datetime="2026-12-29T12:39:00+08:00">2026-12-29 12:39</time></td>
             <td>234.1 MiB</td>
             <td>Faster Media Scanning &amp; Signed Android Release</td>
@@ -574,9 +581,21 @@
     </section>
 
     <ol class="log">
+      <!-- entry-start:1.9.0.15 -->
+      <li class="log-item" id="v1-9-0-15">
+        <div class="log-meta"><span class="ver">1.9.0.15</span><span class="tag tag-latest">Latest</span></div>
+        <h2>Face Recognition Accuracy Refactor, Folder Explorer &amp; Optional Components Polish</h2>
+        <p class="log-lede">Refactored face feature extraction and clustering thresholds, upgraded the "Local Folders" album view into a file-explorer style browser, added a "Face Recognition &amp; Grouping" quick-actions card in Settings, and completed Simplified Chinese localization plus ComfyUI offline status distinction for Optional Components. The Android client is unchanged and continues to use the `1.9.0.14` signed release APK.</p>
+        <ul>
+          <li>**Face recognition accuracy refactor &amp; one-click rebuild**: Fixed channel ordering before face embedding extraction to prevent color inversion, switched the default face model to the more accurate `antelopev2`, added strict cosine-similarity thresholds to prevent cross-person mismatches, eliminated false high-confidence scores when zero faces are named, added quality/blur gates for low-quality and shaky video frames, and added a one-click "Clear old face embeddings and re-identify" action.</li>
+          <li>**File-explorer style "Local Folders" view**: Upgraded to layer-by-layer directory browsing with full path display, clickable breadcrumbs, a current-folder-only file view, and visible empty subdirectories.</li>
+          <li>**New "Face Recognition &amp; Grouping" quick-actions card in Settings**: Surfaces common re-detection, clustering, and naming actions directly in Settings with plain-language descriptions.</li>
+        </ul>
+      </li>
+      <!-- entry-end:1.9.0.15 -->
       <!-- entry-start:1.9.0.14 -->
       <li class="log-item" id="v1-9-0-14">
-        <div class="log-meta"><span class="ver">1.9.0.14</span><span class="tag tag-latest">Latest</span></div>
+        <div class="log-meta"><span class="ver">1.9.0.14</span></div>
         <h2>Faster Media Scanning &amp; Signed Android Release</h2>
         <p class="log-lede">Backend scan performance optimization for large video hashing on HDDs and deferred animated video previews; the 1.9.0.14 Android client has also switched to a fixed production release signing key so future versions can upgrade in place while preserving login state (when upgrading from 1.9.0.13 or earlier debug-signed builds for the first time, uninstall the previous version once).</p>
         <ul>

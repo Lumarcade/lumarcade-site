@@ -47,7 +47,7 @@
       <a class="icon-btn" href="https://github.com/Lumarcade/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub 仓库">
         <svg class="ico"><use href="#i-github"/></svg>
       </a>
-      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.14/lumarcade-1.9.0.14-windows-x64.zip">
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.15/lumarcade-1.9.0.15-windows-x64.zip">
         <svg class="ico"><use href="#i-download"/></svg> 下载
       </a>
       <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="展开菜单" aria-expanded="false">
@@ -91,8 +91,15 @@
             <tr><th scope="col">版本</th><th scope="col">完成时间（北京时间）</th><th scope="col">大小</th><th scope="col">要点</th><th scope="col">下载</th></tr>
           </thead>
           <tbody>
-          <tr id="release-1.9.0.14" class="is-latest">
-            <td><a href="#v1-9-0-14">1.9.0.14</a> <span class="tag tag-latest">最新</span></td>
+          <tr id="release-1.9.0.15" class="is-latest">
+            <td><a href="#v1-9-0-15">1.9.0.15</a> <span class="tag tag-latest">最新</span></td>
+            <td><time datetime="2026-12-29T22:11:00+08:00">2026-12-29 22:11</time></td>
+            <td>234.1 MiB</td>
+            <td>人脸识别精准度重构、本地文件夹浏览器与扩展组件优化</td>
+            <td><span class="rel-links"><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.15/lumarcade-1.9.0.15-windows-x64.zip">ZIP</a><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.15/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.9.0.14">
+            <td><a href="#v1-9-0-14">1.9.0.14</a></td>
             <td><time datetime="2026-12-29T12:39:00+08:00">2026-12-29 12:39</time></td>
             <td>234.1 MiB</td>
             <td>扫描提速与 Android 正式签名版</td>
@@ -573,9 +580,21 @@
     </section>
 
     <ol class="log">
+      <!-- entry-start:1.9.0.15 -->
+      <li class="log-item" id="v1-9-0-15">
+        <div class="log-meta"><span class="ver">1.9.0.15</span><span class="tag tag-latest">最新</span></div>
+        <h2>人脸识别精准度重构、本地文件夹浏览器与扩展组件优化</h2>
+        <p class="log-lede">重构人脸识别特征提取与聚类阈值体系，将相册「本地文件夹」升级为文件资源管理器风格，在设置页新增「人脸识别与分组」快捷卡，并完善可选扩展组件全汉化与 ComfyUI 状态区分；Android 客户端本版无改动，继续沿用 `1.9.0.14` 正式固定签名 APK。</p>
+        <ul>
+          <li>**人脸识别精准度重构与一键重算**：修复底层人脸特征提取前的通道顺序问题防止反色失真，默认切换至更精准的 `antelopev2` 模型；引入余弦相似度硬门槛防止跨人物串人，消除「0 人已命名」阶段的历史假高分与误判；增加清晰度与分辨率等低质人脸过滤及视频晃糊帧去重门控，并在设置页提供「一键清空旧人脸向量并重新识别」入口。</li>
+          <li>**相册「本地文件夹」资源管理器升级**：升级为逐层浏览的文件资源管理器风格，顶部展示完整路径与可点击面包屑导航，支持「仅看本层文件」视图及空子目录直显，层次更清晰。</li>
+          <li>**设置页明面新增「人脸识别与分组」快捷卡**：将常用的重识别、聚类与命名相关操作以大白话文案直接呈现在设置页，降低理解与操作门槛。</li>
+        </ul>
+      </li>
+      <!-- entry-end:1.9.0.15 -->
       <!-- entry-start:1.9.0.14 -->
       <li class="log-item" id="v1-9-0-14">
-        <div class="log-meta"><span class="ver">1.9.0.14</span><span class="tag tag-latest">最新</span></div>
+        <div class="log-meta"><span class="ver">1.9.0.14</span></div>
         <h2>扫描提速与 Android 正式签名版</h2>
         <p class="log-lede">针对机械硬盘批量扫描大视频卡顿及扫描阶段视频动态预览耗时问题进行后端提速优化；同时，1.9.0.14 Android 客户端已切换为固定正式发布签名，后续版本支持直接覆盖升级并保留登录状态（首次从 1.9.0.13 及更早调试签名版升级时需先卸载旧版一次）。</p>
         <ul>

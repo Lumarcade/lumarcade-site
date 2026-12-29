@@ -71,7 +71,7 @@
       <a class="icon-btn" href="https://github.com/Lumarcade/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub repository">
         <svg class="ico"><use href="#i-github"/></svg>
       </a>
-      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.14/lumarcade-1.9.0.14-windows-x64.zip">
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.15/lumarcade-1.9.0.15-windows-x64.zip">
         <svg class="ico"><use href="#i-download"/></svg> Download
       </a>
       <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="Open menu" aria-expanded="false">
@@ -88,12 +88,15 @@
   <div class="hero-grain" aria-hidden="true"></div>
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <p class="eyebrow" style="font-size:15px;font-weight:600;letter-spacing:.06em"><span class="dot"></span> Windows Custom edition · <span data-release="version">1.9.0.14</span> <span style="margin-left:10px;padding:3px 10px;border-radius:999px;background:rgba(99,102,241,.22);border:1px solid rgba(129,140,248,.55);color:#e0e7ff;font-size:14px;font-weight:700;letter-spacing:.04em">MITNC-1.0 License</span></p>
+      <p class="eyebrow" style="font-size:15px;font-weight:600;letter-spacing:.06em"><span class="dot"></span> Windows Custom edition · <span data-release="version">1.9.0.15</span> <span style="margin-left:10px;padding:3px 10px;border-radius:999px;background:rgba(99,102,241,.22);border:1px solid rgba(129,140,248,.55);color:#e0e7ff;font-size:14px;font-weight:700;letter-spacing:.04em">MITNC-1.0 License</span></p>
       <h1>Your photos and videos,<br>on your own computer.</h1>
       <p class="lede">Lumarcade is a local Windows adaptation of LibrePhotos with a primarily Chinese interface. Extract it and start using it—no Docker. Face recognition, semantic search, and thumbnails all run on your own machine.</p>
       <div class="hero-actions">
-        <a class="btn btn-primary btn-lg" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.14/lumarcade-1.9.0.14-windows-x64.zip">
+        <a class="btn btn-primary btn-lg" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.15/lumarcade-1.9.0.15-windows-x64.zip">
           <svg class="ico"><use href="#i-windows"/></svg> Download for Windows
+        </a>
+        <a class="btn btn-android btn-lg" data-release="apk" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.14/lumarcade-1.9.0.14-android-arm64.apk">
+          <svg class="ico"><use href="#i-phone"/></svg> Download Android (APK)
         </a>
         <a class="btn btn-ghost btn-lg" href="index.html#screens">See the interface</a>
       </div>
@@ -272,32 +275,48 @@
   <div class="wrap download-grid">
     <div class="dl-copy">
       <p class="kicker">Download</p>
-      <h2>Latest version <span data-release="version">1.9.0.14</span></h2>
-      <p class="section-lede" data-release="lede">Backend scan performance optimization for large video hashing on HDDs and deferred animated video previews; the 1.9.0.14 Android client has also switched to a fixed production release signing key so future versions can upgrade in place while preserving login state (when upgrading from 1.9.0.13 or earlier debug-signed builds for the first time, uninstall the previous version once).</p>
+      <h2>Latest version <span data-release="version">1.9.0.15</span></h2>
+      <p class="section-lede" data-release="lede">Refactored face feature extraction and clustering thresholds, upgraded the "Local Folders" album view into a file-explorer style browser, added a "Face Recognition &amp; Grouping" quick-actions card in Settings, and completed Simplified Chinese localization plus ComfyUI offline status distinction for Optional Components. The Android client is unchanged and continues to use the `1.9.0.14` signed release APK.</p>
       <ul class="dl-notes" data-release="highlights">
-        <li>Optimized large-file (&gt;100 MB) MD5 hashing with a 4 MiB read buffer and cross-process single-stream sequential reads to reduce HDD head thrashing on bulk video scans, while preserving 4-way concurrency for regular images and existing deduplication behavior.</li>
-        <li>New videos now generate crisp static poster thumbnails (500px / 250px square thumbnails and large thumbnails) synchronously during directory scans to shorten ingestion time, while manually uploaded videos continue to generate animated previews immediately.</li>
-        <li>Animated video previews (.mp4) are deferred to a low-priority, deduplicated background backfill task after scanning completes (also tracked in fast-ingest pending counts and backfill queues), automatically skipping trashed, out-of-library, and hidden items.</li>
+        <li>**Face recognition accuracy refactor &amp; one-click rebuild**: Fixed channel ordering before face embedding extraction to prevent color inversion, switched the default face model to the more accurate `antelopev2`, added strict cosine-similarity thresholds to prevent cross-person mismatches, eliminated false high-confidence scores when zero faces are named, added quality/blur gates for low-quality and shaky video frames, and added a one-click "Clear old face embeddings and re-identify" action.</li>
+        <li>**File-explorer style "Local Folders" view**: Upgraded to layer-by-layer directory browsing with full path display, clickable breadcrumbs, a current-folder-only file view, and visible empty subdirectories.</li>
+        <li>**New "Face Recognition &amp; Grouping" quick-actions card in Settings**: Surfaces common re-detection, clustering, and naming actions directly in Settings with plain-language descriptions.</li>
       </ul>
       <div class="dl-actions">
-        <a class="btn btn-primary btn-lg" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.14/lumarcade-1.9.0.14-windows-x64.zip">
+        <a class="btn btn-primary btn-lg" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.15/lumarcade-1.9.0.15-windows-x64.zip">
           <svg class="ico"><use href="#i-download"/></svg> Download ZIP (<span data-release="size-human">234.1 MiB</span>)
+        </a>
+        <a class="btn btn-android btn-lg" data-release="apk" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.14/lumarcade-1.9.0.14-android-arm64.apk">
+          <svg class="ico"><use href="#i-phone"/></svg> Download Android APK (<span data-release="apk-size-human">63.3 MiB</span>)
         </a>
         <a class="btn btn-ghost" href="changelog.html#releases">Release overview <svg class="ico"><use href="#i-arrow"/></svg></a>
         <a class="btn btn-ghost" href="https://github.com/Lumarcade/Lumarcade/releases" target="_blank" rel="noopener">All releases <svg class="ico"><use href="#i-arrow"/></svg></a>
       </div>
     </div>
-    <div class="dl-card">
-      <div class="dl-row"><span>Version</span><b data-release="version">1.9.0.14</b></div>
-      <div class="dl-row"><span>Completed (Beijing time)</span><b data-release="completed-at">2026-12-29 12:39</b></div>
-      <div class="dl-row"><span>File size</span><b><span data-release="bytes">245,430,849</span> bytes</b></div>
-      <div class="dl-row"><span>Platform</span><b>Windows x64</b></div>
-      <div class="dl-sha">
-        <span>SHA256</span>
-        <code data-sha data-release="sha256">31d3a04928c9119307dea9dadde745d2ed932b9c47aace4d7471a0c4560089ba</code>
-        <button class="copy-btn" type="button" data-release-copy="sha256" data-copy="31d3a04928c9119307dea9dadde745d2ed932b9c47aace4d7471a0c4560089ba" data-copy-label="SHA256 copied" aria-label="Copy SHA256"><svg class="ico"><use href="#i-copy"/></svg></button>
+    <div class="dl-cards">
+      <div class="dl-card">
+        <div class="dl-row"><span>Version</span><b data-release="version">1.9.0.15</b></div>
+        <div class="dl-row"><span>Completed (Beijing time)</span><b data-release="completed-at">2026-12-29 22:11</b></div>
+        <div class="dl-row"><span>File size</span><b><span data-release="bytes">245,512,417</span> bytes</b></div>
+        <div class="dl-row"><span>Platform</span><b>Windows x64</b></div>
+        <div class="dl-sha">
+          <span>SHA256</span>
+          <code data-sha data-release="sha256">c6ac1224f6dcab83ba5e248af56ecf9e17ec7301dee8499add3ce68bcaa96069</code>
+          <button class="copy-btn" type="button" data-release-copy="sha256" data-copy="c6ac1224f6dcab83ba5e248af56ecf9e17ec7301dee8499add3ce68bcaa96069" data-copy-label="SHA256 copied" aria-label="Copy SHA256"><svg class="ico"><use href="#i-copy"/></svg></button>
+        </div>
+        <p class="dl-hint">After downloading, verify the SHA256 checksum to confirm that the file is complete before extracting it.</p>
       </div>
-      <p class="dl-hint">After downloading, verify the SHA256 checksum to confirm that the file is complete before extracting it.</p>
+      <div class="dl-card">
+        <div class="dl-row"><span>Android client</span><b data-release="apk-version">1.9.0.14</b></div>
+        <div class="dl-row"><span>File size</span><b><span data-release="apk-bytes">66,357,902</span> bytes</b></div>
+        <div class="dl-row"><span>Platform</span><b>Android arm64 (APK)</b></div>
+        <div class="dl-sha">
+          <span>SHA256</span>
+          <code data-sha data-release="apk-sha256">66e69569e353565562f7d1916b53dfa0789c000000f75ea8a20c7d3a07b6e7c9</code>
+          <button class="copy-btn" type="button" data-release-copy="apk-sha256" data-copy="66e69569e353565562f7d1916b53dfa0789c000000f75ea8a20c7d3a07b6e7c9" data-copy-label="Android APK SHA256 copied" aria-label="Copy Android APK SHA256"><svg class="ico"><use href="#i-copy"/></svg></button>
+        </div>
+        <p class="dl-hint">Production-signed APK supporting in-place upgrades; uninstall once if upgrading for the first time from 1.9.0.13 or earlier debug builds.</p>
+      </div>
     </div>
   </div>
 </section>
