@@ -47,7 +47,7 @@
       <a class="icon-btn" href="https://github.com/Lumarcade/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub 仓库">
         <svg class="ico"><use href="#i-github"/></svg>
       </a>
-      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.15/lumarcade-1.9.0.15-windows-x64.zip">
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.16/lumarcade-1.9.0.16-windows-x64.zip">
         <svg class="ico"><use href="#i-download"/></svg> 下载
       </a>
       <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="展开菜单" aria-expanded="false">
@@ -91,8 +91,15 @@
             <tr><th scope="col">版本</th><th scope="col">完成时间（北京时间）</th><th scope="col">大小</th><th scope="col">要点</th><th scope="col">下载</th></tr>
           </thead>
           <tbody>
-          <tr id="release-1.9.0.15" class="is-latest">
-            <td><a href="#v1-9-0-15">1.9.0.15</a> <span class="tag tag-latest">最新</span></td>
+          <tr id="release-1.9.0.16" class="is-latest">
+            <td><a href="#v1-9-0-16">1.9.0.16</a> <span class="tag tag-latest">最新</span></td>
+            <td><time datetime="2026-12-29T23:52:00+08:00">2026-12-29 23:52</time></td>
+            <td>234.1 MiB</td>
+            <td>本地文件夹导航、空文件夹过滤与路径显示优化</td>
+            <td><span class="rel-links"><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.16/lumarcade-1.9.0.16-windows-x64.zip">ZIP</a><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.16/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.9.0.15">
+            <td><a href="#v1-9-0-15">1.9.0.15</a></td>
             <td><time datetime="2026-12-29T22:11:00+08:00">2026-12-29 22:11</time></td>
             <td>234.1 MiB</td>
             <td>人脸识别精准度重构、本地文件夹浏览器与扩展组件优化</td>
@@ -580,9 +587,21 @@
     </section>
 
     <ol class="log">
+      <!-- entry-start:1.9.0.16 -->
+      <li class="log-item" id="v1-9-0-16">
+        <div class="log-meta"><span class="ver">1.9.0.16</span><span class="tag tag-latest">最新</span></div>
+        <h2>本地文件夹导航、空文件夹过滤与路径显示优化</h2>
+        <p class="log-lede">修复相册「本地文件夹」进入纯子目录及含特殊字符路径时无法继续深入的问题，新增默认隐藏空文件夹开关并修正文件夹数量统计文案，同时消除根目录顶部路径重复显示；Android 客户端本版无改动，继续沿用 `1.9.0.14` 正式固定签名 APK。</p>
+        <ul>
+          <li>**修复本地文件夹深入浏览问题**：修复在相册「本地文件夹」中点进仅包含子文件夹的目录，或路径中包含 `&amp;` 等特殊字符的目录时，顶部面包屑与子文件夹网格丢失导致无法继续深入浏览的问题。</li>
+          <li>**默认隐藏空文件夹与统计文案修正**：本地文件夹视图默认仅显示包含照片或视频的目录，右上角新增「显示空文件夹」开关（默认关闭），并修正目录数量统计文案。</li>
+          <li>**消除根目录顶部路径重复显示**：清理根目录视图顶部的重复路径展示，界面层级更简洁。</li>
+        </ul>
+      </li>
+      <!-- entry-end:1.9.0.16 -->
       <!-- entry-start:1.9.0.15 -->
       <li class="log-item" id="v1-9-0-15">
-        <div class="log-meta"><span class="ver">1.9.0.15</span><span class="tag tag-latest">最新</span></div>
+        <div class="log-meta"><span class="ver">1.9.0.15</span></div>
         <h2>人脸识别精准度重构、本地文件夹浏览器与扩展组件优化</h2>
         <p class="log-lede">重构人脸识别特征提取与聚类阈值体系，将相册「本地文件夹」升级为文件资源管理器风格，在设置页新增「人脸识别与分组」快捷卡，并完善可选扩展组件全汉化与 ComfyUI 状态区分；Android 客户端本版无改动，继续沿用 `1.9.0.14` 正式固定签名 APK。</p>
         <ul>

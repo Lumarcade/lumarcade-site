@@ -47,7 +47,7 @@
       <a class="icon-btn" href="https://github.com/Lumarcade/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub repository">
         <svg class="ico"><use href="#i-github"/></svg>
       </a>
-      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.15/lumarcade-1.9.0.15-windows-x64.zip">
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.16/lumarcade-1.9.0.16-windows-x64.zip">
         <svg class="ico"><use href="#i-download"/></svg> Download
       </a>
       <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="Open menu" aria-expanded="false">
@@ -92,8 +92,15 @@
             <tr><th scope="col">Version</th><th scope="col">Completed (Beijing time)</th><th scope="col">Size</th><th scope="col">Highlights</th><th scope="col">Download</th></tr>
           </thead>
           <tbody>
-          <tr id="release-1.9.0.15" class="is-latest">
-            <td><a href="#v1-9-0-15">1.9.0.15</a> <span class="tag tag-latest">Latest</span></td>
+          <tr id="release-1.9.0.16" class="is-latest">
+            <td><a href="#v1-9-0-16">1.9.0.16</a> <span class="tag tag-latest">Latest</span></td>
+            <td><time datetime="2026-12-29T23:52:00+08:00">2026-12-29 23:52</time></td>
+            <td>234.1 MiB</td>
+            <td>Local Folders Navigation, Empty-Folder Filter &amp; Path Display Polish</td>
+            <td><span class="rel-links"><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.16/lumarcade-1.9.0.16-windows-x64.zip">ZIP</a><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.16/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.9.0.15">
+            <td><a href="#v1-9-0-15">1.9.0.15</a></td>
             <td><time datetime="2026-12-29T22:11:00+08:00">2026-12-29 22:11</time></td>
             <td>234.1 MiB</td>
             <td>Face Recognition Accuracy Refactor, Folder Explorer &amp; Optional Components Polish</td>
@@ -581,9 +588,21 @@
     </section>
 
     <ol class="log">
+      <!-- entry-start:1.9.0.16 -->
+      <li class="log-item" id="v1-9-0-16">
+        <div class="log-meta"><span class="ver">1.9.0.16</span><span class="tag tag-latest">Latest</span></div>
+        <h2>Local Folders Navigation, Empty-Folder Filter &amp; Path Display Polish</h2>
+        <p class="log-lede">Fixed an issue in Albums -&gt; Local Folders where navigating into subdirectory-only folders or paths containing special characters such as `&amp;` lost the top breadcrumb and subfolder grid, added a "Show empty folders" toggle (off by default) with corrected folder count copy, and removed duplicate path display at the root view. The Android client is unchanged and continues to use the `1.9.0.14` signed release APK.</p>
+        <ul>
+          <li>**Fixed deeper browsing in Local Folders**: Resolved an issue where opening directories that contain only subdirectories or paths with special characters like `&amp;` caused the top breadcrumb and subfolder grid to disappear, blocking further navigation.</li>
+          <li>**Hide empty folders by default &amp; count copy fix**: Local Folders now shows only directories containing photos or videos by default, adds a "Show empty folders" toggle in the top-right corner (off by default), and fixes folder count statistics copy.</li>
+          <li>**Removed duplicate root path display**: Eliminated duplicate path rendering at the top of the root folder view for a cleaner layout.</li>
+        </ul>
+      </li>
+      <!-- entry-end:1.9.0.16 -->
       <!-- entry-start:1.9.0.15 -->
       <li class="log-item" id="v1-9-0-15">
-        <div class="log-meta"><span class="ver">1.9.0.15</span><span class="tag tag-latest">Latest</span></div>
+        <div class="log-meta"><span class="ver">1.9.0.15</span></div>
         <h2>Face Recognition Accuracy Refactor, Folder Explorer &amp; Optional Components Polish</h2>
         <p class="log-lede">Refactored face feature extraction and clustering thresholds, upgraded the "Local Folders" album view into a file-explorer style browser, added a "Face Recognition &amp; Grouping" quick-actions card in Settings, and completed Simplified Chinese localization plus ComfyUI offline status distinction for Optional Components. The Android client is unchanged and continues to use the `1.9.0.14` signed release APK.</p>
         <ul>

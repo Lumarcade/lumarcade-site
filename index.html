@@ -71,7 +71,7 @@
       <a class="icon-btn" href="https://github.com/Lumarcade/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub 仓库">
         <svg class="ico"><use href="#i-github"/></svg>
       </a>
-      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.15/lumarcade-1.9.0.15-windows-x64.zip">
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.16/lumarcade-1.9.0.16-windows-x64.zip">
         <svg class="ico"><use href="#i-download"/></svg> 下载
       </a>
       <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="展开菜单" aria-expanded="false">
@@ -88,11 +88,11 @@
   <div class="hero-grain" aria-hidden="true"></div>
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <p class="eyebrow" style="font-size:15px;font-weight:600;letter-spacing:.06em"><span class="dot"></span> Windows 定制版 · <span data-release="version">1.9.0.15</span> <span style="margin-left:10px;padding:3px 10px;border-radius:999px;background:rgba(99,102,241,.22);border:1px solid rgba(129,140,248,.55);color:#e0e7ff;font-size:14px;font-weight:700;letter-spacing:.04em">MITNC-1.0 协议</span></p>
+      <p class="eyebrow" style="font-size:15px;font-weight:600;letter-spacing:.06em"><span class="dot"></span> Windows 定制版 · <span data-release="version">1.9.0.16</span> <span style="margin-left:10px;padding:3px 10px;border-radius:999px;background:rgba(99,102,241,.22);border:1px solid rgba(129,140,248,.55);color:#e0e7ff;font-size:14px;font-weight:700;letter-spacing:.04em">MITNC-1.0 协议</span></p>
       <h1>照片和视频，<br>留在你自己的电脑里。</h1>
       <p class="lede">Lumarcade 是 LibrePhotos 的 Windows 本地定制版。主要界面已汉化，解压即用，不需要 Docker；人脸识别、语义搜索、缩略图，全部在你自己的机器上跑完。</p>
       <div class="hero-actions">
-        <a class="btn btn-primary btn-lg" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.15/lumarcade-1.9.0.15-windows-x64.zip">
+        <a class="btn btn-primary btn-lg" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.16/lumarcade-1.9.0.16-windows-x64.zip">
           <svg class="ico"><use href="#i-windows"/></svg> 下载 Windows 版
         </a>
         <a class="btn btn-android btn-lg" data-release="apk" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.14/lumarcade-1.9.0.14-android-arm64.apk">
@@ -276,15 +276,15 @@
   <div class="wrap download-grid">
     <div class="dl-copy">
       <p class="kicker">下载</p>
-      <h2>最新版 <span data-release="version">1.9.0.15</span></h2>
-      <p class="section-lede" data-release="lede">重构人脸识别特征提取与聚类阈值体系，将相册「本地文件夹」升级为文件资源管理器风格，在设置页新增「人脸识别与分组」快捷卡，并完善可选扩展组件全汉化与 ComfyUI 状态区分；Android 客户端本版无改动，继续沿用 `1.9.0.14` 正式固定签名 APK。</p>
+      <h2>最新版 <span data-release="version">1.9.0.16</span></h2>
+      <p class="section-lede" data-release="lede">修复相册「本地文件夹」进入纯子目录及含特殊字符路径时无法继续深入的问题，新增默认隐藏空文件夹开关并修正文件夹数量统计文案，同时消除根目录顶部路径重复显示；Android 客户端本版无改动，继续沿用 `1.9.0.14` 正式固定签名 APK。</p>
       <ul class="dl-notes" data-release="highlights">
-        <li>**人脸识别精准度重构与一键重算**：修复底层人脸特征提取前的通道顺序问题防止反色失真，默认切换至更精准的 `antelopev2` 模型；引入余弦相似度硬门槛防止跨人物串人，消除「0 人已命名」阶段的历史假高分与误判；增加清晰度与分辨率等低质人脸过滤及视频晃糊帧去重门控，并在设置页提供「一键清空旧人脸向量并重新识别」入口。</li>
-        <li>**相册「本地文件夹」资源管理器升级**：升级为逐层浏览的文件资源管理器风格，顶部展示完整路径与可点击面包屑导航，支持「仅看本层文件」视图及空子目录直显，层次更清晰。</li>
-        <li>**设置页明面新增「人脸识别与分组」快捷卡**：将常用的重识别、聚类与命名相关操作以大白话文案直接呈现在设置页，降低理解与操作门槛。</li>
+        <li>**修复本地文件夹深入浏览问题**：修复在相册「本地文件夹」中点进仅包含子文件夹的目录，或路径中包含 `&amp;` 等特殊字符的目录时，顶部面包屑与子文件夹网格丢失导致无法继续深入浏览的问题。</li>
+        <li>**默认隐藏空文件夹与统计文案修正**：本地文件夹视图默认仅显示包含照片或视频的目录，右上角新增「显示空文件夹」开关（默认关闭），并修正目录数量统计文案。</li>
+        <li>**消除根目录顶部路径重复显示**：清理根目录视图顶部的重复路径展示，界面层级更简洁。</li>
       </ul>
       <div class="dl-actions">
-        <a class="btn btn-primary btn-lg" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.15/lumarcade-1.9.0.15-windows-x64.zip">
+        <a class="btn btn-primary btn-lg" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.16/lumarcade-1.9.0.16-windows-x64.zip">
           <svg class="ico"><use href="#i-download"/></svg> 下载 ZIP（<span data-release="size-human">234.1 MiB</span>）
         </a>
         <a class="btn btn-android btn-lg" data-release="apk" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.14/lumarcade-1.9.0.14-android-arm64.apk">
@@ -296,14 +296,14 @@
     </div>
     <div class="dl-cards">
       <div class="dl-card">
-        <div class="dl-row"><span>版本</span><b data-release="version">1.9.0.15</b></div>
-        <div class="dl-row"><span>完成时间（北京时间）</span><b data-release="completed-at">2026-12-29 22:11</b></div>
-        <div class="dl-row"><span>文件大小</span><b><span data-release="bytes">245,512,417</span> 字节</b></div>
+        <div class="dl-row"><span>版本</span><b data-release="version">1.9.0.16</b></div>
+        <div class="dl-row"><span>完成时间（北京时间）</span><b data-release="completed-at">2026-12-29 23:52</b></div>
+        <div class="dl-row"><span>文件大小</span><b><span data-release="bytes">245,512,904</span> 字节</b></div>
         <div class="dl-row"><span>适用平台</span><b>Windows x64</b></div>
         <div class="dl-sha">
           <span>SHA256</span>
-          <code data-sha data-release="sha256">c6ac1224f6dcab83ba5e248af56ecf9e17ec7301dee8499add3ce68bcaa96069</code>
-          <button class="copy-btn" type="button" data-release-copy="sha256" data-copy="c6ac1224f6dcab83ba5e248af56ecf9e17ec7301dee8499add3ce68bcaa96069" aria-label="复制 SHA256"><svg class="ico"><use href="#i-copy"/></svg></button>
+          <code data-sha data-release="sha256">78511d2290bd7c914fbe997af98318a0bf18d8a6a08b4a75f2973199de22c0ed</code>
+          <button class="copy-btn" type="button" data-release-copy="sha256" data-copy="78511d2290bd7c914fbe997af98318a0bf18d8a6a08b4a75f2973199de22c0ed" aria-label="复制 SHA256"><svg class="ico"><use href="#i-copy"/></svg></button>
         </div>
         <p class="dl-hint">下载后可以先核对 SHA256，确认文件完整再解压。</p>
       </div>
