@@ -71,7 +71,7 @@
       <a class="icon-btn" href="https://github.com/Lumarcade/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub repository">
         <svg class="ico"><use href="#i-github"/></svg>
       </a>
-      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.13/lumarcade-1.9.0.13-windows-x64.zip">
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.14/lumarcade-1.9.0.14-windows-x64.zip">
         <svg class="ico"><use href="#i-download"/></svg> Download
       </a>
       <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="Open menu" aria-expanded="false">
@@ -88,17 +88,17 @@
   <div class="hero-grain" aria-hidden="true"></div>
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <p class="eyebrow" style="font-size:15px;font-weight:600;letter-spacing:.06em"><span class="dot"></span> Windows Custom edition · <span data-release="version">1.9.0.13</span> <span style="margin-left:10px;padding:3px 10px;border-radius:999px;background:rgba(99,102,241,.22);border:1px solid rgba(129,140,248,.55);color:#e0e7ff;font-size:14px;font-weight:700;letter-spacing:.04em">MITNC-1.0 License</span></p>
+      <p class="eyebrow" style="font-size:15px;font-weight:600;letter-spacing:.06em"><span class="dot"></span> Windows Custom edition · <span data-release="version">1.9.0.14</span> <span style="margin-left:10px;padding:3px 10px;border-radius:999px;background:rgba(99,102,241,.22);border:1px solid rgba(129,140,248,.55);color:#e0e7ff;font-size:14px;font-weight:700;letter-spacing:.04em">MITNC-1.0 License</span></p>
       <h1>Your photos and videos,<br>on your own computer.</h1>
       <p class="lede">Lumarcade is a local Windows adaptation of LibrePhotos with a primarily Chinese interface. Extract it and start using it—no Docker. Face recognition, semantic search, and thumbnails all run on your own machine.</p>
       <div class="hero-actions">
-        <a class="btn btn-primary btn-lg" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.13/lumarcade-1.9.0.13-windows-x64.zip">
+        <a class="btn btn-primary btn-lg" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.14/lumarcade-1.9.0.14-windows-x64.zip">
           <svg class="ico"><use href="#i-windows"/></svg> Download for Windows
         </a>
         <a class="btn btn-ghost btn-lg" href="index.html#screens">See the interface</a>
       </div>
       <p class="hero-meta">
-        <span data-release="size-human">234.0 MiB</span><span class="sep">·</span><span>Windows 10 / 11 x64</span><span class="sep">·</span><span>MITNC-1.0 source-available</span><span class="sep">·</span><span>No administrator rights required</span>
+        <span data-release="size-human">234.1 MiB</span><span class="sep">·</span><span>Windows 10 / 11 x64</span><span class="sep">·</span><span>MITNC-1.0 source-available</span><span class="sep">·</span><span>No administrator rights required</span>
       </p>
     </div>
     <div class="hero-visual">
@@ -272,30 +272,30 @@
   <div class="wrap download-grid">
     <div class="dl-copy">
       <p class="kicker">Download</p>
-      <h2>Latest version <span data-release="version">1.9.0.13</span></h2>
-      <p class="section-lede" data-release="lede">Comprehensive performance and stability upgrades across timeline grid rendering, private vault ingestion, duplicate detection, and instant pending-folder browsing.</p>
+      <h2>Latest version <span data-release="version">1.9.0.14</span></h2>
+      <p class="section-lede" data-release="lede">Backend-only scan performance optimization for large video hashing on HDDs and deferred animated video previews (no frontend or Android changes in this release; Android continues to use the 1.9.0.13 APK).</p>
       <ul class="dl-notes" data-release="highlights">
-        <li>Homepage grid stability and rendering: reserved a fixed scrollbar gutter, prevented threshold-width layout jitter, and reduced compositor layer pressure across dense thumbnail grids.</li>
-        <li>Faster Private Vault Moves &amp; Chunked Upload Protection: Eliminated redundant full-disk checks when moving items to the private vault, returning immediately after registration while generating thumbnails via a background queue that reuses large thumbnails first, and added private-door protection to chunked uploads.</li>
-        <li>Two-Tier Deduplication &amp; Instant Pending Folder Visibility: Added quick-match duplicate scanning (matching size + duration/resolution with a relaxed video mode), match-reason badges, manual tags/notes, and corrected duplicate counts and auto-pick ordering; added 0-second pending folder placeholders for instant viewing/streaming plus a fast-ingest toggle with manual and scheduled backfill.</li>
+        <li>Optimized large-file (&gt;100 MB) MD5 hashing with a 4 MiB read buffer and cross-process single-stream sequential reads to reduce HDD head thrashing on bulk video scans, while preserving 4-way concurrency for regular images and existing deduplication behavior.</li>
+        <li>New videos now generate crisp static poster thumbnails (500px / 250px square thumbnails and large thumbnails) synchronously during directory scans to shorten ingestion time, while manually uploaded videos continue to generate animated previews immediately.</li>
+        <li>Animated video previews (.mp4) are deferred to a low-priority, deduplicated background backfill task after scanning completes (also tracked in fast-ingest pending counts and backfill queues), automatically skipping trashed, out-of-library, and hidden items.</li>
       </ul>
       <div class="dl-actions">
-        <a class="btn btn-primary btn-lg" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.13/lumarcade-1.9.0.13-windows-x64.zip">
-          <svg class="ico"><use href="#i-download"/></svg> Download ZIP (<span data-release="size-human">234.0 MiB</span>)
+        <a class="btn btn-primary btn-lg" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.14/lumarcade-1.9.0.14-windows-x64.zip">
+          <svg class="ico"><use href="#i-download"/></svg> Download ZIP (<span data-release="size-human">234.1 MiB</span>)
         </a>
         <a class="btn btn-ghost" href="changelog.html#releases">Release overview <svg class="ico"><use href="#i-arrow"/></svg></a>
         <a class="btn btn-ghost" href="https://github.com/Lumarcade/Lumarcade/releases" target="_blank" rel="noopener">All releases <svg class="ico"><use href="#i-arrow"/></svg></a>
       </div>
     </div>
     <div class="dl-card">
-      <div class="dl-row"><span>Version</span><b data-release="version">1.9.0.13</b></div>
-      <div class="dl-row"><span>Completed (Beijing time)</span><b data-release="completed-at">2026-12-29 10:14</b></div>
-      <div class="dl-row"><span>File size</span><b><span data-release="bytes">245,412,154</span> bytes</b></div>
+      <div class="dl-row"><span>Version</span><b data-release="version">1.9.0.14</b></div>
+      <div class="dl-row"><span>Completed (Beijing time)</span><b data-release="completed-at">2026-12-29 12:39</b></div>
+      <div class="dl-row"><span>File size</span><b><span data-release="bytes">245,430,849</span> bytes</b></div>
       <div class="dl-row"><span>Platform</span><b>Windows x64</b></div>
       <div class="dl-sha">
         <span>SHA256</span>
-        <code data-sha data-release="sha256">2d605fb50dfac146c9fdc3bbc1296a410a3edc4adbe182d76d10d0402af71868</code>
-        <button class="copy-btn" type="button" data-release-copy="sha256" data-copy="2d605fb50dfac146c9fdc3bbc1296a410a3edc4adbe182d76d10d0402af71868" data-copy-label="SHA256 copied" aria-label="Copy SHA256"><svg class="ico"><use href="#i-copy"/></svg></button>
+        <code data-sha data-release="sha256">31d3a04928c9119307dea9dadde745d2ed932b9c47aace4d7471a0c4560089ba</code>
+        <button class="copy-btn" type="button" data-release-copy="sha256" data-copy="31d3a04928c9119307dea9dadde745d2ed932b9c47aace4d7471a0c4560089ba" data-copy-label="SHA256 copied" aria-label="Copy SHA256"><svg class="ico"><use href="#i-copy"/></svg></button>
       </div>
       <p class="dl-hint">After downloading, verify the SHA256 checksum to confirm that the file is complete before extracting it.</p>
     </div>

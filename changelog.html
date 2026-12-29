@@ -47,7 +47,7 @@
       <a class="icon-btn" href="https://github.com/Lumarcade/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub 仓库">
         <svg class="ico"><use href="#i-github"/></svg>
       </a>
-      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.13/lumarcade-1.9.0.13-windows-x64.zip">
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.14/lumarcade-1.9.0.14-windows-x64.zip">
         <svg class="ico"><use href="#i-download"/></svg> 下载
       </a>
       <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="展开菜单" aria-expanded="false">
@@ -91,8 +91,15 @@
             <tr><th scope="col">版本</th><th scope="col">完成时间（北京时间）</th><th scope="col">大小</th><th scope="col">要点</th><th scope="col">下载</th></tr>
           </thead>
           <tbody>
-          <tr id="release-1.9.0.13" class="is-latest">
-            <td><a href="#v1-9-0-13">1.9.0.13</a> <span class="tag tag-latest">最新</span></td>
+          <tr id="release-1.9.0.14" class="is-latest">
+            <td><a href="#v1-9-0-14">1.9.0.14</a> <span class="tag tag-latest">最新</span></td>
+            <td><time datetime="2026-12-29T12:39:00+08:00">2026-12-29 12:39</time></td>
+            <td>234.1 MiB</td>
+            <td>扫描提速：大文件顺序哈希与视频预览异步补齐</td>
+            <td><span class="rel-links"><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.14/lumarcade-1.9.0.14-windows-x64.zip">ZIP</a><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.14/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.9.0.13">
+            <td><a href="#v1-9-0-13">1.9.0.13</a></td>
             <td><time datetime="2026-12-29T10:14:00+08:00">2026-12-29 10:14</time></td>
             <td>234.0 MiB</td>
             <td>首页网格稳定、私密移入提速与双层查重升级</td>
@@ -566,9 +573,21 @@
     </section>
 
     <ol class="log">
+      <!-- entry-start:1.9.0.14 -->
+      <li class="log-item" id="v1-9-0-14">
+        <div class="log-meta"><span class="ver">1.9.0.14</span><span class="tag tag-latest">最新</span></div>
+        <h2>扫描提速：大文件顺序哈希与视频预览异步补齐</h2>
+        <p class="log-lede">针对机械硬盘批量扫描大视频卡顿及扫描阶段视频动态预览耗时问题进行纯后端提速优化（本版未改动前端与安卓端，安卓客户端继续沿用 1.9.0.13 安装包）。</p>
+        <ul>
+          <li>优化大文件（&gt;100 MB）扫描哈希读取策略（4 MiB 缓冲 + 跨进程单路顺序读），显著缓解机械硬盘批量扫描大视频时的磁头争抢与卡顿，同时保持普通图片多路并发（4 路）与原有去重能力。</li>
+          <li>新视频在目录扫描期间改为同步生成清晰静图封面（500px / 250px 静态方图与大图封面），大幅缩短入库等待时间；手动上传的视频仍保持即时生成动态预览。</li>
+          <li>动态视频预览（.mp4）延后至扫描完成后的低优先级去重后台任务（并纳入「极速仅入库」待补齐统计与补齐队列）中异步补全，自动跳过回收站、移出图库与隐藏条目。</li>
+        </ul>
+      </li>
+      <!-- entry-end:1.9.0.14 -->
       <!-- entry-start:1.9.0.13 -->
       <li class="log-item" id="v1-9-0-13">
-        <div class="log-meta"><span class="ver">1.9.0.13</span><span class="tag tag-latest">最新</span></div>
+        <div class="log-meta"><span class="ver">1.9.0.13</span></div>
         <h2>首页网格稳定、私密移入提速与双层查重升级</h2>
         <p class="log-lede">围绕首页时间线渲染、私密空间移入与上传链路、双层查重及文件夹新增内容直看做了系统性提速与稳定性优化。</p>
         <ul>

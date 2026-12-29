@@ -47,7 +47,7 @@
       <a class="icon-btn" href="https://github.com/Lumarcade/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub repository">
         <svg class="ico"><use href="#i-github"/></svg>
       </a>
-      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.13/lumarcade-1.9.0.13-windows-x64.zip">
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.14/lumarcade-1.9.0.14-windows-x64.zip">
         <svg class="ico"><use href="#i-download"/></svg> Download
       </a>
       <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="Open menu" aria-expanded="false">
@@ -92,8 +92,15 @@
             <tr><th scope="col">Version</th><th scope="col">Completed (Beijing time)</th><th scope="col">Size</th><th scope="col">Highlights</th><th scope="col">Download</th></tr>
           </thead>
           <tbody>
-          <tr id="release-1.9.0.13" class="is-latest">
-            <td><a href="#v1-9-0-13">1.9.0.13</a> <span class="tag tag-latest">Latest</span></td>
+          <tr id="release-1.9.0.14" class="is-latest">
+            <td><a href="#v1-9-0-14">1.9.0.14</a> <span class="tag tag-latest">Latest</span></td>
+            <td><time datetime="2026-12-29T12:39:00+08:00">2026-12-29 12:39</time></td>
+            <td>234.1 MiB</td>
+            <td>Faster Media Scanning: Serialized Large-File Hashing &amp; Async Video Previews</td>
+            <td><span class="rel-links"><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.14/lumarcade-1.9.0.14-windows-x64.zip">ZIP</a><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.14/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.9.0.13">
+            <td><a href="#v1-9-0-13">1.9.0.13</a></td>
             <td><time datetime="2026-12-29T10:14:00+08:00">2026-12-29 10:14</time></td>
             <td>234.0 MiB</td>
             <td>Timeline Grid Stability, Faster Vault Moves &amp; Two-Tier Deduplication</td>
@@ -567,9 +574,21 @@
     </section>
 
     <ol class="log">
+      <!-- entry-start:1.9.0.14 -->
+      <li class="log-item" id="v1-9-0-14">
+        <div class="log-meta"><span class="ver">1.9.0.14</span><span class="tag tag-latest">Latest</span></div>
+        <h2>Faster Media Scanning: Serialized Large-File Hashing &amp; Async Video Previews</h2>
+        <p class="log-lede">Backend-only scan performance optimization for large video hashing on HDDs and deferred animated video previews (no frontend or Android changes in this release; Android continues to use the 1.9.0.13 APK).</p>
+        <ul>
+          <li>Optimized large-file (&gt;100 MB) MD5 hashing with a 4 MiB read buffer and cross-process single-stream sequential reads to reduce HDD head thrashing on bulk video scans, while preserving 4-way concurrency for regular images and existing deduplication behavior.</li>
+          <li>New videos now generate crisp static poster thumbnails (500px / 250px square thumbnails and large thumbnails) synchronously during directory scans to shorten ingestion time, while manually uploaded videos continue to generate animated previews immediately.</li>
+          <li>Animated video previews (.mp4) are deferred to a low-priority, deduplicated background backfill task after scanning completes (also tracked in fast-ingest pending counts and backfill queues), automatically skipping trashed, out-of-library, and hidden items.</li>
+        </ul>
+      </li>
+      <!-- entry-end:1.9.0.14 -->
       <!-- entry-start:1.9.0.13 -->
       <li class="log-item" id="v1-9-0-13">
-        <div class="log-meta"><span class="ver">1.9.0.13</span><span class="tag tag-latest">Latest</span></div>
+        <div class="log-meta"><span class="ver">1.9.0.13</span></div>
         <h2>Timeline Grid Stability, Faster Vault Moves &amp; Two-Tier Deduplication</h2>
         <p class="log-lede">Comprehensive performance and stability upgrades across timeline grid rendering, private vault ingestion, duplicate detection, and instant pending-folder browsing.</p>
         <ul>
