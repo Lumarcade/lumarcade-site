@@ -47,7 +47,7 @@
       <a class="icon-btn" href="https://github.com/Lumarcade/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub 仓库">
         <svg class="ico"><use href="#i-github"/></svg>
       </a>
-      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.16/lumarcade-1.9.0.16-windows-x64.zip">
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.18/lumarcade-1.9.0.18-windows-x64.zip">
         <svg class="ico"><use href="#i-download"/></svg> 下载
       </a>
       <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="展开菜单" aria-expanded="false">
@@ -91,8 +91,22 @@
             <tr><th scope="col">版本</th><th scope="col">完成时间（北京时间）</th><th scope="col">大小</th><th scope="col">要点</th><th scope="col">下载</th></tr>
           </thead>
           <tbody>
-          <tr id="release-1.9.0.16" class="is-latest">
-            <td><a href="#v1-9-0-16">1.9.0.16</a> <span class="tag tag-latest">最新</span></td>
+          <tr id="release-1.9.0.18" class="is-latest">
+            <td><a href="#v1-9-0-18">1.9.0.18</a> <span class="tag tag-latest">最新</span></td>
+            <td><time datetime="2026-12-30T01:29:00+08:00">2026-12-30 01:29</time></td>
+            <td>251.4 MiB</td>
+            <td>私密空间同步隔离、移动端体验优化与 iOS 网页兼容诊断</td>
+            <td><span class="rel-links"><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.18/lumarcade-1.9.0.18-windows-x64.zip">ZIP</a><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.18/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.9.0.17">
+            <td><a href="#v1-9-0-17">1.9.0.17</a></td>
+            <td><time datetime="2026-12-30T00:53:00+08:00">2026-12-30 00:53</time></td>
+            <td>251.4 MiB</td>
+            <td>局域网扫码地址过滤、推荐页封面与版面优化</td>
+            <td><span class="rel-links"><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.17/lumarcade-1.9.0.17-windows-x64.zip">ZIP</a><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.17/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.9.0.16">
+            <td><a href="#v1-9-0-16">1.9.0.16</a></td>
             <td><time datetime="2026-12-29T23:52:00+08:00">2026-12-29 23:52</time></td>
             <td>234.1 MiB</td>
             <td>本地文件夹导航、空文件夹过滤与路径显示优化</td>
@@ -587,9 +601,33 @@
     </section>
 
     <ol class="log">
+      <!-- entry-start:1.9.0.18 -->
+      <li class="log-item" id="v1-9-0-18">
+        <div class="log-meta"><span class="ver">1.9.0.18</span><span class="tag tag-latest">最新</span></div>
+        <h2>私密空间同步隔离、移动端体验优化与 iOS 网页兼容诊断</h2>
+        <p class="log-lede">彻底隔离移动端同步流中的私密空间内容（照片、相册、封面与计数），修复 Android 连播多页连划与播放卡顿、恢复「私密空间」入口、优化窄屏 3 列时间线排版并精简 4 项底栏，同时为 Web 端补齐 iOS Safari / Edge 兼容构建目标与首屏启动诊断。</p>
+        <ul>
+          <li>**移动端同步彻底隔离私密空间内容**：`/api/sync/photos/`、`/api/sync/albums/{thing,place,auto,user}/` 与 `/api/sync/counts/` 全部排除 `out_of_library=True` 的私密空间照片，增量同步自动下发移入私密空间的 tombstone；过滤纯私密物体/地点/事件相册，并修正混合相册封面与可见条目计数，确保外部相册不再混入私密缩略图或虚高相册数。</li>
+          <li>**Web 端兼容 iOS Safari / Edge 与首屏诊断**：将前端构建目标显式设为 `["es2020", "safari15"]` 避免旧版 iOS WebKit 语法不兼容，并在首屏加入异常与 10 秒超时可见诊断提示，避免空白黑屏难以定位。</li>
+          <li>**Android 连播防连划与播放流畅度优化**：为「连播」列表启用 `disableIntervalMomentum` 与 `snapToAlignment="start"`，使用 `React.memo` 固定播放器源并在 `VideoView` 启用 `surfaceType="textureView"` 与缓存封面垫底，解决一次下滑跳过多条视频及切换卡顿问题。</li>
+        </ul>
+      </li>
+      <!-- entry-end:1.9.0.18 -->
+      <!-- entry-start:1.9.0.17 -->
+      <li class="log-item" id="v1-9-0-17">
+        <div class="log-meta"><span class="ver">1.9.0.17</span></div>
+        <h2>局域网扫码地址过滤、推荐页封面与版面优化</h2>
+        <p class="log-lede">过滤局域网地址探测中的代理虚拟网卡网段，让设置页扫码优先返回本机真实局域网地址；同时优化「推荐」页封面筛选、暗角遮罩、卡片比例与空态提示布局，并同步更新 Android 客户端源码中的登录页与单色图标资源（安装包继续沿用 `1.9.0.14` 正式固定签名 APK）。</p>
+        <ul>
+          <li>**过滤代理虚拟网卡，修正局域网扫码地址**：在局域网 IPv4 地址探测中排除 `198.18.0.0/15` 代理虚拟网卡网段、未指定地址与组播地址；当默认路由落在被过滤的虚拟网卡上时，自动优先将真实局域网网段排在首位，确保设置页「扫码连接电脑」与「扫码上传」二维码默认指向可用的局域网地址。</li>
+          <li>**推荐页封面优选横构图静态照片**：为「推荐」页漫游封面抽样新增 `cover_safe` 筛选模式与回忆封面构图权重，优先挑选横构图或近方形的静态照片作为横幅封面，库内符合条件数量不足时自动回填其他条目。</li>
+          <li>**推荐页版面比例对齐与暗角遮罩增强**：统一上下两排卡片宽高比（`16:9` 与 `16:10`），调整人像裁剪锚点（`center 22%`）避免竖图回填时裁掉面部，并加强底部多段暗角渐变与文字阴影提升可读性。</li>
+        </ul>
+      </li>
+      <!-- entry-end:1.9.0.17 -->
       <!-- entry-start:1.9.0.16 -->
       <li class="log-item" id="v1-9-0-16">
-        <div class="log-meta"><span class="ver">1.9.0.16</span><span class="tag tag-latest">最新</span></div>
+        <div class="log-meta"><span class="ver">1.9.0.16</span></div>
         <h2>本地文件夹导航、空文件夹过滤与路径显示优化</h2>
         <p class="log-lede">修复相册「本地文件夹」进入纯子目录及含特殊字符路径时无法继续深入的问题，新增默认隐藏空文件夹开关并修正文件夹数量统计文案，同时消除根目录顶部路径重复显示；Android 客户端本版无改动，继续沿用 `1.9.0.14` 正式固定签名 APK。</p>
         <ul>

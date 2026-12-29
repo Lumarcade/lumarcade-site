@@ -71,7 +71,7 @@
       <a class="icon-btn" href="https://github.com/Lumarcade/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub repository">
         <svg class="ico"><use href="#i-github"/></svg>
       </a>
-      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.16/lumarcade-1.9.0.16-windows-x64.zip">
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.18/lumarcade-1.9.0.18-windows-x64.zip">
         <svg class="ico"><use href="#i-download"/></svg> Download
       </a>
       <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="Open menu" aria-expanded="false">
@@ -88,11 +88,11 @@
   <div class="hero-grain" aria-hidden="true"></div>
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <p class="eyebrow" style="font-size:15px;font-weight:600;letter-spacing:.06em"><span class="dot"></span> Windows Custom edition · <span data-release="version">1.9.0.16</span> <span style="margin-left:10px;padding:3px 10px;border-radius:999px;background:rgba(99,102,241,.22);border:1px solid rgba(129,140,248,.55);color:#e0e7ff;font-size:14px;font-weight:700;letter-spacing:.04em">MITNC-1.0 License</span></p>
+      <p class="eyebrow" style="font-size:15px;font-weight:600;letter-spacing:.06em"><span class="dot"></span> Windows Custom edition · <span data-release="version">1.9.0.18</span> <span style="margin-left:10px;padding:3px 10px;border-radius:999px;background:rgba(99,102,241,.22);border:1px solid rgba(129,140,248,.55);color:#e0e7ff;font-size:14px;font-weight:700;letter-spacing:.04em">MITNC-1.0 License</span></p>
       <h1>Your photos and videos,<br>on your own computer.</h1>
       <p class="lede">Lumarcade is a local Windows adaptation of LibrePhotos with a primarily Chinese interface. Extract it and start using it—no Docker. Face recognition, semantic search, and thumbnails all run on your own machine.</p>
       <div class="hero-actions">
-        <a class="btn btn-primary btn-lg" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.16/lumarcade-1.9.0.16-windows-x64.zip">
+        <a class="btn btn-primary btn-lg" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.18/lumarcade-1.9.0.18-windows-x64.zip">
           <svg class="ico"><use href="#i-windows"/></svg> Download for Windows
         </a>
         <a class="btn btn-android btn-lg" data-release="apk" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.14/lumarcade-1.9.0.14-android-arm64.apk">
@@ -101,7 +101,7 @@
         <a class="btn btn-ghost btn-lg" href="index.html#screens">See the interface</a>
       </div>
       <p class="hero-meta">
-        <span data-release="size-human">234.1 MiB</span><span class="sep">·</span><span>Windows 10 / 11 x64</span><span class="sep">·</span><span>MITNC-1.0 source-available</span><span class="sep">·</span><span>No administrator rights required</span>
+        <span data-release="size-human">251.4 MiB</span><span class="sep">·</span><span>Windows 10 / 11 x64</span><span class="sep">·</span><span>MITNC-1.0 source-available</span><span class="sep">·</span><span>No administrator rights required</span>
       </p>
     </div>
     <div class="hero-visual">
@@ -275,16 +275,16 @@
   <div class="wrap download-grid">
     <div class="dl-copy">
       <p class="kicker">Download</p>
-      <h2>Latest version <span data-release="version">1.9.0.16</span></h2>
-      <p class="section-lede" data-release="lede">Fixed an issue in Albums -&gt; Local Folders where navigating into subdirectory-only folders or paths containing special characters such as `&amp;` lost the top breadcrumb and subfolder grid, added a "Show empty folders" toggle (off by default) with corrected folder count copy, and removed duplicate path display at the root view. The Android client is unchanged and continues to use the `1.9.0.14` signed release APK.</p>
+      <h2>Latest version <span data-release="version">1.9.0.18</span></h2>
+      <p class="section-lede" data-release="lede">Isolated Private Space (`out_of_library=True`) items, covers, and counts from all mobile sync endpoints, fixed Android Reels multi-swipe and playback stutter, restored the Private Space entry, packed narrow phone timelines into 3 columns, streamlined the bottom tab bar to 4 items, and added an iOS Safari/Edge build target and boot diagnostics on the web client.</p>
       <ul class="dl-notes" data-release="highlights">
-        <li>**Fixed deeper browsing in Local Folders**: Resolved an issue where opening directories that contain only subdirectories or paths with special characters like `&amp;` caused the top breadcrumb and subfolder grid to disappear, blocking further navigation.</li>
-        <li>**Hide empty folders by default &amp; count copy fix**: Local Folders now shows only directories containing photos or videos by default, adds a "Show empty folders" toggle in the top-right corner (off by default), and fixes folder count statistics copy.</li>
-        <li>**Removed duplicate root path display**: Eliminated duplicate path rendering at the top of the root folder view for a cleaner layout.</li>
+        <li>**Isolated Private Space from mobile sync feeds**: Excluded `out_of_library=True` items across `/api/sync/photos/`, `/api/sync/albums/{thing,place,auto,user}/`, and `/api/sync/counts/`, emitted tombstones when items move into the vault, and filtered out vault-only albums, vault covers, and vaulted item counts.</li>
+        <li>**iOS Safari / Edge compatibility &amp; boot diagnostics**: Set the frontend Vite build target to `["es2020", "safari15"]` and added a lightweight startup error/timeout diagnostic fallback in `index.html` if React fails to mount.</li>
+        <li>**Fixed Android Reels multi-swipe &amp; playback stutter**: Enabled `disableIntervalMomentum` and `snapToAlignment="start"`, memoized video items and player sources, enabled `surfaceType="textureView"`, and layered cached poster images behind active playback.</li>
       </ul>
       <div class="dl-actions">
-        <a class="btn btn-primary btn-lg" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.16/lumarcade-1.9.0.16-windows-x64.zip">
-          <svg class="ico"><use href="#i-download"/></svg> Download ZIP (<span data-release="size-human">234.1 MiB</span>)
+        <a class="btn btn-primary btn-lg" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.18/lumarcade-1.9.0.18-windows-x64.zip">
+          <svg class="ico"><use href="#i-download"/></svg> Download ZIP (<span data-release="size-human">251.4 MiB</span>)
         </a>
         <a class="btn btn-android btn-lg" data-release="apk" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.14/lumarcade-1.9.0.14-android-arm64.apk">
           <svg class="ico"><use href="#i-phone"/></svg> Download Android APK (<span data-release="apk-size-human">63.3 MiB</span>)
@@ -295,14 +295,14 @@
     </div>
     <div class="dl-cards">
       <div class="dl-card">
-        <div class="dl-row"><span>Version</span><b data-release="version">1.9.0.16</b></div>
-        <div class="dl-row"><span>Completed (Beijing time)</span><b data-release="completed-at">2026-12-29 23:52</b></div>
-        <div class="dl-row"><span>File size</span><b><span data-release="bytes">245,512,904</span> bytes</b></div>
+        <div class="dl-row"><span>Version</span><b data-release="version">1.9.0.18</b></div>
+        <div class="dl-row"><span>Completed (Beijing time)</span><b data-release="completed-at">2026-12-30 01:29</b></div>
+        <div class="dl-row"><span>File size</span><b><span data-release="bytes">263,627,168</span> bytes</b></div>
         <div class="dl-row"><span>Platform</span><b>Windows x64</b></div>
         <div class="dl-sha">
           <span>SHA256</span>
-          <code data-sha data-release="sha256">78511d2290bd7c914fbe997af98318a0bf18d8a6a08b4a75f2973199de22c0ed</code>
-          <button class="copy-btn" type="button" data-release-copy="sha256" data-copy="78511d2290bd7c914fbe997af98318a0bf18d8a6a08b4a75f2973199de22c0ed" data-copy-label="SHA256 copied" aria-label="Copy SHA256"><svg class="ico"><use href="#i-copy"/></svg></button>
+          <code data-sha data-release="sha256">f4bd026724fb59d3bfac43f71acde9c0cef396cedcad8273b1b647b022da1c3b</code>
+          <button class="copy-btn" type="button" data-release-copy="sha256" data-copy="f4bd026724fb59d3bfac43f71acde9c0cef396cedcad8273b1b647b022da1c3b" data-copy-label="SHA256 copied" aria-label="Copy SHA256"><svg class="ico"><use href="#i-copy"/></svg></button>
         </div>
         <p class="dl-hint">After downloading, verify the SHA256 checksum to confirm that the file is complete before extracting it.</p>
       </div>

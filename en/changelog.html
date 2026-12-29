@@ -47,7 +47,7 @@
       <a class="icon-btn" href="https://github.com/Lumarcade/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub repository">
         <svg class="ico"><use href="#i-github"/></svg>
       </a>
-      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.16/lumarcade-1.9.0.16-windows-x64.zip">
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.18/lumarcade-1.9.0.18-windows-x64.zip">
         <svg class="ico"><use href="#i-download"/></svg> Download
       </a>
       <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="Open menu" aria-expanded="false">
@@ -92,8 +92,22 @@
             <tr><th scope="col">Version</th><th scope="col">Completed (Beijing time)</th><th scope="col">Size</th><th scope="col">Highlights</th><th scope="col">Download</th></tr>
           </thead>
           <tbody>
-          <tr id="release-1.9.0.16" class="is-latest">
-            <td><a href="#v1-9-0-16">1.9.0.16</a> <span class="tag tag-latest">Latest</span></td>
+          <tr id="release-1.9.0.18" class="is-latest">
+            <td><a href="#v1-9-0-18">1.9.0.18</a> <span class="tag tag-latest">Latest</span></td>
+            <td><time datetime="2026-12-30T01:29:00+08:00">2026-12-30 01:29</time></td>
+            <td>251.4 MiB</td>
+            <td>Private Space Sync Isolation, Mobile Reels/Timeline Polish &amp; iOS WebKit Compatibility</td>
+            <td><span class="rel-links"><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.18/lumarcade-1.9.0.18-windows-x64.zip">ZIP</a><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.18/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.9.0.17">
+            <td><a href="#v1-9-0-17">1.9.0.17</a></td>
+            <td><time datetime="2026-12-30T00:53:00+08:00">2026-12-30 00:53</time></td>
+            <td>251.4 MiB</td>
+            <td>LAN QR Proxy-TUN Filtering &amp; Recommendations Cover/Layout Polish</td>
+            <td><span class="rel-links"><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.17/lumarcade-1.9.0.17-windows-x64.zip">ZIP</a><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.17/SHA256SUMS">SHA256</a></span></td>
+          </tr>
+          <tr id="release-1.9.0.16">
+            <td><a href="#v1-9-0-16">1.9.0.16</a></td>
             <td><time datetime="2026-12-29T23:52:00+08:00">2026-12-29 23:52</time></td>
             <td>234.1 MiB</td>
             <td>Local Folders Navigation, Empty-Folder Filter &amp; Path Display Polish</td>
@@ -588,9 +602,33 @@
     </section>
 
     <ol class="log">
+      <!-- entry-start:1.9.0.18 -->
+      <li class="log-item" id="v1-9-0-18">
+        <div class="log-meta"><span class="ver">1.9.0.18</span><span class="tag tag-latest">Latest</span></div>
+        <h2>Private Space Sync Isolation, Mobile Reels/Timeline Polish &amp; iOS WebKit Compatibility</h2>
+        <p class="log-lede">Isolated Private Space (`out_of_library=True`) items, covers, and counts from all mobile sync endpoints, fixed Android Reels multi-swipe and playback stutter, restored the Private Space entry, packed narrow phone timelines into 3 columns, streamlined the bottom tab bar to 4 items, and added an iOS Safari/Edge build target and boot diagnostics on the web client.</p>
+        <ul>
+          <li>**Isolated Private Space from mobile sync feeds**: Excluded `out_of_library=True` items across `/api/sync/photos/`, `/api/sync/albums/{thing,place,auto,user}/`, and `/api/sync/counts/`, emitted tombstones when items move into the vault, and filtered out vault-only albums, vault covers, and vaulted item counts.</li>
+          <li>**iOS Safari / Edge compatibility &amp; boot diagnostics**: Set the frontend Vite build target to `["es2020", "safari15"]` and added a lightweight startup error/timeout diagnostic fallback in `index.html` if React fails to mount.</li>
+          <li>**Fixed Android Reels multi-swipe &amp; playback stutter**: Enabled `disableIntervalMomentum` and `snapToAlignment="start"`, memoized video items and player sources, enabled `surfaceType="textureView"`, and layered cached poster images behind active playback.</li>
+        </ul>
+      </li>
+      <!-- entry-end:1.9.0.18 -->
+      <!-- entry-start:1.9.0.17 -->
+      <li class="log-item" id="v1-9-0-17">
+        <div class="log-meta"><span class="ver">1.9.0.17</span></div>
+        <h2>LAN QR Proxy-TUN Filtering &amp; Recommendations Cover/Layout Polish</h2>
+        <p class="log-lede">Filtered proxy TUN virtual adapter addresses from LAN IPv4 discovery so Settings QR codes default to the real LAN address, improved `/recommend` cover selection, bottom scrims, card proportions, and empty-state placement, and updated the Android client's login and monochrome logo assets in source (continuing to use the `1.9.0.14` production-signed APK until the next CI build).</p>
+        <ul>
+          <li>**Filtered proxy TUN adapters from LAN QR detection**: Excluded the `198.18.0.0/15` proxy TUN benchmark range, unspecified, and multicast addresses in LAN IPv4 discovery, and prioritized RFC 1918 LAN addresses when the default route uses a filtered adapter so "Scan to connect" and "Scan to upload" QR codes default to a reachable LAN address.</li>
+          <li>**Cover-safe horizontal still selection on Recommendations**: Added `cover_safe` roam sampling and landscape/square tie-breaking in memory covers so `/recommend` banners prefer well-framed landscape stills, backfilling automatically on smaller libraries.</li>
+          <li>**Aligned card proportions &amp; enhanced bottom scrims**: Standardized top and bottom row aspect ratios (`16:9` and `16:10`), set `center 22%` object framing for portrait fallbacks, and strengthened the multi-stop bottom gradient and text shadow for better legibility.</li>
+        </ul>
+      </li>
+      <!-- entry-end:1.9.0.17 -->
       <!-- entry-start:1.9.0.16 -->
       <li class="log-item" id="v1-9-0-16">
-        <div class="log-meta"><span class="ver">1.9.0.16</span><span class="tag tag-latest">Latest</span></div>
+        <div class="log-meta"><span class="ver">1.9.0.16</span></div>
         <h2>Local Folders Navigation, Empty-Folder Filter &amp; Path Display Polish</h2>
         <p class="log-lede">Fixed an issue in Albums -&gt; Local Folders where navigating into subdirectory-only folders or paths containing special characters such as `&amp;` lost the top breadcrumb and subfolder grid, added a "Show empty folders" toggle (off by default) with corrected folder count copy, and removed duplicate path display at the root view. The Android client is unchanged and continues to use the `1.9.0.14` signed release APK.</p>
         <ul>
