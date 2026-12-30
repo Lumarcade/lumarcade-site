@@ -47,7 +47,7 @@
       <a class="icon-btn" href="https://github.com/Lumarcade/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub 仓库">
         <svg class="ico"><use href="#i-github"/></svg>
       </a>
-      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.19/lumarcade-1.9.0.19-windows-x64.zip">
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.20/lumarcade-1.9.0.20-windows-x64.zip">
         <svg class="ico"><use href="#i-download"/></svg> 下载
       </a>
       <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="展开菜单" aria-expanded="false">
@@ -91,8 +91,15 @@
             <tr><th scope="col">版本</th><th scope="col">完成时间（北京时间）</th><th scope="col">大小</th><th scope="col">要点</th><th scope="col">下载</th></tr>
           </thead>
           <tbody>
-          <tr id="release-1.9.0.19" class="is-latest">
-            <td><a href="#v1-9-0-19">1.9.0.19</a> <span class="tag tag-latest">最新</span></td>
+          <tr id="release-1.9.0.20" class="is-latest">
+            <td><a href="#v1-9-0-20">1.9.0.20</a> <span class="tag tag-latest">最新</span></td>
+            <td><time datetime="2026-12-30T04:24:00+08:00">2026-12-30 04:24</time></td>
+            <td>234.2 MiB</td>
+            <td>Android 私密空间对齐桌面 8001 交互、会话复用与防误踢</td>
+            <td><span class="rel-links"><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.20/lumarcade-1.9.0.20-windows-x64.zip">ZIP</a><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.20/SHA256SUMS">SHA256</a><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.20/lumarcade-1.9.0.20-android-arm64.apk">APK</a></span></td>
+          </tr>
+          <tr id="release-1.9.0.19">
+            <td><a href="#v1-9-0-19">1.9.0.19</a></td>
             <td><time datetime="2026-12-30T03:13:00+08:00">2026-12-30 03:13</time></td>
             <td>234.2 MiB</td>
             <td>Android 原生私密空间解锁与按名按需拽出</td>
@@ -608,9 +615,21 @@
     </section>
 
     <ol class="log">
+      <!-- entry-start:1.9.0.20 -->
+      <li class="log-item" id="v1-9-0-20">
+        <div class="log-meta"><span class="ver">1.9.0.20</span><span class="tag tag-latest">最新</span></div>
+        <h2>Android 私密空间对齐桌面 8001 交互、会话复用与防误踢</h2>
+        <p class="log-lede">全面升级 Android 客户端「私密空间」交互体验，对齐桌面端 `8001` 防窥门的操作习惯，新增作用域与媒体筛选、列表与双列卡片视图切换、内存会话复用与视频播放前台保活，并在退场时自动清理私密缓存。</p>
+        <ul>
+          <li>**对齐桌面 `8001` 交互与视图切换**：支持按作用域（全部 / 指定相册或目录）与媒体类型（照片 / 视频）筛选私密条目，并提供列表与双列卡片两种视图自由切换。</li>
+          <li>**内存会话复用与防误踢**：私密空间解锁会话在内存内安全复用，切回应用或连续浏览时不会误踢锁回，减少重复输入口令或手势图案。</li>
+          <li>**视频播放前台保活与退场清缓存**：私密视频播放期间保持前台活跃防止息屏或切后台中断；退出私密空间或重新锁定后，自动清理临时拉取的预览与播放缓存，守住 `8001` 防窥隔离边界。</li>
+        </ul>
+      </li>
+      <!-- entry-end:1.9.0.20 -->
       <!-- entry-start:1.9.0.19 -->
       <li class="log-item" id="v1-9-0-19">
-        <div class="log-meta"><span class="ver">1.9.0.19</span><span class="tag tag-latest">最新</span></div>
+        <div class="log-meta"><span class="ver">1.9.0.19</span></div>
         <h2>Android 原生私密空间解锁与按名按需拽出</h2>
         <p class="log-lede">为 Android 客户端新增原生「私密空间」页面，支持口令与九宫格手势解锁独立 `8001` 防窥隔离通道，并可在未同步私密缩略图的前提下按关键词或相册名按需拽出与预览。</p>
         <ul>

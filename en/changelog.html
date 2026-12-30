@@ -47,7 +47,7 @@
       <a class="icon-btn" href="https://github.com/Lumarcade/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub repository">
         <svg class="ico"><use href="#i-github"/></svg>
       </a>
-      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.19/lumarcade-1.9.0.19-windows-x64.zip">
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.20/lumarcade-1.9.0.20-windows-x64.zip">
         <svg class="ico"><use href="#i-download"/></svg> Download
       </a>
       <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="Open menu" aria-expanded="false">
@@ -92,8 +92,15 @@
             <tr><th scope="col">Version</th><th scope="col">Completed (Beijing time)</th><th scope="col">Size</th><th scope="col">Highlights</th><th scope="col">Download</th></tr>
           </thead>
           <tbody>
-          <tr id="release-1.9.0.19" class="is-latest">
-            <td><a href="#v1-9-0-19">1.9.0.19</a> <span class="tag tag-latest">Latest</span></td>
+          <tr id="release-1.9.0.20" class="is-latest">
+            <td><a href="#v1-9-0-20">1.9.0.20</a> <span class="tag tag-latest">Latest</span></td>
+            <td><time datetime="2026-12-30T04:24:00+08:00">2026-12-30 04:24</time></td>
+            <td>234.2 MiB</td>
+            <td>Android Private Space Parity with Desktop 8001 Door, Session Reuse &amp; Anti-Peep Playback</td>
+            <td><span class="rel-links"><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.20/lumarcade-1.9.0.20-windows-x64.zip">ZIP</a><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.20/SHA256SUMS">SHA256</a><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.20/lumarcade-1.9.0.20-android-arm64.apk">APK</a></span></td>
+          </tr>
+          <tr id="release-1.9.0.19">
+            <td><a href="#v1-9-0-19">1.9.0.19</a></td>
             <td><time datetime="2026-12-30T03:13:00+08:00">2026-12-30 03:13</time></td>
             <td>234.2 MiB</td>
             <td>Native Android Private Space Unlock &amp; On-Demand Pull by Name</td>
@@ -609,9 +616,21 @@
     </section>
 
     <ol class="log">
+      <!-- entry-start:1.9.0.20 -->
+      <li class="log-item" id="v1-9-0-20">
+        <div class="log-meta"><span class="ver">1.9.0.20</span><span class="tag tag-latest">Latest</span></div>
+        <h2>Android Private Space Parity with Desktop 8001 Door, Session Reuse &amp; Anti-Peep Playback</h2>
+        <p class="log-lede">Upgraded the Android Private Space experience to match the desktop `8001` private-door workflow, adding scope and media-type filters, list and two-column card view switching, in-memory session reuse without accidental lockouts, foreground keep-awake during video playback, and automatic cache cleanup on exit.</p>
+        <ul>
+          <li>**Desktop `8001` workflow parity &amp; view modes**: Filter private items by scope and media type (photos or videos), and switch seamlessly between list view and a two-column card grid.</li>
+          <li>**In-memory session reuse without accidental kickouts**: Reuse the unlocked private session in memory across normal navigation so users are not unexpectedly kicked back to the lock screen.</li>
+          <li>**Foreground video playback &amp; exit cache cleanup**: Keep the screen awake during private video playback and automatically purge temporary pulled media caches upon leaving or re-locking Private Space.</li>
+        </ul>
+      </li>
+      <!-- entry-end:1.9.0.20 -->
       <!-- entry-start:1.9.0.19 -->
       <li class="log-item" id="v1-9-0-19">
-        <div class="log-meta"><span class="ver">1.9.0.19</span><span class="tag tag-latest">Latest</span></div>
+        <div class="log-meta"><span class="ver">1.9.0.19</span></div>
         <h2>Native Android Private Space Unlock &amp; On-Demand Pull by Name</h2>
         <p class="log-lede">Added a native Private Space screen to the Android client with password and pattern-grid unlock over the isolated `8001` private-door channel, enabling on-demand search and pull by name without syncing private thumbnails into the main gallery.</p>
         <ul>
