@@ -47,7 +47,7 @@
       <a class="icon-btn" href="https://github.com/Lumarcade/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub repository">
         <svg class="ico"><use href="#i-github"/></svg>
       </a>
-      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.23/lumarcade-1.9.0.23-windows-x64.zip">
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.24/lumarcade-1.9.0.24-windows-x64.zip">
         <svg class="ico"><use href="#i-download"/></svg> Download
       </a>
       <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="Open menu" aria-expanded="false">
@@ -92,8 +92,15 @@
             <tr><th scope="col">Version</th><th scope="col">Completed (Beijing time)</th><th scope="col">Size</th><th scope="col">Highlights</th><th scope="col">Download</th></tr>
           </thead>
           <tbody>
-          <tr id="release-1.9.0.23" class="is-latest">
-            <td><a href="#v1-9-0-23">1.9.0.23</a> <span class="tag tag-latest">Latest</span></td>
+          <tr id="release-1.9.0.24" class="is-latest">
+            <td><a href="#v1-9-0-24">1.9.0.24</a> <span class="tag tag-latest">Latest</span></td>
+            <td><time datetime="2027-01-01T22:54:00+08:00">2027-01-01 22:54</time></td>
+            <td>234.5 MiB</td>
+            <td>Safety detector and desktop icon fixes</td>
+            <td><span class="rel-links"><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.24/lumarcade-1.9.0.24-windows-x64.zip">ZIP</a><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.24/SHA256SUMS">SHA256</a><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.24/lumarcade-1.9.0.24-android-arm64.apk">APK</a></span></td>
+          </tr>
+          <tr id="release-1.9.0.23">
+            <td><a href="#v1-9-0-23">1.9.0.23</a></td>
             <td><time datetime="2027-01-01T19:33:00+08:00">2027-01-01 19:33</time></td>
             <td>234.5 MiB</td>
             <td>Home page and desktop icon</td>
@@ -630,9 +637,21 @@
     </section>
 
     <ol class="log">
+      <!-- entry-start:1.9.0.24 -->
+      <li class="log-item" id="v1-9-0-24">
+        <div class="log-meta"><span class="ver">1.9.0.24</span><span class="tag tag-latest">Latest</span></div>
+        <h2>Safety detector and desktop icon fixes</h2>
+        <p class="log-lede">Fixed the HTTP 404 error when downloading the optional local NSFW safety detector model and aligned its preprocessing parameters, and refreshed the Lumarcade desktop shortcut icon.</p>
+        <ul>
+          <li>Replaced the broken `nsfw_detector` download link with a publicly accessible quantized ONNX model and pinned its SHA256 checksum.</li>
+          <li>Updated `nsfw_detector` image preprocessing to use ViT normalization (`mean=0.5`, `std=0.5`) matching the model configuration and label mapping.</li>
+          <li>Configured the desktop shortcut to use a standalone `lumarcade-brand.ico` file and rebuilt the Windows icon cache so the Lumarcade logo displays reliably.</li>
+        </ul>
+      </li>
+      <!-- entry-end:1.9.0.24 -->
       <!-- entry-start:1.9.0.23 -->
       <li class="log-item" id="v1-9-0-23">
-        <div class="log-meta"><span class="ver">1.9.0.23</span><span class="tag tag-latest">Latest</span></div>
+        <div class="log-meta"><span class="ver">1.9.0.23</span></div>
         <h2>Home page and desktop icon</h2>
         <p class="log-lede">Fixed a possible GBK decoding error when opening the home page on Chinese Windows and restored the transparent rounded Lumarcade desktop icon.</p>
         <ul>

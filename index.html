@@ -71,7 +71,7 @@
       <a class="icon-btn" href="https://github.com/Lumarcade/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub 仓库">
         <svg class="ico"><use href="#i-github"/></svg>
       </a>
-      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.23/lumarcade-1.9.0.23-windows-x64.zip">
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.24/lumarcade-1.9.0.24-windows-x64.zip">
         <svg class="ico"><use href="#i-download"/></svg> 下载
       </a>
       <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="展开菜单" aria-expanded="false">
@@ -88,14 +88,14 @@
   <div class="hero-grain" aria-hidden="true"></div>
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <p class="eyebrow" style="font-size:15px;font-weight:600;letter-spacing:.06em"><span class="dot"></span> Windows 定制版 · <span data-release="version">1.9.0.23</span> <span style="margin-left:10px;padding:3px 10px;border-radius:999px;background:rgba(99,102,241,.22);border:1px solid rgba(129,140,248,.55);color:#e0e7ff;font-size:14px;font-weight:700;letter-spacing:.04em">MITNC-1.0 协议</span></p>
+      <p class="eyebrow" style="font-size:15px;font-weight:600;letter-spacing:.06em"><span class="dot"></span> Windows 定制版 · <span data-release="version">1.9.0.24</span> <span style="margin-left:10px;padding:3px 10px;border-radius:999px;background:rgba(99,102,241,.22);border:1px solid rgba(129,140,248,.55);color:#e0e7ff;font-size:14px;font-weight:700;letter-spacing:.04em">MITNC-1.0 协议</span></p>
       <h1>照片和视频，<br>留在你自己的电脑里。</h1>
       <p class="lede">Lumarcade 是 LibrePhotos 的 Windows 本地定制版。主要界面已汉化，解压即用，不需要 Docker；人脸识别、语义搜索、缩略图，全部在你自己的机器上跑完。</p>
       <div class="hero-actions">
-        <a class="btn btn-primary btn-lg" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.23/lumarcade-1.9.0.23-windows-x64.zip">
+        <a class="btn btn-primary btn-lg" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.24/lumarcade-1.9.0.24-windows-x64.zip">
           <svg class="ico"><use href="#i-windows"/></svg> 下载 Windows 版
         </a>
-        <a class="btn btn-android btn-lg" data-release="apk" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.23/lumarcade-1.9.0.23-android-arm64.apk">
+        <a class="btn btn-android btn-lg" data-release="apk" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.24/lumarcade-1.9.0.24-android-arm64.apk">
           <svg class="ico"><use href="#i-phone"/></svg> 下载 Android 版 (APK)
         </a>
         <a class="btn btn-ghost btn-lg" href="#screens">先看看界面</a>
@@ -276,17 +276,18 @@
   <div class="wrap download-grid">
     <div class="dl-copy">
       <p class="kicker">下载</p>
-      <h2>最新版 <span data-release="version">1.9.0.23</span></h2>
-      <p class="section-lede" data-release="lede">修复中文 Windows 环境下访问首页时可能出现的 GBK 解码错误，并恢复透明圆角 Lumarcade 桌面图标。</p>
+      <h2>最新版 <span data-release="version">1.9.0.24</span></h2>
+      <p class="section-lede" data-release="lede">修复敏感内容本地检测模型下载返回 404 的问题并对齐模型推理预处理参数，同时刷新并还原 Lumarcade 透明圆角桌面图标。</p>
       <ul class="dl-notes" data-release="highlights">
-        <li>首页模板使用 UTF-8 编码读取，修复首页可能返回 500 的问题。</li>
-        <li>恢复透明圆角 Lumarcade 桌面图标，支持多种显示尺寸。</li>
+        <li>修复敏感内容本地检测模型（`nsfw_detector`）下载链接返回 404 的问题，切换至公开可用的量化 ONNX 模型并加入固定 SHA256 校验。</li>
+        <li>为敏感内容本地检测模型适配 ViT 标准化预处理（均值与标准差 `0.5`），确保与模型配置及类别标签映射一致。</li>
+        <li>升级后使用独立 `lumarcade-brand.ico` 品牌图标并重建桌面图标缓存，避免 Windows 缓存导致桌面仍显示旧图标。</li>
       </ul>
       <div class="dl-actions">
-        <a class="btn btn-primary btn-lg" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.23/lumarcade-1.9.0.23-windows-x64.zip">
+        <a class="btn btn-primary btn-lg" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.24/lumarcade-1.9.0.24-windows-x64.zip">
           <svg class="ico"><use href="#i-download"/></svg> 下载 ZIP（<span data-release="size-human">234.5 MiB</span>）
         </a>
-        <a class="btn btn-android btn-lg" data-release="apk" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.23/lumarcade-1.9.0.23-android-arm64.apk">
+        <a class="btn btn-android btn-lg" data-release="apk" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.24/lumarcade-1.9.0.24-android-arm64.apk">
           <svg class="ico"><use href="#i-phone"/></svg> 下载 Android APK（<span data-release="apk-size-human">63.5 MiB</span>）
         </a>
         <a class="btn btn-ghost" href="changelog.html#releases">更新一览 <svg class="ico"><use href="#i-arrow"/></svg></a>
@@ -295,25 +296,25 @@
     </div>
     <div class="dl-cards">
       <div class="dl-card">
-        <div class="dl-row"><span>版本</span><b data-release="version">1.9.0.23</b></div>
-        <div class="dl-row"><span>完成时间（北京时间）</span><b data-release="completed-at">2027-01-01 19:33</b></div>
-        <div class="dl-row"><span>文件大小</span><b><span data-release="bytes">245,914,825</span> 字节</b></div>
+        <div class="dl-row"><span>版本</span><b data-release="version">1.9.0.24</b></div>
+        <div class="dl-row"><span>完成时间（北京时间）</span><b data-release="completed-at">2027-01-01 22:54</b></div>
+        <div class="dl-row"><span>文件大小</span><b><span data-release="bytes">245,916,860</span> 字节</b></div>
         <div class="dl-row"><span>适用平台</span><b>Windows x64</b></div>
         <div class="dl-sha">
           <span>SHA256</span>
-          <code data-sha data-release="sha256">fc2391e7b77ec0237bff825005c33d2139fa9ccda0f03218837ae48969cc66ac</code>
-          <button class="copy-btn" type="button" data-release-copy="sha256" data-copy="fc2391e7b77ec0237bff825005c33d2139fa9ccda0f03218837ae48969cc66ac" aria-label="复制 SHA256"><svg class="ico"><use href="#i-copy"/></svg></button>
+          <code data-sha data-release="sha256">3d12e7056a841a4bc9eb52f1eee14f93ffad29441ce9181a1a7ac2f19db15652</code>
+          <button class="copy-btn" type="button" data-release-copy="sha256" data-copy="3d12e7056a841a4bc9eb52f1eee14f93ffad29441ce9181a1a7ac2f19db15652" aria-label="复制 SHA256"><svg class="ico"><use href="#i-copy"/></svg></button>
         </div>
         <p class="dl-hint">下载后可以先核对 SHA256，确认文件完整再解压。</p>
       </div>
       <div class="dl-card">
-        <div class="dl-row"><span>Android 客户端</span><b data-release="apk-version">1.9.0.23</b></div>
+        <div class="dl-row"><span>Android 客户端</span><b data-release="apk-version">1.9.0.24</b></div>
         <div class="dl-row"><span>文件大小</span><b><span data-release="apk-bytes">66,622,394</span> 字节</b></div>
         <div class="dl-row"><span>适用平台</span><b>Android arm64 (APK)</b></div>
         <div class="dl-sha">
           <span>SHA256</span>
-          <code data-sha data-release="apk-sha256">89ca40d31b266aab231af391e41ac075ed4ad8f1f1e72d795687926600341883</code>
-          <button class="copy-btn" type="button" data-release-copy="apk-sha256" data-copy="89ca40d31b266aab231af391e41ac075ed4ad8f1f1e72d795687926600341883" aria-label="复制 Android APK SHA256"><svg class="ico"><use href="#i-copy"/></svg></button>
+          <code data-sha data-release="apk-sha256">28c138ea3d0f90a0111a6a0bb68f2b135e57825daadc0b26e7cec3d64a45fe55</code>
+          <button class="copy-btn" type="button" data-release-copy="apk-sha256" data-copy="28c138ea3d0f90a0111a6a0bb68f2b135e57825daadc0b26e7cec3d64a45fe55" aria-label="复制 Android APK SHA256"><svg class="ico"><use href="#i-copy"/></svg></button>
         </div>
         <p class="dl-hint">正式固定签名 APK，支持后续直接覆盖升级；首次从 1.9.0.13 及更早调试版升级需先卸载旧版一次。</p>
       </div>
