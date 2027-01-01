@@ -47,7 +47,7 @@
       <a class="icon-btn" href="https://github.com/Lumarcade/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub repository">
         <svg class="ico"><use href="#i-github"/></svg>
       </a>
-      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.25/lumarcade-1.9.0.25-windows-x64.zip">
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.26/lumarcade-1.9.0.26-windows-x64.zip">
         <svg class="ico"><use href="#i-download"/></svg> Download
       </a>
       <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="Open menu" aria-expanded="false">
@@ -92,8 +92,15 @@
             <tr><th scope="col">Version</th><th scope="col">Completed (Beijing time)</th><th scope="col">Size</th><th scope="col">Highlights</th><th scope="col">Download</th></tr>
           </thead>
           <tbody>
-          <tr id="release-1.9.0.25" class="is-latest">
-            <td><a href="#v1-9-0-25">1.9.0.25</a> <span class="tag tag-latest">Latest</span></td>
+          <tr id="release-1.9.0.26" class="is-latest">
+            <td><a href="#v1-9-0-26">1.9.0.26</a> <span class="tag tag-latest">Latest</span></td>
+            <td><time datetime="2027-01-02T02:42:00+08:00">2027-01-02 02:42</time></td>
+            <td>235.1 MiB</td>
+            <td>Albums, settings, and private space</td>
+            <td><span class="rel-links"><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.26/lumarcade-1.9.0.26-windows-x64.zip">ZIP</a><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.26/SHA256SUMS">SHA256</a><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.26/lumarcade-1.9.0.26-android-arm64.apk">APK</a></span></td>
+          </tr>
+          <tr id="release-1.9.0.25">
+            <td><a href="#v1-9-0-25">1.9.0.25</a></td>
             <td><time datetime="2027-01-02T00:34:00+08:00">2027-01-02 00:34</time></td>
             <td>234.6 MiB</td>
             <td>Full-bleed desktop icon and on-demand ComfyUI lifecycle</td>
@@ -644,9 +651,21 @@
     </section>
 
     <ol class="log">
+      <!-- entry-start:1.9.0.26 -->
+      <li class="log-item" id="v1-9-0-26">
+        <div class="log-meta"><span class="ver">1.9.0.26</span><span class="tag tag-latest">Latest</span></div>
+        <h2>Albums, settings, and private space</h2>
+        <p class="log-lede">Redesigned album and settings pages, expanded private-space browsing and editing, and refreshed the full-bleed rounded desktop icon.</p>
+        <ul>
+          <li>Album pages use compact cover cards and equal-height category tiles, collapse empty states, and align the organization area.</li>
+          <li>Settings provide fixed navigation across six categories, instant search in Chinese and English, access to all settings, idle recognition headroom, and a run-now action.</li>
+          <li>Private space adds filtering, sorting, grid density controls, stepped lightbox zoom, and video playback speed controls.</li>
+        </ul>
+      </li>
+      <!-- entry-end:1.9.0.26 -->
       <!-- entry-start:1.9.0.25 -->
       <li class="log-item" id="v1-9-0-25">
-        <div class="log-meta"><span class="ver">1.9.0.25</span><span class="tag tag-latest">Latest</span></div>
+        <div class="log-meta"><span class="ver">1.9.0.25</span></div>
         <h2>Full-bleed desktop icon and on-demand ComfyUI lifecycle</h2>
         <p class="log-lede">Refined the desktop and executable brand icon to a full-bleed layout, added cross-process on-demand start/stop and idle release for ComfyUI, and surfaced idle auto-recognition progress in the existing top-bar job pill and job list.</p>
         <ul>

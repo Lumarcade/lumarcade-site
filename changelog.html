@@ -47,7 +47,7 @@
       <a class="icon-btn" href="https://github.com/Lumarcade/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub 仓库">
         <svg class="ico"><use href="#i-github"/></svg>
       </a>
-      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.25/lumarcade-1.9.0.25-windows-x64.zip">
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.26/lumarcade-1.9.0.26-windows-x64.zip">
         <svg class="ico"><use href="#i-download"/></svg> 下载
       </a>
       <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="展开菜单" aria-expanded="false">
@@ -91,8 +91,15 @@
             <tr><th scope="col">版本</th><th scope="col">完成时间（北京时间）</th><th scope="col">大小</th><th scope="col">要点</th><th scope="col">下载</th></tr>
           </thead>
           <tbody>
-          <tr id="release-1.9.0.25" class="is-latest">
-            <td><a href="#v1-9-0-25">1.9.0.25</a> <span class="tag tag-latest">最新</span></td>
+          <tr id="release-1.9.0.26" class="is-latest">
+            <td><a href="#v1-9-0-26">1.9.0.26</a> <span class="tag tag-latest">最新</span></td>
+            <td><time datetime="2027-01-02T02:42:00+08:00">2027-01-02 02:42</time></td>
+            <td>235.1 MiB</td>
+            <td>相册、设置与私密空间体验更新</td>
+            <td><span class="rel-links"><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.26/lumarcade-1.9.0.26-windows-x64.zip">ZIP</a><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.26/SHA256SUMS">SHA256</a><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.26/lumarcade-1.9.0.26-android-arm64.apk">APK</a></span></td>
+          </tr>
+          <tr id="release-1.9.0.25">
+            <td><a href="#v1-9-0-25">1.9.0.25</a></td>
             <td><time datetime="2027-01-02T00:34:00+08:00">2027-01-02 00:34</time></td>
             <td>234.6 MiB</td>
             <td>桌面图标满幅优化与 ComfyUI 按需启停</td>
@@ -643,9 +650,21 @@
     </section>
 
     <ol class="log">
+      <!-- entry-start:1.9.0.26 -->
+      <li class="log-item" id="v1-9-0-26">
+        <div class="log-meta"><span class="ver">1.9.0.26</span><span class="tag tag-latest">最新</span></div>
+        <h2>相册、设置与私密空间体验更新</h2>
+        <p class="log-lede">重新设计相册和设置页面，扩展私密空间中的浏览、整理与编辑功能，并更新满幅圆角桌面图标。</p>
+        <ul>
+          <li>相册页面采用紧凑封面卡片和等高分类磁贴，支持折叠空状态，并统一整理区域的对齐方式。</li>
+          <li>设置页面提供左侧六分类固定导航与顶部中英文实时搜索，取消简洁和完整模式的隐藏限制，增加空闲识别余量设置与立即运行一轮操作。</li>
+          <li>私密空间增加筛选、排序和网格密度控制，以及灯箱步进缩放和视频倍速播放。</li>
+        </ul>
+      </li>
+      <!-- entry-end:1.9.0.26 -->
       <!-- entry-start:1.9.0.25 -->
       <li class="log-item" id="v1-9-0-25">
-        <div class="log-meta"><span class="ver">1.9.0.25</span><span class="tag tag-latest">最新</span></div>
+        <div class="log-meta"><span class="ver">1.9.0.25</span></div>
         <h2>桌面图标满幅优化与 ComfyUI 按需启停</h2>
         <p class="log-lede">优化桌面与可执行程序品牌图标为满幅比例，新增 ComfyUI 按需自动启停与空闲释放机制，并将空闲自动识别进度接入现有顶栏胶囊与后台任务列表。</p>
         <ul>
