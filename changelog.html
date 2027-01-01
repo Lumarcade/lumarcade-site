@@ -47,7 +47,7 @@
       <a class="icon-btn" href="https://github.com/Lumarcade/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub 仓库">
         <svg class="ico"><use href="#i-github"/></svg>
       </a>
-      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.24/lumarcade-1.9.0.24-windows-x64.zip">
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.25/lumarcade-1.9.0.25-windows-x64.zip">
         <svg class="ico"><use href="#i-download"/></svg> 下载
       </a>
       <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="展开菜单" aria-expanded="false">
@@ -91,8 +91,15 @@
             <tr><th scope="col">版本</th><th scope="col">完成时间（北京时间）</th><th scope="col">大小</th><th scope="col">要点</th><th scope="col">下载</th></tr>
           </thead>
           <tbody>
-          <tr id="release-1.9.0.24" class="is-latest">
-            <td><a href="#v1-9-0-24">1.9.0.24</a> <span class="tag tag-latest">最新</span></td>
+          <tr id="release-1.9.0.25" class="is-latest">
+            <td><a href="#v1-9-0-25">1.9.0.25</a> <span class="tag tag-latest">最新</span></td>
+            <td><time datetime="2027-01-02T00:34:00+08:00">2027-01-02 00:34</time></td>
+            <td>234.6 MiB</td>
+            <td>桌面图标满幅优化与 ComfyUI 按需启停</td>
+            <td><span class="rel-links"><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.25/lumarcade-1.9.0.25-windows-x64.zip">ZIP</a><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.25/SHA256SUMS">SHA256</a><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.25/lumarcade-1.9.0.25-android-arm64.apk">APK</a></span></td>
+          </tr>
+          <tr id="release-1.9.0.24">
+            <td><a href="#v1-9-0-24">1.9.0.24</a></td>
             <td><time datetime="2027-01-01T22:54:00+08:00">2027-01-01 22:54</time></td>
             <td>234.5 MiB</td>
             <td>检测模型与桌面图标修复</td>
@@ -636,15 +643,27 @@
     </section>
 
     <ol class="log">
+      <!-- entry-start:1.9.0.25 -->
+      <li class="log-item" id="v1-9-0-25">
+        <div class="log-meta"><span class="ver">1.9.0.25</span><span class="tag tag-latest">最新</span></div>
+        <h2>桌面图标满幅优化与 ComfyUI 按需启停</h2>
+        <p class="log-lede">优化桌面与可执行程序品牌图标为满幅比例，新增 ComfyUI 按需自动启停与空闲释放机制，并将空闲自动识别进度接入现有顶栏胶囊与后台任务列表。</p>
+        <ul>
+          <li>桌面图标满幅优化：更新品牌图标并同步刷新 Windows 桌面快捷方式与图标缓存，改善小尺寸下的显示饱满度。</li>
+          <li>ComfyUI 按需自动启停与空闲释放：AI 局部时序修复与相关可选组件支持按需拉起 ComfyUI 并在空闲后自动释放资源（需要自行安装并启动 ComfyUI，详见 docs/AI修复-ComfyUI安装说明.md）。</li>
+          <li>空闲自动识别进度展示：现有顶栏任务胶囊与后台任务列表现已接入空闲自动识别的实时状态与进度显示。</li>
+        </ul>
+      </li>
+      <!-- entry-end:1.9.0.25 -->
       <!-- entry-start:1.9.0.24 -->
       <li class="log-item" id="v1-9-0-24">
-        <div class="log-meta"><span class="ver">1.9.0.24</span><span class="tag tag-latest">最新</span></div>
+        <div class="log-meta"><span class="ver">1.9.0.24</span></div>
         <h2>检测模型与桌面图标修复</h2>
         <p class="log-lede">修复敏感内容本地检测模型下载返回 404 的问题并对齐模型推理预处理参数，同时刷新并还原 Lumarcade 透明圆角桌面图标。</p>
         <ul>
-          <li>修复敏感内容本地检测模型（`nsfw_detector`）下载链接返回 404 的问题，切换至公开可用的量化 ONNX 模型并加入固定 SHA256 校验。</li>
-          <li>为敏感内容本地检测模型适配 ViT 标准化预处理（均值与标准差 `0.5`），确保与模型配置及类别标签映射一致。</li>
-          <li>升级后使用独立 `lumarcade-brand.ico` 品牌图标并重建桌面图标缓存，避免 Windows 缓存导致桌面仍显示旧图标。</li>
+          <li>修复敏感内容本地检测模型（nsfw_detector）下载链接返回 404 的问题，切换至公开可用的量化 ONNX 模型并加入固定 SHA256 校验。</li>
+          <li>为敏感内容本地检测模型适配 ViT 标准化预处理（均值与标准差 0.5），确保与模型配置及类别标签映射一致。</li>
+          <li>升级后使用独立 lumarcade-brand.ico 品牌图标并重建桌面图标缓存，避免 Windows 缓存导致桌面仍显示旧图标。</li>
         </ul>
       </li>
       <!-- entry-end:1.9.0.24 -->
@@ -675,11 +694,11 @@
       <li class="log-item" id="v1-9-0-20">
         <div class="log-meta"><span class="ver">1.9.0.20</span></div>
         <h2>Android 私密空间对齐桌面 8001 交互、会话复用与防误踢</h2>
-        <p class="log-lede">全面升级 Android 客户端「私密空间」交互体验，对齐桌面端 `8001` 防窥门的操作习惯，新增作用域与媒体筛选、列表与双列卡片视图切换、内存会话复用与视频播放前台保活，并在退场时自动清理私密缓存。</p>
+        <p class="log-lede">全面升级 Android 客户端「私密空间」交互体验，对齐桌面端 8001 防窥门的操作习惯，新增作用域与媒体筛选、列表与双列卡片视图切换、内存会话复用与视频播放前台保活，并在退场时自动清理私密缓存。</p>
         <ul>
-          <li>**对齐桌面 `8001` 交互与视图切换**：支持按作用域（全部 / 指定相册或目录）与媒体类型（照片 / 视频）筛选私密条目，并提供列表与双列卡片两种视图自由切换。</li>
+          <li>**对齐桌面 8001 交互与视图切换**：支持按作用域（全部 / 指定相册或目录）与媒体类型（照片 / 视频）筛选私密条目，并提供列表与双列卡片两种视图自由切换。</li>
           <li>**内存会话复用与防误踢**：私密空间解锁会话在内存内安全复用，切回应用或连续浏览时不会误踢锁回，减少重复输入口令或手势图案。</li>
-          <li>**视频播放前台保活与退场清缓存**：私密视频播放期间保持前台活跃防止息屏或切后台中断；退出私密空间或重新锁定后，自动清理临时拉取的预览与播放缓存，守住 `8001` 防窥隔离边界。</li>
+          <li>**视频播放前台保活与退场清缓存**：私密视频播放期间保持前台活跃防止息屏或切后台中断；退出私密空间或重新锁定后，自动清理临时拉取的预览与播放缓存，守住 8001 防窥隔离边界。</li>
         </ul>
       </li>
       <!-- entry-end:1.9.0.20 -->
@@ -687,10 +706,10 @@
       <li class="log-item" id="v1-9-0-19">
         <div class="log-meta"><span class="ver">1.9.0.19</span></div>
         <h2>Android 原生私密空间解锁与按名按需拽出</h2>
-        <p class="log-lede">为 Android 客户端新增原生「私密空间」页面，支持口令与九宫格手势解锁独立 `8001` 防窥隔离通道，并可在未同步私密缩略图的前提下按关键词或相册名按需拽出与预览。</p>
+        <p class="log-lede">为 Android 客户端新增原生「私密空间」页面，支持口令与九宫格手势解锁独立 8001 防窥隔离通道，并可在未同步私密缩略图的前提下按关键词或相册名按需拽出与预览。</p>
         <ul>
-          <li>**Android 原生私密空间与双模式解锁**：从「相册 → 私密空间」直接进入原生私密空间页面，支持输入独立口令、手势密码或九宫格图案解锁服务端 `8001` 隔离通道，状态自动保持在隔离会话内。</li>
-          <li>**按名按需拽出与独立预览**：未解锁及常规同步流继续保持 `8001` 防窥隔离，不向主图库同步私密缩略图；解锁后可按文件名、标签或相册名检索并按需拽出目标条目，在独立预览器中查看与浏览。</li>
+          <li>**Android 原生私密空间与双模式解锁**：从「相册 → 私密空间」直接进入原生私密空间页面，支持输入独立口令、手势密码或九宫格图案解锁服务端 8001 隔离通道，状态自动保持在隔离会话内。</li>
+          <li>**按名按需拽出与独立预览**：未解锁及常规同步流继续保持 8001 防窥隔离，不向主图库同步私密缩略图；解锁后可按文件名、标签或相册名检索并按需拽出目标条目，在独立预览器中查看与浏览。</li>
           <li>**多语言文案与交互适配**：补齐简体中文、English、Deutsch、Français 四语私密空间界面文案，以及九宫格绘制、错误提示与锁定控制。</li>
         </ul>
       </li>
@@ -701,9 +720,9 @@
         <h2>私密空间同步隔离、移动端体验优化与 iOS 网页兼容诊断</h2>
         <p class="log-lede">彻底隔离移动端同步流中的私密空间内容（照片、相册、封面与计数），修复 Android 连播多页连划与播放卡顿、恢复「私密空间」入口、优化窄屏 3 列时间线排版并精简 4 项底栏，同时为 Web 端补齐 iOS Safari / Edge 兼容构建目标与首屏启动诊断。</p>
         <ul>
-          <li>**移动端同步彻底隔离私密空间内容**：`/api/sync/photos/`、`/api/sync/albums/{thing,place,auto,user}/` 与 `/api/sync/counts/` 全部排除 `out_of_library=True` 的私密空间照片，增量同步自动下发移入私密空间的 tombstone；过滤纯私密物体/地点/事件相册，并修正混合相册封面与可见条目计数，确保外部相册不再混入私密缩略图或虚高相册数。</li>
-          <li>**Web 端兼容 iOS Safari / Edge 与首屏诊断**：将前端构建目标显式设为 `["es2020", "safari15"]` 避免旧版 iOS WebKit 语法不兼容，并在首屏加入异常与 10 秒超时可见诊断提示，避免空白黑屏难以定位。</li>
-          <li>**Android 连播防连划与播放流畅度优化**：为「连播」列表启用 `disableIntervalMomentum` 与 `snapToAlignment="start"`，使用 `React.memo` 固定播放器源并在 `VideoView` 启用 `surfaceType="textureView"` 与缓存封面垫底，解决一次下滑跳过多条视频及切换卡顿问题。</li>
+          <li>**移动端同步彻底隔离私密空间内容**：/api/sync/photos/、/api/sync/albums/{thing,place,auto,user}/ 与 /api/sync/counts/ 全部排除 out_of_library=True 的私密空间照片，增量同步自动下发移入私密空间的 tombstone；过滤纯私密物体/地点/事件相册，并修正混合相册封面与可见条目计数，确保外部相册不再混入私密缩略图或虚高相册数。</li>
+          <li>**Web 端兼容 iOS Safari / Edge 与首屏诊断**：将前端构建目标显式设为 ["es2020", "safari15"] 避免旧版 iOS WebKit 语法不兼容，并在首屏加入异常与 10 秒超时可见诊断提示，避免空白黑屏难以定位。</li>
+          <li>**Android 连播防连划与播放流畅度优化**：为「连播」列表启用 disableIntervalMomentum 与 snapToAlignment="start"，使用 React.memo 固定播放器源并在 VideoView 启用 surfaceType="textureView" 与缓存封面垫底，解决一次下滑跳过多条视频及切换卡顿问题。</li>
         </ul>
       </li>
       <!-- entry-end:1.9.0.18 -->
@@ -711,11 +730,11 @@
       <li class="log-item" id="v1-9-0-17">
         <div class="log-meta"><span class="ver">1.9.0.17</span></div>
         <h2>局域网扫码地址过滤、推荐页封面与版面优化</h2>
-        <p class="log-lede">过滤局域网地址探测中的代理虚拟网卡网段，让设置页扫码优先返回本机真实局域网地址；同时优化「推荐」页封面筛选、暗角遮罩、卡片比例与空态提示布局，并同步更新 Android 客户端源码中的登录页与单色图标资源（安装包继续沿用 `1.9.0.14` 正式固定签名 APK）。</p>
+        <p class="log-lede">过滤局域网地址探测中的代理虚拟网卡网段，让设置页扫码优先返回本机真实局域网地址；同时优化「推荐」页封面筛选、暗角遮罩、卡片比例与空态提示布局，并同步更新 Android 客户端源码中的登录页与单色图标资源（安装包继续沿用 1.9.0.14 正式固定签名 APK）。</p>
         <ul>
-          <li>**过滤代理虚拟网卡，修正局域网扫码地址**：在局域网 IPv4 地址探测中排除 `198.18.0.0/15` 代理虚拟网卡网段、未指定地址与组播地址；当默认路由落在被过滤的虚拟网卡上时，自动优先将真实局域网网段排在首位，确保设置页「扫码连接电脑」与「扫码上传」二维码默认指向可用的局域网地址。</li>
-          <li>**推荐页封面优选横构图静态照片**：为「推荐」页漫游封面抽样新增 `cover_safe` 筛选模式与回忆封面构图权重，优先挑选横构图或近方形的静态照片作为横幅封面，库内符合条件数量不足时自动回填其他条目。</li>
-          <li>**推荐页版面比例对齐与暗角遮罩增强**：统一上下两排卡片宽高比（`16:9` 与 `16:10`），调整人像裁剪锚点（`center 22%`）避免竖图回填时裁掉面部，并加强底部多段暗角渐变与文字阴影提升可读性。</li>
+          <li>**过滤代理虚拟网卡，修正局域网扫码地址**：在局域网 IPv4 地址探测中排除 198.18.0.0/15 代理虚拟网卡网段、未指定地址与组播地址；当默认路由落在被过滤的虚拟网卡上时，自动优先将真实局域网网段排在首位，确保设置页「扫码连接电脑」与「扫码上传」二维码默认指向可用的局域网地址。</li>
+          <li>**推荐页封面优选横构图静态照片**：为「推荐」页漫游封面抽样新增 cover_safe 筛选模式与回忆封面构图权重，优先挑选横构图或近方形的静态照片作为横幅封面，库内符合条件数量不足时自动回填其他条目。</li>
+          <li>**推荐页版面比例对齐与暗角遮罩增强**：统一上下两排卡片宽高比（16:9 与 16:10），调整人像裁剪锚点（center 22%）避免竖图回填时裁掉面部，并加强底部多段暗角渐变与文字阴影提升可读性。</li>
         </ul>
       </li>
       <!-- entry-end:1.9.0.17 -->
@@ -723,9 +742,9 @@
       <li class="log-item" id="v1-9-0-16">
         <div class="log-meta"><span class="ver">1.9.0.16</span></div>
         <h2>本地文件夹导航、空文件夹过滤与路径显示优化</h2>
-        <p class="log-lede">修复相册「本地文件夹」进入纯子目录及含特殊字符路径时无法继续深入的问题，新增默认隐藏空文件夹开关并修正文件夹数量统计文案，同时消除根目录顶部路径重复显示；Android 客户端本版无改动，继续沿用 `1.9.0.14` 正式固定签名 APK。</p>
+        <p class="log-lede">修复相册「本地文件夹」进入纯子目录及含特殊字符路径时无法继续深入的问题，新增默认隐藏空文件夹开关并修正文件夹数量统计文案，同时消除根目录顶部路径重复显示；Android 客户端本版无改动，继续沿用 1.9.0.14 正式固定签名 APK。</p>
         <ul>
-          <li>**修复本地文件夹深入浏览问题**：修复在相册「本地文件夹」中点进仅包含子文件夹的目录，或路径中包含 `&amp;` 等特殊字符的目录时，顶部面包屑与子文件夹网格丢失导致无法继续深入浏览的问题。</li>
+          <li>**修复本地文件夹深入浏览问题**：修复在相册「本地文件夹」中点进仅包含子文件夹的目录，或路径中包含 &amp; 等特殊字符的目录时，顶部面包屑与子文件夹网格丢失导致无法继续深入浏览的问题。</li>
           <li>**默认隐藏空文件夹与统计文案修正**：本地文件夹视图默认仅显示包含照片或视频的目录，右上角新增「显示空文件夹」开关（默认关闭），并修正目录数量统计文案。</li>
           <li>**消除根目录顶部路径重复显示**：清理根目录视图顶部的重复路径展示，界面层级更简洁。</li>
         </ul>
@@ -735,9 +754,9 @@
       <li class="log-item" id="v1-9-0-15">
         <div class="log-meta"><span class="ver">1.9.0.15</span></div>
         <h2>人脸识别精准度重构、本地文件夹浏览器与扩展组件优化</h2>
-        <p class="log-lede">重构人脸识别特征提取与聚类阈值体系，将相册「本地文件夹」升级为文件资源管理器风格，在设置页新增「人脸识别与分组」快捷卡，并完善可选扩展组件全汉化与 ComfyUI 状态区分；Android 客户端本版无改动，继续沿用 `1.9.0.14` 正式固定签名 APK。</p>
+        <p class="log-lede">重构人脸识别特征提取与聚类阈值体系，将相册「本地文件夹」升级为文件资源管理器风格，在设置页新增「人脸识别与分组」快捷卡，并完善可选扩展组件全汉化与 ComfyUI 状态区分；Android 客户端本版无改动，继续沿用 1.9.0.14 正式固定签名 APK。</p>
         <ul>
-          <li>**人脸识别精准度重构与一键重算**：修复底层人脸特征提取前的通道顺序问题防止反色失真，默认切换至更精准的 `antelopev2` 模型；引入余弦相似度硬门槛防止跨人物串人，消除「0 人已命名」阶段的历史假高分与误判；增加清晰度与分辨率等低质人脸过滤及视频晃糊帧去重门控，并在设置页提供「一键清空旧人脸向量并重新识别」入口。</li>
+          <li>**人脸识别精准度重构与一键重算**：修复底层人脸特征提取前的通道顺序问题防止反色失真，默认切换至更精准的 antelopev2 模型；引入余弦相似度硬门槛防止跨人物串人，消除「0 人已命名」阶段的历史假高分与误判；增加清晰度与分辨率等低质人脸过滤及视频晃糊帧去重门控，并在设置页提供「一键清空旧人脸向量并重新识别」入口。</li>
           <li>**相册「本地文件夹」资源管理器升级**：升级为逐层浏览的文件资源管理器风格，顶部展示完整路径与可点击面包屑导航，支持「仅看本层文件」视图及空子目录直显，层次更清晰。</li>
           <li>**设置页明面新增「人脸识别与分组」快捷卡**：将常用的重识别、聚类与命名相关操作以大白话文案直接呈现在设置页，降低理解与操作门槛。</li>
         </ul>
@@ -833,9 +852,9 @@
         <h2>主导航对齐、推荐页、往日盲盒与同期对比优化</h2>
         <p class="log-lede">本版本对齐应用四大主导航入口并新增独立「推荐」页，统一图库展示与排序控制，同时完善往日盲盒多轮去重、跨年同期对比卡片及诊断与备份检查能力。</p>
         <ul>
-          <li>对齐四大主导航入口与结构，新增独立「推荐」页（`/recommend`）及侧边栏、页头导航适配，并统一图库视图显示选项与排序控制交互。</li>
+          <li>对齐四大主导航入口与结构，新增独立「推荐」页（/recommend）及侧边栏、页头导航适配，并统一图库视图显示选项与排序控制交互。</li>
           <li>完善「同期对比」卡片（#27）：支持跨年候选筛选与分组计数展示，优化卡片布局与无数据时的引导呈现。</li>
-          <li>优化「往日盲盒」随机回忆体验：新增多轮抽取记录模型与迁移（`0291_blind_box_visit`），连续多次抽取优先避开近期已浏览内容并保持题材多样性。</li>
+          <li>优化「往日盲盒」随机回忆体验：新增多轮抽取记录模型与迁移（0291_blind_box_visit），连续多次抽取优先避开近期已浏览内容并保持题材多样性。</li>
         </ul>
       </li>
       <!-- entry-end:1.9.0.07 -->
@@ -843,10 +862,10 @@
       <li class="log-item" id="v1-9-0-06">
         <div class="log-meta"><span class="ver">1.9.0.06</span></div>
         <h2>独立版更名、往日盲盒与局域网端口提示优化</h2>
-        <p class="log-lede">本版本将 Windows 独立版主程序正式更名为 `lumarcade.exe`，新增「往日盲盒」随机回忆功能，并优化局域网访问弹窗中的端口提示，无破坏性数据库变更。</p>
+        <p class="log-lede">本版本将 Windows 独立版主程序正式更名为 lumarcade.exe，新增「往日盲盒」随机回忆功能，并优化局域网访问弹窗中的端口提示，无破坏性数据库变更。</p>
         <ul>
-          <li>将 Windows 独立版构建产物与运行时主程序可执行文件正式更名为 `lumarcade.exe`，并同步更新独立启动、托盘控制与冒烟脚本入口。</li>
-          <li>新增「往日盲盒」（#26）随机回忆功能：新增 `/api/windows/blind-box/` 接口与前端盲盒入口，按账号隔离范围随机抽取历史回忆内容。</li>
+          <li>将 Windows 独立版构建产物与运行时主程序可执行文件正式更名为 lumarcade.exe，并同步更新独立启动、托盘控制与冒烟脚本入口。</li>
+          <li>新增「往日盲盒」（#26）随机回忆功能：新增 /api/windows/blind-box/ 接口与前端盲盒入口，按账号隔离范围随机抽取历史回忆内容。</li>
           <li>优化局域网二维码访问弹窗中的端口说明提示，帮助在多端口或局域网环境下更快确认访问地址。</li>
         </ul>
       </li>
@@ -857,9 +876,9 @@
         <h2>搜索命中依据徽章与 Windows 稳定性采样工具</h2>
         <p class="log-lede">本版本在搜索结果页新增单条「命中依据徽章」展示，并内置 Windows 独立包只读性能基线与 24 小时稳定性采样脚本，无数据库结构变更，可直接覆盖升级。</p>
         <ul>
-          <li>在搜索结果返回链路中为每条命中项目附带轻量 `match_reasons` 字段，按文件名（`filename`）、图中文字（`ocr`）、人物（`person`）、地点（`location`）、画面描述（`caption`）与标签（`tag`）六个维度进行常量次批量标注，严格过滤回收站、已移除及跨门私密项，并遵守共享图库授权边界。</li>
-          <li>在前端搜索结果网格卡片右下角以紧凑半透明徽章展示命中原因（桌面端与移动端均最多展示 2 枚并附带 `+N` 溢出提示），避免遮挡画面主体，并补齐中英文翻译与国际化（i18n）门禁校验。</li>
-          <li>新增 Windows 独立包只读性能基线与长稳采样脚本（`apps/backend/scripts/windows_perf_soak.py`），支持短时冒烟（`smoke`）与 24 小时采样（`soak-24h`）模式，周期性采集进程树 RSS 内存、句柄数及核心只读 `GET` 接口延迟（Min/Avg/P50/P95/Max 与 Delta），并输出可留档的 JSON 与 Markdown 报告。</li>
+          <li>在搜索结果返回链路中为每条命中项目附带轻量 match_reasons 字段，按文件名（filename）、图中文字（ocr）、人物（person）、地点（location）、画面描述（caption）与标签（tag）六个维度进行常量次批量标注，严格过滤回收站、已移除及跨门私密项，并遵守共享图库授权边界。</li>
+          <li>在前端搜索结果网格卡片右下角以紧凑半透明徽章展示命中原因（桌面端与移动端均最多展示 2 枚并附带 +N 溢出提示），避免遮挡画面主体，并补齐中英文翻译与国际化（i18n）门禁校验。</li>
+          <li>新增 Windows 独立包只读性能基线与长稳采样脚本（apps/backend/scripts/windows_perf_soak.py），支持短时冒烟（smoke）与 24 小时采样（soak-24h）模式，周期性采集进程树 RSS 内存、句柄数及核心只读 GET 接口延迟（Min/Avg/P50/P95/Max 与 Delta），并输出可留档的 JSON 与 Markdown 报告。</li>
         </ul>
       </li>
       <!-- entry-end:1.9.0.05 -->
@@ -871,7 +890,7 @@
         <ul>
           <li>优化连播拖动进度条体验，避免松手后出现进度回跳，并补充全屏状态下的上下触控滑动切换支持。</li>
           <li>改进移动端（含 iOS Safari）连播视频解码器及时清理策略以降低崩溃风险，并优化顶部与底部操作控件的避让排布。</li>
-          <li>新增 iOS `apple-touch-icon` 与 Android 自适应无边框桌面图标（maskable icons），完善深色启动闪屏与 Web App Manifest 配置。</li>
+          <li>新增 iOS apple-touch-icon 与 Android 自适应无边框桌面图标（maskable icons），完善深色启动闪屏与 Web App Manifest 配置。</li>
         </ul>
       </li>
       <!-- entry-end:1.9.0.04 -->
@@ -989,9 +1008,9 @@
         <h2>修好新装时间线的模糊网格</h2>
         <p class="log-lede">修复新扫描照片不生成 250px 网格缩略图的问题，网格不再只显示模糊占位。</p>
         <ul>
-          <li>扫描会为每张照片写入 `square_thumbnails_250`，手机与桌面的网格显示清晰缩略图；视频的 250px 缩略图也从封面大图补回。</li>
-          <li>修复 `librephotos.exe manage make_grid_squares` 报 `api.thumbnails.render has no attribute create_static_thumbnails`；命令重新可用，并会自动创建缺失目录。</li>
-          <li>已升级到 1.8.0.02 的，覆盖安装后点一次「立即查找新照片」或运行 `make_grid_squares` 即可补齐旧照片。</li>
+          <li>扫描会为每张照片写入 square_thumbnails_250，手机与桌面的网格显示清晰缩略图；视频的 250px 缩略图也从封面大图补回。</li>
+          <li>修复 librephotos.exe manage make_grid_squares 报 api.thumbnails.render has no attribute create_static_thumbnails；命令重新可用，并会自动创建缺失目录。</li>
+          <li>已升级到 1.8.0.02 的，覆盖安装后点一次「立即查找新照片」或运行 make_grid_squares 即可补齐旧照片。</li>
         </ul>
       </li>
       <!-- entry-end:1.8.0.03 -->
@@ -1001,7 +1020,7 @@
         <h2>修好设置页与窗口标题</h2>
         <p class="log-lede">修复 1.8.0.01 的设置接口 500，并把网页与窗口标题改回 Lumarcade。</p>
         <ul>
-          <li>修复 1.8.0.01 打开页面时 `/api/sitesettings` 返回 500：站点设置里缺少本地的「仅本机访问」与视频转码缓存上限、保留空间三项，现已补回，可在管理区域设置。</li>
+          <li>修复 1.8.0.01 打开页面时 /api/sitesettings 返回 500：站点设置里缺少本地的「仅本机访问」与视频转码缓存上限、保留空间三项，现已补回，可在管理区域设置。</li>
           <li>网页标题与窗口标题改为 Lumarcade。</li>
           <li>已装 1.8.0.01 的直接覆盖安装即可，数据库迁移保持不变；其余内容与 1.8.0.01 相同。</li>
         </ul>
@@ -1014,7 +1033,7 @@
         <p class="log-lede">内核换成上游 LibrePhotos 1.8.0：新照片自动出现、新版人脸页与设置页，Lumarcade 的品牌、中文与私密相册都保留。</p>
         <ul>
           <li>内核升级到上游 1.8.0（Django 6.1.4、Python 3.14、Nuitka 4.4.1 打包），包含自动发现新照片、人脸页改版、设置页五分区，以及重复整理与重扫覆盖设置的修复。</li>
-          <li>品牌与中文保持 Lumarcade；数据目录仍是 `%LOCALAPPDATA%\Lumarcade`，旧目录自动迁移。</li>
+          <li>品牌与中文保持 Lumarcade；数据目录仍是 %LOCALAPPDATA%\Lumarcade，旧目录自动迁移。</li>
           <li>私密相册独立成站、移出图库不进主站、上传指定文件夹、视频连播与漫游、AI 局部时序修复（需自备 ComfyUI）都保留。</li>
         </ul>
       </li>

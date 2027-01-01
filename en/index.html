@@ -71,7 +71,7 @@
       <a class="icon-btn" href="https://github.com/Lumarcade/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub repository">
         <svg class="ico"><use href="#i-github"/></svg>
       </a>
-      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.24/lumarcade-1.9.0.24-windows-x64.zip">
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.25/lumarcade-1.9.0.25-windows-x64.zip">
         <svg class="ico"><use href="#i-download"/></svg> Download
       </a>
       <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="Open menu" aria-expanded="false">
@@ -88,20 +88,20 @@
   <div class="hero-grain" aria-hidden="true"></div>
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <p class="eyebrow" style="font-size:15px;font-weight:600;letter-spacing:.06em"><span class="dot"></span> Windows Custom edition · <span data-release="version">1.9.0.24</span> <span style="margin-left:10px;padding:3px 10px;border-radius:999px;background:rgba(99,102,241,.22);border:1px solid rgba(129,140,248,.55);color:#e0e7ff;font-size:14px;font-weight:700;letter-spacing:.04em">MITNC-1.0 License</span></p>
+      <p class="eyebrow" style="font-size:15px;font-weight:600;letter-spacing:.06em"><span class="dot"></span> Windows Custom edition · <span data-release="version">1.9.0.25</span> <span style="margin-left:10px;padding:3px 10px;border-radius:999px;background:rgba(99,102,241,.22);border:1px solid rgba(129,140,248,.55);color:#e0e7ff;font-size:14px;font-weight:700;letter-spacing:.04em">MITNC-1.0 License</span></p>
       <h1>Your photos and videos,<br>on your own computer.</h1>
       <p class="lede">Lumarcade is a local Windows adaptation of LibrePhotos with a primarily Chinese interface. Extract it and start using it—no Docker. Face recognition, semantic search, and thumbnails all run on your own machine.</p>
       <div class="hero-actions">
-        <a class="btn btn-primary btn-lg" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.24/lumarcade-1.9.0.24-windows-x64.zip">
+        <a class="btn btn-primary btn-lg" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.25/lumarcade-1.9.0.25-windows-x64.zip">
           <svg class="ico"><use href="#i-windows"/></svg> Download for Windows
         </a>
-        <a class="btn btn-android btn-lg" data-release="apk" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.24/lumarcade-1.9.0.24-android-arm64.apk">
+        <a class="btn btn-android btn-lg" data-release="apk" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.25/lumarcade-1.9.0.25-android-arm64.apk">
           <svg class="ico"><use href="#i-phone"/></svg> Download Android (APK)
         </a>
         <a class="btn btn-ghost btn-lg" href="index.html#screens">See the interface</a>
       </div>
       <p class="hero-meta">
-        <span data-release="size-human">234.5 MiB</span><span class="sep">·</span><span>Windows 10 / 11 x64</span><span class="sep">·</span><span>MITNC-1.0 source-available</span><span class="sep">·</span><span>No administrator rights required</span>
+        <span data-release="size-human">234.6 MiB</span><span class="sep">·</span><span>Windows 10 / 11 x64</span><span class="sep">·</span><span>MITNC-1.0 source-available</span><span class="sep">·</span><span>No administrator rights required</span>
       </p>
     </div>
     <div class="hero-visual">
@@ -275,18 +275,18 @@
   <div class="wrap download-grid">
     <div class="dl-copy">
       <p class="kicker">Download</p>
-      <h2>Latest version <span data-release="version">1.9.0.24</span></h2>
-      <p class="section-lede" data-release="lede">Fixed the HTTP 404 error when downloading the optional local NSFW safety detector model and aligned its preprocessing parameters, and refreshed the Lumarcade desktop shortcut icon.</p>
+      <h2>Latest version <span data-release="version">1.9.0.25</span></h2>
+      <p class="section-lede" data-release="lede">Refined the desktop and executable brand icon to a full-bleed layout, added cross-process on-demand start/stop and idle release for ComfyUI, and surfaced idle auto-recognition progress in the existing top-bar job pill and job list.</p>
       <ul class="dl-notes" data-release="highlights">
-        <li>Replaced the broken `nsfw_detector` download link with a publicly accessible quantized ONNX model and pinned its SHA256 checksum.</li>
-        <li>Updated `nsfw_detector` image preprocessing to use ViT normalization (`mean=0.5`, `std=0.5`) matching the model configuration and label mapping.</li>
-        <li>Configured the desktop shortcut to use a standalone `lumarcade-brand.ico` file and rebuilt the Windows icon cache so the Lumarcade logo displays reliably.</li>
+        <li>Full-bleed desktop icon: updated the Lumarcade brand icon and refreshed the Windows desktop shortcut and icon cache for cleaner display at small sizes.</li>
+        <li>On-demand ComfyUI start/stop and idle release: AI local temporal restoration and related optional components now manage ComfyUI lifecycle automatically and release resources when idle (this feature requires a separately installed and running ComfyUI; see docs/AI修复-ComfyUI安装说明.md).</li>
+        <li>Idle auto-recognition progress: connected idle auto-recognition status and live progress directly into the existing top-bar task pill and background job list.</li>
       </ul>
       <div class="dl-actions">
-        <a class="btn btn-primary btn-lg" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.24/lumarcade-1.9.0.24-windows-x64.zip">
-          <svg class="ico"><use href="#i-download"/></svg> Download ZIP (<span data-release="size-human">234.5 MiB</span>)
+        <a class="btn btn-primary btn-lg" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.25/lumarcade-1.9.0.25-windows-x64.zip">
+          <svg class="ico"><use href="#i-download"/></svg> Download ZIP (<span data-release="size-human">234.6 MiB</span>)
         </a>
-        <a class="btn btn-android btn-lg" data-release="apk" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.24/lumarcade-1.9.0.24-android-arm64.apk">
+        <a class="btn btn-android btn-lg" data-release="apk" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.25/lumarcade-1.9.0.25-android-arm64.apk">
           <svg class="ico"><use href="#i-phone"/></svg> Download Android APK (<span data-release="apk-size-human">63.5 MiB</span>)
         </a>
         <a class="btn btn-ghost" href="changelog.html#releases">Release overview <svg class="ico"><use href="#i-arrow"/></svg></a>
@@ -295,25 +295,25 @@
     </div>
     <div class="dl-cards">
       <div class="dl-card">
-        <div class="dl-row"><span>Version</span><b data-release="version">1.9.0.24</b></div>
-        <div class="dl-row"><span>Completed (Beijing time)</span><b data-release="completed-at">2027-01-01 22:54</b></div>
-        <div class="dl-row"><span>File size</span><b><span data-release="bytes">245,916,860</span> bytes</b></div>
+        <div class="dl-row"><span>Version</span><b data-release="version">1.9.0.25</b></div>
+        <div class="dl-row"><span>Completed (Beijing time)</span><b data-release="completed-at">2027-01-02 00:34</b></div>
+        <div class="dl-row"><span>File size</span><b><span data-release="bytes">245,991,406</span> bytes</b></div>
         <div class="dl-row"><span>Platform</span><b>Windows x64</b></div>
         <div class="dl-sha">
           <span>SHA256</span>
-          <code data-sha data-release="sha256">3d12e7056a841a4bc9eb52f1eee14f93ffad29441ce9181a1a7ac2f19db15652</code>
-          <button class="copy-btn" type="button" data-release-copy="sha256" data-copy="3d12e7056a841a4bc9eb52f1eee14f93ffad29441ce9181a1a7ac2f19db15652" data-copy-label="SHA256 copied" aria-label="Copy SHA256"><svg class="ico"><use href="#i-copy"/></svg></button>
+          <code data-sha data-release="sha256">e97397c9058703b87ba9d35acf7f39a37be58a49d7bf752cec7e8a0dc9a02089</code>
+          <button class="copy-btn" type="button" data-release-copy="sha256" data-copy="e97397c9058703b87ba9d35acf7f39a37be58a49d7bf752cec7e8a0dc9a02089" data-copy-label="SHA256 copied" aria-label="Copy SHA256"><svg class="ico"><use href="#i-copy"/></svg></button>
         </div>
         <p class="dl-hint">After downloading, verify the SHA256 checksum to confirm that the file is complete before extracting it.</p>
       </div>
       <div class="dl-card">
-        <div class="dl-row"><span>Android client</span><b data-release="apk-version">1.9.0.24</b></div>
-        <div class="dl-row"><span>File size</span><b><span data-release="apk-bytes">66,622,394</span> bytes</b></div>
+        <div class="dl-row"><span>Android client</span><b data-release="apk-version">1.9.0.25</b></div>
+        <div class="dl-row"><span>File size</span><b><span data-release="apk-bytes">66,625,406</span> bytes</b></div>
         <div class="dl-row"><span>Platform</span><b>Android arm64 (APK)</b></div>
         <div class="dl-sha">
           <span>SHA256</span>
-          <code data-sha data-release="apk-sha256">28c138ea3d0f90a0111a6a0bb68f2b135e57825daadc0b26e7cec3d64a45fe55</code>
-          <button class="copy-btn" type="button" data-release-copy="apk-sha256" data-copy="28c138ea3d0f90a0111a6a0bb68f2b135e57825daadc0b26e7cec3d64a45fe55" data-copy-label="Android APK SHA256 copied" aria-label="Copy Android APK SHA256"><svg class="ico"><use href="#i-copy"/></svg></button>
+          <code data-sha data-release="apk-sha256">ddb90f9d344ba6f0d2a6bd7186984dd5923fe01e4c79368546e8133a3efa7aef</code>
+          <button class="copy-btn" type="button" data-release-copy="apk-sha256" data-copy="ddb90f9d344ba6f0d2a6bd7186984dd5923fe01e4c79368546e8133a3efa7aef" data-copy-label="Android APK SHA256 copied" aria-label="Copy Android APK SHA256"><svg class="ico"><use href="#i-copy"/></svg></button>
         </div>
         <p class="dl-hint">Production-signed APK supporting in-place upgrades; uninstall once if upgrading for the first time from 1.9.0.13 or earlier debug builds.</p>
       </div>

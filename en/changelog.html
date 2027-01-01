@@ -47,7 +47,7 @@
       <a class="icon-btn" href="https://github.com/Lumarcade/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub repository">
         <svg class="ico"><use href="#i-github"/></svg>
       </a>
-      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.24/lumarcade-1.9.0.24-windows-x64.zip">
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.25/lumarcade-1.9.0.25-windows-x64.zip">
         <svg class="ico"><use href="#i-download"/></svg> Download
       </a>
       <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="Open menu" aria-expanded="false">
@@ -92,8 +92,15 @@
             <tr><th scope="col">Version</th><th scope="col">Completed (Beijing time)</th><th scope="col">Size</th><th scope="col">Highlights</th><th scope="col">Download</th></tr>
           </thead>
           <tbody>
-          <tr id="release-1.9.0.24" class="is-latest">
-            <td><a href="#v1-9-0-24">1.9.0.24</a> <span class="tag tag-latest">Latest</span></td>
+          <tr id="release-1.9.0.25" class="is-latest">
+            <td><a href="#v1-9-0-25">1.9.0.25</a> <span class="tag tag-latest">Latest</span></td>
+            <td><time datetime="2027-01-02T00:34:00+08:00">2027-01-02 00:34</time></td>
+            <td>234.6 MiB</td>
+            <td>Full-bleed desktop icon and on-demand ComfyUI lifecycle</td>
+            <td><span class="rel-links"><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.25/lumarcade-1.9.0.25-windows-x64.zip">ZIP</a><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.25/SHA256SUMS">SHA256</a><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.25/lumarcade-1.9.0.25-android-arm64.apk">APK</a></span></td>
+          </tr>
+          <tr id="release-1.9.0.24">
+            <td><a href="#v1-9-0-24">1.9.0.24</a></td>
             <td><time datetime="2027-01-01T22:54:00+08:00">2027-01-01 22:54</time></td>
             <td>234.5 MiB</td>
             <td>Safety detector and desktop icon fixes</td>
@@ -637,15 +644,27 @@
     </section>
 
     <ol class="log">
+      <!-- entry-start:1.9.0.25 -->
+      <li class="log-item" id="v1-9-0-25">
+        <div class="log-meta"><span class="ver">1.9.0.25</span><span class="tag tag-latest">Latest</span></div>
+        <h2>Full-bleed desktop icon and on-demand ComfyUI lifecycle</h2>
+        <p class="log-lede">Refined the desktop and executable brand icon to a full-bleed layout, added cross-process on-demand start/stop and idle release for ComfyUI, and surfaced idle auto-recognition progress in the existing top-bar job pill and job list.</p>
+        <ul>
+          <li>Full-bleed desktop icon: updated the Lumarcade brand icon and refreshed the Windows desktop shortcut and icon cache for cleaner display at small sizes.</li>
+          <li>On-demand ComfyUI start/stop and idle release: AI local temporal restoration and related optional components now manage ComfyUI lifecycle automatically and release resources when idle (this feature requires a separately installed and running ComfyUI; see docs/AI修复-ComfyUI安装说明.md).</li>
+          <li>Idle auto-recognition progress: connected idle auto-recognition status and live progress directly into the existing top-bar task pill and background job list.</li>
+        </ul>
+      </li>
+      <!-- entry-end:1.9.0.25 -->
       <!-- entry-start:1.9.0.24 -->
       <li class="log-item" id="v1-9-0-24">
-        <div class="log-meta"><span class="ver">1.9.0.24</span><span class="tag tag-latest">Latest</span></div>
+        <div class="log-meta"><span class="ver">1.9.0.24</span></div>
         <h2>Safety detector and desktop icon fixes</h2>
         <p class="log-lede">Fixed the HTTP 404 error when downloading the optional local NSFW safety detector model and aligned its preprocessing parameters, and refreshed the Lumarcade desktop shortcut icon.</p>
         <ul>
-          <li>Replaced the broken `nsfw_detector` download link with a publicly accessible quantized ONNX model and pinned its SHA256 checksum.</li>
-          <li>Updated `nsfw_detector` image preprocessing to use ViT normalization (`mean=0.5`, `std=0.5`) matching the model configuration and label mapping.</li>
-          <li>Configured the desktop shortcut to use a standalone `lumarcade-brand.ico` file and rebuilt the Windows icon cache so the Lumarcade logo displays reliably.</li>
+          <li>Replaced the broken nsfw_detector download link with a publicly accessible quantized ONNX model and pinned its SHA256 checksum.</li>
+          <li>Updated nsfw_detector image preprocessing to use ViT normalization (mean=0.5, std=0.5) matching the model configuration and label mapping.</li>
+          <li>Configured the desktop shortcut to use a standalone lumarcade-brand.ico file and rebuilt the Windows icon cache so the Lumarcade logo displays reliably.</li>
         </ul>
       </li>
       <!-- entry-end:1.9.0.24 -->
@@ -676,9 +695,9 @@
       <li class="log-item" id="v1-9-0-20">
         <div class="log-meta"><span class="ver">1.9.0.20</span></div>
         <h2>Android Private Space Parity with Desktop 8001 Door, Session Reuse &amp; Anti-Peep Playback</h2>
-        <p class="log-lede">Upgraded the Android Private Space experience to match the desktop `8001` private-door workflow, adding scope and media-type filters, list and two-column card view switching, in-memory session reuse without accidental lockouts, foreground keep-awake during video playback, and automatic cache cleanup on exit.</p>
+        <p class="log-lede">Upgraded the Android Private Space experience to match the desktop 8001 private-door workflow, adding scope and media-type filters, list and two-column card view switching, in-memory session reuse without accidental lockouts, foreground keep-awake during video playback, and automatic cache cleanup on exit.</p>
         <ul>
-          <li>**Desktop `8001` workflow parity &amp; view modes**: Filter private items by scope and media type (photos or videos), and switch seamlessly between list view and a two-column card grid.</li>
+          <li>**Desktop 8001 workflow parity &amp; view modes**: Filter private items by scope and media type (photos or videos), and switch seamlessly between list view and a two-column card grid.</li>
           <li>**In-memory session reuse without accidental kickouts**: Reuse the unlocked private session in memory across normal navigation so users are not unexpectedly kicked back to the lock screen.</li>
           <li>**Foreground video playback &amp; exit cache cleanup**: Keep the screen awake during private video playback and automatically purge temporary pulled media caches upon leaving or re-locking Private Space.</li>
         </ul>
@@ -688,9 +707,9 @@
       <li class="log-item" id="v1-9-0-19">
         <div class="log-meta"><span class="ver">1.9.0.19</span></div>
         <h2>Native Android Private Space Unlock &amp; On-Demand Pull by Name</h2>
-        <p class="log-lede">Added a native Private Space screen to the Android client with password and pattern-grid unlock over the isolated `8001` private-door channel, enabling on-demand search and pull by name without syncing private thumbnails into the main gallery.</p>
+        <p class="log-lede">Added a native Private Space screen to the Android client with password and pattern-grid unlock over the isolated 8001 private-door channel, enabling on-demand search and pull by name without syncing private thumbnails into the main gallery.</p>
         <ul>
-          <li>**Native Android Private Space &amp; dual unlock**: Open Private Space directly from Albums and unlock the isolated `8001` private-door session using either a dedicated password or a 3x3 gesture pattern pad.</li>
+          <li>**Native Android Private Space &amp; dual unlock**: Open Private Space directly from Albums and unlock the isolated 8001 private-door session using either a dedicated password or a 3x3 gesture pattern pad.</li>
           <li>**On-demand pull by name &amp; isolated viewer**: Main gallery sync feeds remain strictly isolated from Private Space; once unlocked, search by filename, tag, or album name to pull items on demand and inspect them in a dedicated viewer.</li>
           <li>**Multilingual UI &amp; lock controls**: Added Simplified Chinese, English, German, and French translations along with gesture feedback, error states, and quick re-lock controls.</li>
         </ul>
@@ -700,11 +719,11 @@
       <li class="log-item" id="v1-9-0-18">
         <div class="log-meta"><span class="ver">1.9.0.18</span></div>
         <h2>Private Space Sync Isolation, Mobile Reels/Timeline Polish &amp; iOS WebKit Compatibility</h2>
-        <p class="log-lede">Isolated Private Space (`out_of_library=True`) items, covers, and counts from all mobile sync endpoints, fixed Android Reels multi-swipe and playback stutter, restored the Private Space entry, packed narrow phone timelines into 3 columns, streamlined the bottom tab bar to 4 items, and added an iOS Safari/Edge build target and boot diagnostics on the web client.</p>
+        <p class="log-lede">Isolated Private Space (out_of_library=True) items, covers, and counts from all mobile sync endpoints, fixed Android Reels multi-swipe and playback stutter, restored the Private Space entry, packed narrow phone timelines into 3 columns, streamlined the bottom tab bar to 4 items, and added an iOS Safari/Edge build target and boot diagnostics on the web client.</p>
         <ul>
-          <li>**Isolated Private Space from mobile sync feeds**: Excluded `out_of_library=True` items across `/api/sync/photos/`, `/api/sync/albums/{thing,place,auto,user}/`, and `/api/sync/counts/`, emitted tombstones when items move into the vault, and filtered out vault-only albums, vault covers, and vaulted item counts.</li>
-          <li>**iOS Safari / Edge compatibility &amp; boot diagnostics**: Set the frontend Vite build target to `["es2020", "safari15"]` and added a lightweight startup error/timeout diagnostic fallback in `index.html` if React fails to mount.</li>
-          <li>**Fixed Android Reels multi-swipe &amp; playback stutter**: Enabled `disableIntervalMomentum` and `snapToAlignment="start"`, memoized video items and player sources, enabled `surfaceType="textureView"`, and layered cached poster images behind active playback.</li>
+          <li>**Isolated Private Space from mobile sync feeds**: Excluded out_of_library=True items across /api/sync/photos/, /api/sync/albums/{thing,place,auto,user}/, and /api/sync/counts/, emitted tombstones when items move into the vault, and filtered out vault-only albums, vault covers, and vaulted item counts.</li>
+          <li>**iOS Safari / Edge compatibility &amp; boot diagnostics**: Set the frontend Vite build target to ["es2020", "safari15"] and added a lightweight startup error/timeout diagnostic fallback in index.html if React fails to mount.</li>
+          <li>**Fixed Android Reels multi-swipe &amp; playback stutter**: Enabled disableIntervalMomentum and snapToAlignment="start", memoized video items and player sources, enabled surfaceType="textureView", and layered cached poster images behind active playback.</li>
         </ul>
       </li>
       <!-- entry-end:1.9.0.18 -->
@@ -712,11 +731,11 @@
       <li class="log-item" id="v1-9-0-17">
         <div class="log-meta"><span class="ver">1.9.0.17</span></div>
         <h2>LAN QR Proxy-TUN Filtering &amp; Recommendations Cover/Layout Polish</h2>
-        <p class="log-lede">Filtered proxy TUN virtual adapter addresses from LAN IPv4 discovery so Settings QR codes default to the real LAN address, improved `/recommend` cover selection, bottom scrims, card proportions, and empty-state placement, and updated the Android client's login and monochrome logo assets in source (continuing to use the `1.9.0.14` production-signed APK until the next CI build).</p>
+        <p class="log-lede">Filtered proxy TUN virtual adapter addresses from LAN IPv4 discovery so Settings QR codes default to the real LAN address, improved /recommend cover selection, bottom scrims, card proportions, and empty-state placement, and updated the Android client's login and monochrome logo assets in source (continuing to use the 1.9.0.14 production-signed APK until the next CI build).</p>
         <ul>
-          <li>**Filtered proxy TUN adapters from LAN QR detection**: Excluded the `198.18.0.0/15` proxy TUN benchmark range, unspecified, and multicast addresses in LAN IPv4 discovery, and prioritized RFC 1918 LAN addresses when the default route uses a filtered adapter so "Scan to connect" and "Scan to upload" QR codes default to a reachable LAN address.</li>
-          <li>**Cover-safe horizontal still selection on Recommendations**: Added `cover_safe` roam sampling and landscape/square tie-breaking in memory covers so `/recommend` banners prefer well-framed landscape stills, backfilling automatically on smaller libraries.</li>
-          <li>**Aligned card proportions &amp; enhanced bottom scrims**: Standardized top and bottom row aspect ratios (`16:9` and `16:10`), set `center 22%` object framing for portrait fallbacks, and strengthened the multi-stop bottom gradient and text shadow for better legibility.</li>
+          <li>**Filtered proxy TUN adapters from LAN QR detection**: Excluded the 198.18.0.0/15 proxy TUN benchmark range, unspecified, and multicast addresses in LAN IPv4 discovery, and prioritized RFC 1918 LAN addresses when the default route uses a filtered adapter so "Scan to connect" and "Scan to upload" QR codes default to a reachable LAN address.</li>
+          <li>**Cover-safe horizontal still selection on Recommendations**: Added cover_safe roam sampling and landscape/square tie-breaking in memory covers so /recommend banners prefer well-framed landscape stills, backfilling automatically on smaller libraries.</li>
+          <li>**Aligned card proportions &amp; enhanced bottom scrims**: Standardized top and bottom row aspect ratios (16:9 and 16:10), set center 22% object framing for portrait fallbacks, and strengthened the multi-stop bottom gradient and text shadow for better legibility.</li>
         </ul>
       </li>
       <!-- entry-end:1.9.0.17 -->
@@ -724,9 +743,9 @@
       <li class="log-item" id="v1-9-0-16">
         <div class="log-meta"><span class="ver">1.9.0.16</span></div>
         <h2>Local Folders Navigation, Empty-Folder Filter &amp; Path Display Polish</h2>
-        <p class="log-lede">Fixed an issue in Albums -&gt; Local Folders where navigating into subdirectory-only folders or paths containing special characters such as `&amp;` lost the top breadcrumb and subfolder grid, added a "Show empty folders" toggle (off by default) with corrected folder count copy, and removed duplicate path display at the root view. The Android client is unchanged and continues to use the `1.9.0.14` signed release APK.</p>
+        <p class="log-lede">Fixed an issue in Albums -&gt; Local Folders where navigating into subdirectory-only folders or paths containing special characters such as &amp; lost the top breadcrumb and subfolder grid, added a "Show empty folders" toggle (off by default) with corrected folder count copy, and removed duplicate path display at the root view. The Android client is unchanged and continues to use the 1.9.0.14 signed release APK.</p>
         <ul>
-          <li>**Fixed deeper browsing in Local Folders**: Resolved an issue where opening directories that contain only subdirectories or paths with special characters like `&amp;` caused the top breadcrumb and subfolder grid to disappear, blocking further navigation.</li>
+          <li>**Fixed deeper browsing in Local Folders**: Resolved an issue where opening directories that contain only subdirectories or paths with special characters like &amp; caused the top breadcrumb and subfolder grid to disappear, blocking further navigation.</li>
           <li>**Hide empty folders by default &amp; count copy fix**: Local Folders now shows only directories containing photos or videos by default, adds a "Show empty folders" toggle in the top-right corner (off by default), and fixes folder count statistics copy.</li>
           <li>**Removed duplicate root path display**: Eliminated duplicate path rendering at the top of the root folder view for a cleaner layout.</li>
         </ul>
@@ -736,9 +755,9 @@
       <li class="log-item" id="v1-9-0-15">
         <div class="log-meta"><span class="ver">1.9.0.15</span></div>
         <h2>Face Recognition Accuracy Refactor, Folder Explorer &amp; Optional Components Polish</h2>
-        <p class="log-lede">Refactored face feature extraction and clustering thresholds, upgraded the "Local Folders" album view into a file-explorer style browser, added a "Face Recognition &amp; Grouping" quick-actions card in Settings, and completed Simplified Chinese localization plus ComfyUI offline status distinction for Optional Components. The Android client is unchanged and continues to use the `1.9.0.14` signed release APK.</p>
+        <p class="log-lede">Refactored face feature extraction and clustering thresholds, upgraded the "Local Folders" album view into a file-explorer style browser, added a "Face Recognition &amp; Grouping" quick-actions card in Settings, and completed Simplified Chinese localization plus ComfyUI offline status distinction for Optional Components. The Android client is unchanged and continues to use the 1.9.0.14 signed release APK.</p>
         <ul>
-          <li>**Face recognition accuracy refactor &amp; one-click rebuild**: Fixed channel ordering before face embedding extraction to prevent color inversion, switched the default face model to the more accurate `antelopev2`, added strict cosine-similarity thresholds to prevent cross-person mismatches, eliminated false high-confidence scores when zero faces are named, added quality/blur gates for low-quality and shaky video frames, and added a one-click "Clear old face embeddings and re-identify" action.</li>
+          <li>**Face recognition accuracy refactor &amp; one-click rebuild**: Fixed channel ordering before face embedding extraction to prevent color inversion, switched the default face model to the more accurate antelopev2, added strict cosine-similarity thresholds to prevent cross-person mismatches, eliminated false high-confidence scores when zero faces are named, added quality/blur gates for low-quality and shaky video frames, and added a one-click "Clear old face embeddings and re-identify" action.</li>
           <li>**File-explorer style "Local Folders" view**: Upgraded to layer-by-layer directory browsing with full path display, clickable breadcrumbs, a current-folder-only file view, and visible empty subdirectories.</li>
           <li>**New "Face Recognition &amp; Grouping" quick-actions card in Settings**: Surfaces common re-detection, clustering, and naming actions directly in Settings with plain-language descriptions.</li>
         </ul>
@@ -834,9 +853,9 @@
         <h2>Aligned Main Navigation, Recommendations Page, Blind Box &amp; Year-over-Year Comparison</h2>
         <p class="log-lede">This release aligns the four main navigation destinations, adds a dedicated Recommendations page, unifies gallery display and sorting controls, and refines diverse blind-box rounds, cross-year comparison cards, diagnostics, and backup checks.</p>
         <ul>
-          <li>Aligned the four main navigation destinations with a dedicated Recommendations page (`/recommend`), updated sidebar and header navigation, and unified gallery display and sort controls.</li>
+          <li>Aligned the four main navigation destinations with a dedicated Recommendations page (/recommend), updated sidebar and header navigation, and unified gallery display and sort controls.</li>
           <li>Refined the Year-over-Year Comparison card (#27) with cross-year candidate selection, grouped counts, and clearer empty-state layout.</li>
-          <li>Persisted diverse blind-box rounds (`0291_blind_box_visit`) so consecutive draws avoid recently visited items while keeping variety.</li>
+          <li>Persisted diverse blind-box rounds (0291_blind_box_visit) so consecutive draws avoid recently visited items while keeping variety.</li>
         </ul>
       </li>
       <!-- entry-end:1.9.0.07 -->
@@ -846,9 +865,9 @@
         <h2>Search Match Reason Badges &amp; Windows Stability Sampler</h2>
         <p class="log-lede">This release adds per-item search match reason badges in search results and introduces a read-only performance baseline and 24-hour stability sampling script for Windows standalone builds. No database schema changes are required for upgrading.</p>
         <ul>
-          <li>Added lightweight `match_reasons` annotations to search result items across six dimensions (`filename`, `ocr`, `person`, `location`, `caption`, and `tag`) using constant-count bulk queries, while strictly excluding trashed, removed, or cross-door private items and respecting library sharing grants.</li>
-          <li>Rendered compact semi-transparent match reason pills in the bottom-right corner of search result tiles (capped at 2 visible badges with a `+N` overflow indicator) for both desktop and mobile viewports without obstructing the subject, complete with English and Simplified Chinese translations.</li>
-          <li>Added a read-only performance and soak sampling CLI script (`apps/backend/scripts/windows_perf_soak.py`) supporting `smoke` and `soak-24h` modes to collect process-tree RSS memory, handle counts, and read-only `GET` endpoint latency percentiles, exporting JSON and Markdown reports.</li>
+          <li>Added lightweight match_reasons annotations to search result items across six dimensions (filename, ocr, person, location, caption, and tag) using constant-count bulk queries, while strictly excluding trashed, removed, or cross-door private items and respecting library sharing grants.</li>
+          <li>Rendered compact semi-transparent match reason pills in the bottom-right corner of search result tiles (capped at 2 visible badges with a +N overflow indicator) for both desktop and mobile viewports without obstructing the subject, complete with English and Simplified Chinese translations.</li>
+          <li>Added a read-only performance and soak sampling CLI script (apps/backend/scripts/windows_perf_soak.py) supporting smoke and soak-24h modes to collect process-tree RSS memory, handle counts, and read-only GET endpoint latency percentiles, exporting JSON and Markdown reports.</li>
         </ul>
       </li>
       <!-- entry-end:1.9.0.05 -->
@@ -860,7 +879,7 @@
         <ul>
           <li>Fixed reels seek bar snap-back during scrubbing and added touch swipe navigation while in fullscreen mode.</li>
           <li>Improved mobile (including iOS Safari) video decoder cleanup in reels to reduce crashes and refined top and bottom control spacing to prevent overlap.</li>
-          <li>Added iOS `apple-touch-icon` and Android maskable home-screen icons alongside dark launch splash and Web App Manifest updates.</li>
+          <li>Added iOS apple-touch-icon and Android maskable home-screen icons alongside dark launch splash and Web App Manifest updates.</li>
         </ul>
       </li>
       <!-- entry-end:1.9.0.04 -->
@@ -918,9 +937,9 @@
         <h2>Fresh grids show sharp thumbnails again</h2>
         <p class="log-lede">A new scan writes the 250px grid thumbnails again, so the grid no longer shows only the blurred placeholder.</p>
         <ul>
-          <li>A scan writes `square_thumbnails_250` for every photo; the phone and desktop grids get sharp tiles again, and videos get theirs from the poster.</li>
-          <li>`librephotos.exe manage make_grid_squares` works again (it used to fail with `api.thumbnails.render has no attribute create_static_thumbnails`) and creates the missing folders.</li>
-          <li>On 1.8.0.02: install over it, then run Look for new photos once or `make_grid_squares` to fill the photos already in the library.</li>
+          <li>A scan writes square_thumbnails_250 for every photo; the phone and desktop grids get sharp tiles again, and videos get theirs from the poster.</li>
+          <li>librephotos.exe manage make_grid_squares works again (it used to fail with api.thumbnails.render has no attribute create_static_thumbnails) and creates the missing folders.</li>
+          <li>On 1.8.0.02: install over it, then run Look for new photos once or make_grid_squares to fill the photos already in the library.</li>
         </ul>
       </li>
       <!-- entry-end:1.8.0.03 -->
@@ -930,7 +949,7 @@
         <h2>Settings page and window title fixed</h2>
         <p class="log-lede">Fixes the settings error of 1.8.0.01 and puts the Lumarcade name back in the page and window titles.</p>
         <ul>
-          <li>Fixed `/api/sitesettings` returning 500 in 1.8.0.01: the local access-local-only and video transcode cache limits are back in Site Settings.</li>
+          <li>Fixed /api/sitesettings returning 500 in 1.8.0.01: the local access-local-only and video transcode cache limits are back in Site Settings.</li>
           <li>The page title and window title say Lumarcade.</li>
           <li>Install over 1.8.0.01 directly; the database migrations do not change. Everything else is the same as 1.8.0.01.</li>
         </ul>
@@ -943,7 +962,7 @@
         <p class="log-lede">The core is now upstream LibrePhotos 1.8.0, with new photos appearing by themselves and the redesigned Faces and Settings pages, while the Lumarcade name, Chinese UI and private album stay.</p>
         <ul>
           <li>The core is upstream 1.8.0 (Django 6.1.4, Python 3.14, Nuitka 4.4.1), with new photos appearing by themselves, the redesigned Faces page, the five-part Settings page, and fixes for duplicate cleanup and rescans overwriting edits.</li>
-          <li>The Lumarcade name and Chinese UI stay; the data folder is still `%LOCALAPPDATA%\Lumarcade`, and an old LibrePhotos folder is adopted once.</li>
+          <li>The Lumarcade name and Chinese UI stay; the data folder is still %LOCALAPPDATA%\Lumarcade, and an old LibrePhotos folder is adopted once.</li>
           <li>The private album site, moving photos out of the library, folder-targeted uploads, video play-all and roam, and AI clip restore (bring your own ComfyUI) all stay.</li>
         </ul>
       </li>
