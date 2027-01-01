@@ -47,7 +47,7 @@
       <a class="icon-btn" href="https://github.com/Lumarcade/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub 仓库">
         <svg class="ico"><use href="#i-github"/></svg>
       </a>
-      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.20/lumarcade-1.9.0.20-windows-x64.zip">
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.22/lumarcade-1.9.0.22-windows-x64.zip">
         <svg class="ico"><use href="#i-download"/></svg> 下载
       </a>
       <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="展开菜单" aria-expanded="false">
@@ -91,8 +91,15 @@
             <tr><th scope="col">版本</th><th scope="col">完成时间（北京时间）</th><th scope="col">大小</th><th scope="col">要点</th><th scope="col">下载</th></tr>
           </thead>
           <tbody>
-          <tr id="release-1.9.0.20" class="is-latest">
-            <td><a href="#v1-9-0-20">1.9.0.20</a> <span class="tag tag-latest">最新</span></td>
+          <tr id="release-1.9.0.22" class="is-latest">
+            <td><a href="#v1-9-0-22">1.9.0.22</a> <span class="tag tag-latest">最新</span></td>
+            <td><time datetime="2027-01-01T15:02:00+08:00">2027-01-01 15:02</time></td>
+            <td>234.5 MiB</td>
+            <td>智能识别与影音库</td>
+            <td><span class="rel-links"><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.22/lumarcade-1.9.0.22-windows-x64.zip">ZIP</a><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.22/SHA256SUMS">SHA256</a><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.22/lumarcade-1.9.0.22-android-arm64.apk">APK</a></span></td>
+          </tr>
+          <tr id="release-1.9.0.20">
+            <td><a href="#v1-9-0-20">1.9.0.20</a></td>
             <td><time datetime="2026-12-30T04:24:00+08:00">2026-12-30 04:24</time></td>
             <td>234.2 MiB</td>
             <td>Android 私密空间对齐桌面 8001 交互、会话复用与防误踢</td>
@@ -615,9 +622,21 @@
     </section>
 
     <ol class="log">
+      <!-- entry-start:1.9.0.22 -->
+      <li class="log-item" id="v1-9-0-22">
+        <div class="log-meta"><span class="ver">1.9.0.22</span><span class="tag tag-latest">最新</span></div>
+        <h2>智能识别与影音库</h2>
+        <p class="log-lede">新增 AIGC 与 NSFW 后台自动识别和专属审阅页，并带来独立影音库、图片去水印工具和 Android 客户端更新。</p>
+        <ul>
+          <li>智能识别与审阅：支持 AIGC 和 NSFW 后台自动识别、空闲时持续处理及专属审阅页面，并加强私密内容隔离。</li>
+          <li>独立影音库：普通空间与私密空间分别提供影音库，支持外挂字幕、断点续播及可选的 TMDB 信息刮削。</li>
+          <li>图片去水印：灯箱新增图片去水印工具箱，按需下载 LaMa 模型，处理结果保存为副本。</li>
+        </ul>
+      </li>
+      <!-- entry-end:1.9.0.22 -->
       <!-- entry-start:1.9.0.20 -->
       <li class="log-item" id="v1-9-0-20">
-        <div class="log-meta"><span class="ver">1.9.0.20</span><span class="tag tag-latest">最新</span></div>
+        <div class="log-meta"><span class="ver">1.9.0.20</span></div>
         <h2>Android 私密空间对齐桌面 8001 交互、会话复用与防误踢</h2>
         <p class="log-lede">全面升级 Android 客户端「私密空间」交互体验，对齐桌面端 `8001` 防窥门的操作习惯，新增作用域与媒体筛选、列表与双列卡片视图切换、内存会话复用与视频播放前台保活，并在退场时自动清理私密缓存。</p>
         <ul>

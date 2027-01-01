@@ -47,7 +47,7 @@
       <a class="icon-btn" href="https://github.com/Lumarcade/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub repository">
         <svg class="ico"><use href="#i-github"/></svg>
       </a>
-      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.20/lumarcade-1.9.0.20-windows-x64.zip">
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.22/lumarcade-1.9.0.22-windows-x64.zip">
         <svg class="ico"><use href="#i-download"/></svg> Download
       </a>
       <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="Open menu" aria-expanded="false">
@@ -92,8 +92,15 @@
             <tr><th scope="col">Version</th><th scope="col">Completed (Beijing time)</th><th scope="col">Size</th><th scope="col">Highlights</th><th scope="col">Download</th></tr>
           </thead>
           <tbody>
-          <tr id="release-1.9.0.20" class="is-latest">
-            <td><a href="#v1-9-0-20">1.9.0.20</a> <span class="tag tag-latest">Latest</span></td>
+          <tr id="release-1.9.0.22" class="is-latest">
+            <td><a href="#v1-9-0-22">1.9.0.22</a> <span class="tag tag-latest">Latest</span></td>
+            <td><time datetime="2027-01-01T15:02:00+08:00">2027-01-01 15:02</time></td>
+            <td>234.5 MiB</td>
+            <td>Smart detection and media libraries</td>
+            <td><span class="rel-links"><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.22/lumarcade-1.9.0.22-windows-x64.zip">ZIP</a><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.22/SHA256SUMS">SHA256</a><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.22/lumarcade-1.9.0.22-android-arm64.apk">APK</a></span></td>
+          </tr>
+          <tr id="release-1.9.0.20">
+            <td><a href="#v1-9-0-20">1.9.0.20</a></td>
             <td><time datetime="2026-12-30T04:24:00+08:00">2026-12-30 04:24</time></td>
             <td>234.2 MiB</td>
             <td>Android Private Space Parity with Desktop 8001 Door, Session Reuse &amp; Anti-Peep Playback</td>
@@ -616,9 +623,21 @@
     </section>
 
     <ol class="log">
+      <!-- entry-start:1.9.0.22 -->
+      <li class="log-item" id="v1-9-0-22">
+        <div class="log-meta"><span class="ver">1.9.0.22</span><span class="tag tag-latest">Latest</span></div>
+        <h2>Smart detection and media libraries</h2>
+        <p class="log-lede">This release adds background AIGC and NSFW detection, dedicated review, separate media libraries, an image watermark removal toolbox, and Android updates.</p>
+        <ul>
+          <li>Detection and review: Automatically detect AIGC and NSFW content in the background, continue processing while idle, review results on dedicated pages, and strengthen private content isolation.</li>
+          <li>Separate media libraries: Browse independent libraries for ordinary and private spaces with external subtitles, playback resume, and optional TMDB metadata lookup.</li>
+          <li>Image watermark removal: Use the lightbox toolbox to download the LaMa model on demand and save processed images as copies.</li>
+        </ul>
+      </li>
+      <!-- entry-end:1.9.0.22 -->
       <!-- entry-start:1.9.0.20 -->
       <li class="log-item" id="v1-9-0-20">
-        <div class="log-meta"><span class="ver">1.9.0.20</span><span class="tag tag-latest">Latest</span></div>
+        <div class="log-meta"><span class="ver">1.9.0.20</span></div>
         <h2>Android Private Space Parity with Desktop 8001 Door, Session Reuse &amp; Anti-Peep Playback</h2>
         <p class="log-lede">Upgraded the Android Private Space experience to match the desktop `8001` private-door workflow, adding scope and media-type filters, list and two-column card view switching, in-memory session reuse without accidental lockouts, foreground keep-awake during video playback, and automatic cache cleanup on exit.</p>
         <ul>
