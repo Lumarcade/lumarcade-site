@@ -47,7 +47,7 @@
       <a class="icon-btn" href="https://github.com/Lumarcade/Lumarcade" target="_blank" rel="noopener" aria-label="GitHub repository">
         <svg class="ico"><use href="#i-github"/></svg>
       </a>
-      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.22/lumarcade-1.9.0.22-windows-x64.zip">
+      <a class="btn btn-primary btn-sm" data-release="zip" href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.23/lumarcade-1.9.0.23-windows-x64.zip">
         <svg class="ico"><use href="#i-download"/></svg> Download
       </a>
       <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="Open menu" aria-expanded="false">
@@ -92,8 +92,15 @@
             <tr><th scope="col">Version</th><th scope="col">Completed (Beijing time)</th><th scope="col">Size</th><th scope="col">Highlights</th><th scope="col">Download</th></tr>
           </thead>
           <tbody>
-          <tr id="release-1.9.0.22" class="is-latest">
-            <td><a href="#v1-9-0-22">1.9.0.22</a> <span class="tag tag-latest">Latest</span></td>
+          <tr id="release-1.9.0.23" class="is-latest">
+            <td><a href="#v1-9-0-23">1.9.0.23</a> <span class="tag tag-latest">Latest</span></td>
+            <td><time datetime="2027-01-01T19:33:00+08:00">2027-01-01 19:33</time></td>
+            <td>234.5 MiB</td>
+            <td>Home page and desktop icon</td>
+            <td><span class="rel-links"><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.23/lumarcade-1.9.0.23-windows-x64.zip">ZIP</a><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.23/SHA256SUMS">SHA256</a><a href="https://github.com/Lumarcade/Lumarcade/releases/download/1.9.0.23/lumarcade-1.9.0.23-android-arm64.apk">APK</a></span></td>
+          </tr>
+          <tr id="release-1.9.0.22">
+            <td><a href="#v1-9-0-22">1.9.0.22</a></td>
             <td><time datetime="2027-01-01T15:02:00+08:00">2027-01-01 15:02</time></td>
             <td>234.5 MiB</td>
             <td>Smart detection and media libraries</td>
@@ -623,9 +630,20 @@
     </section>
 
     <ol class="log">
+      <!-- entry-start:1.9.0.23 -->
+      <li class="log-item" id="v1-9-0-23">
+        <div class="log-meta"><span class="ver">1.9.0.23</span><span class="tag tag-latest">Latest</span></div>
+        <h2>Home page and desktop icon</h2>
+        <p class="log-lede">Fixed a possible GBK decoding error when opening the home page on Chinese Windows and restored the transparent rounded Lumarcade desktop icon.</p>
+        <ul>
+          <li>Read the home page template as UTF-8 to fix a possible HTTP 500 error.</li>
+          <li>Restore the transparent rounded Lumarcade desktop icon in multiple sizes.</li>
+        </ul>
+      </li>
+      <!-- entry-end:1.9.0.23 -->
       <!-- entry-start:1.9.0.22 -->
       <li class="log-item" id="v1-9-0-22">
-        <div class="log-meta"><span class="ver">1.9.0.22</span><span class="tag tag-latest">Latest</span></div>
+        <div class="log-meta"><span class="ver">1.9.0.22</span></div>
         <h2>Smart detection and media libraries</h2>
         <p class="log-lede">This release adds background AIGC and NSFW detection, dedicated review, separate media libraries, an image watermark removal toolbox, and Android updates.</p>
         <ul>
